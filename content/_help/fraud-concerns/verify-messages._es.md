@@ -1,51 +1,110 @@
 ---
 layout: help
-title: ¿Cómo puedo asegurarme de que los mensajes que he recibido son reales?
+title: ¿Cómo identifico mensajes o sitios web falsos?
 category: fraud-concerns
 permalink: /es/help/fraud-concerns/verify-messages/
 order: 2
 ---
 
-Los estafadores suelen crear correos electrónicos, mensajes de texto o llamadas telefónicas que parecen provenir de una agencia gubernamental. Si recibe un mensaje y no está seguro de su legitimidad, siga estos pasos:
+## Correos electrónicos y mensajes de texto fraudulentos
 
-{: .number-list}
+Login.gov solo le enviará un correo electrónico si realiza alguna acción en su cuenta, como actualizar su contraseña o cambiar su dirección de correo electrónico.
 
-1. Verifique los datos del remitente
-   - Correo electrónico: Los correos electrónicos oficiales de las agencias suelen terminar en .gov (por ejemplo, nombre@agencia.gov).
-   - Llamadas telefónicas: la identificación de llamadas puede ser falsificada, así que no confíe solo en el número.
-   - Mensajes de texto: la mayoría de las agencias no solicitan información confidencial por mensaje de texto.
+Verifique los datos del remitente: los correos electrónicos de Login.gov se envían únicamente desde **no-reply@login.gov**.
 
-2. Busque señales de mensajes fraudulentos
-   - Lenguaje urgente como “Actúa ahora” o “Se requiere acción inmediata”.
-   - Solicitudes de información personal, como números de Seguro Social o datos bancarios.
-   - Amenazas de arresto, pérdida de beneficios o acciones legales.
-   - Solicitudes de pago mediante tarjetas de regalo, transferencias bancarias o criptomonedas.
 
-3. No haga clic en enlaces ni descargue archivos adjuntos
-   - Los estafadores a menudo incluyen enlaces o archivos maliciosos en correos electrónicos y mensajes de texto.
-   - Evite hacer clic en enlaces o descargar archivos adjuntos hasta que confirme que el mensaje es real.
+<div class="grid-row grid-gap">
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-correct.html
+      image_alt_text='Ejemplo de correo electrónico que destaca no-reply@login.gov como el correo electrónico legítimo'
+      image='/assets/img/fraud-concerns/es/login-email-address-real-esp.svg'
+      text='correo electrónico legítimo de login.gov'
+    %}
+  </div>
+  <div class="tablet:grid-co∂l">
+    {%
+      include components/image-example-incorrect.html
+      image_alt_text='Ejemplo de correo electrónico que destaca login@logingov.net como un correo electrónico fraudulento.'
+      image='/assets/img/fraud-concerns/es/login-email-address-fake-esp.svg'
+      bordered_image=true
+      text='dirección de correo electrónico fraudulento'
+    %}
+  </div>
+</div>
 
-4. Verificar utilizando fuentes oficiales
-   - Llámenos directamente: Utilice el número oficial que aparece en nuestra página de [contacto](/es/contact/).
-   - Verifique su cuenta: inicie sesión a través del sitio web oficial [Login.gov](https://login.gov/es/), en lugar de hacer clic en los enlaces del mensaje sospechoso.
+Si recibe un mensaje de texto o un correo electrónico no solicitado, no haga clic en ningún enlace ni responda al mensaje. Login.gov solo le enviará mensajes de texto si realiza alguna acción en su cuenta, como solicitar un código de un solo uso o añadir un número de teléfono.
 
-5. Reportar el fraude
-   - Para denunciar el robo de identidad:
-     - Sitio web: [IdentityTheft.gov](https://www.identitytheft.gov/){:class="usa-link--external"}
-     - Teléfono: 1-877-438-4338
-   - Para denunciar delitos cibernéticos o en línea:
-     - [Centro de Denuncias de Delitos en Internet (IC3)](https://www.ic3.gov/){:class="usa-link--external"}
-     - Oficinas locales del FBI
-   - Para denunciar fraudes a programas federales (por ejemplo, beneficios médicos):
-     - [Línea directa de fraude de la Oficina del Inspector General del HHS](https://oig.hhs.gov/fraud/report-fraud/){:class="usa-link--external"}
-     - Teléfono: 1-800-HHS-TIPS (1-800-447-8477)
-   - Para denunciar otros delitos graves contra la identidad:
-     - [Oficinas de Campo del Servicio Secreto de EE. UU.](https://www.secretservice.gov/contact/field-offices/){:class="usa-link--external"}
+<div class="grid-row grid-gap">
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-correct.html
+      image_alt_text='Ejemplo de correo electrónico que destaca no-reply@login.gov'
+      image='/assets/img/fraud-concerns/es/login-sms-real-es.svg'
+      text='Mensaje de texto legítimo de login.gov'
+    %}
+  </div>
+  <div class="tablet:grid-co∂l">
+    {%
+      include components/image-example-incorrect.html
+      image_alt_text='Ejemplo de correo electrónico que destaca login@logingov.net'
+      image='/assets/img/fraud-concerns/es/login-sms-fake-es.svg'
+      bordered_image=true
+      text='Mensaje de texto fraudulento'
+    %}
+  </div>
+</div>
 
-Su precaución protegerá su información personal y ayudará a detener el fraude.
+**Entre las señales de mensajes fraudulentos se incluyen:**
+- Lenguaje que transmite urgencia, como "actúe ahora" o "se requiere acción inmediata"
+- Solicitudes de información personal, como números de Seguro Social o datos bancarios
+- Amenazas de arresto, pérdida de beneficios o acciones legales
+- Solicitudes de pago mediante tarjetas de regalo, transferencias bancarias o criptomonedas
+- Avisos relacionados con estados de cuenta de beneficios
+
+Login.gov NUNCA le enviará información sobre beneficios.
+
+<div class="grid-row grid-gap">
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-incorrect.html
+      image_alt_text='Una imagen de un correo electrónico fraudulento que afirma provenir de Login.gov. Incluye un encabezado que dice «Estado de cuenta actualizado»; la fecha del estado de cuenta es martes, 5 de mayo de 2026; el tipo es «Informe de beneficios de la Administración del Seguro Social» y el ID de referencia es 162031.'
+      image='/assets/img/fraud-concerns/es/login-email-fake-espanol.svg'
+      text='Correo electrónico fraudulento'
+    %}
+  </div>
+</div>
+
+## Sitios web y portales en línea falsos
+Los estafadores crean sitios web falsos diseñados para parecerse a páginas gubernamentales oficiales.
+
+**Verifica la URL**
+Antes de iniciar sesión, tómese un momento para verificar que la dirección del sitio web sea correcta; debe terminar en .gov (por ejemplo, login.gov).
+
+<div class="grid-row grid-gap">
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-correct.html
+      image_alt_text='Ventana del navegador que resalta secure.login.gov'
+      image='/assets/img/fraud-concerns/es/login-URL-real-es.svg'
+      text='URL legítima de login.gov'
+    %}
+  </div>
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-incorrect.html
+      image_alt_text='Ventana del navegador con ssalogin.org resaltado'
+      image='/assets/img/fraud-concerns/es/login-URL-fake-es.svg'
+      text='Sitio web fraudulento'
+    %}
+  </div>
+</div>
+
+Busca un icono de candado o «https://» en la barra de direcciones de tu navegador para confirmar que tienes una conexión segura. Mantente alerta ante errores ortográficos, caracteres adicionales o terminaciones de dominio inusuales, como login.gov.co o login-gov.com.
+
+## ¿Cómo puedo reportar un sitio web o un mensaje sospechoso?
+
+Si no está seguro de si un mensaje de Login.gov es legítimo, no haga clic en ningún enlace, no llame a los números de teléfono indicados ni descargue archivos adjuntos. En su lugar, reenvíe el correo electrónico completo a phishing@gsa.gov.
 
 ## Otros artículos
-
 * [¿Cómo protejo mi cuenta del fraude?](/es/help/fraud-concerns/protect-account-from-fraud/)
-* [Ayuda con agencias](/es/help/specific-agencies/overview/)
-

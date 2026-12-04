@@ -1,51 +1,115 @@
 ---
 layout: help
-title: How do I make sure the messages I’m receiving are real?
+title: How do I identify fake messages or websites?
 category: fraud-concerns
 permalink: /help/fraud-concerns/verify-messages/
 order: 2
 ---
 
-Scammers often create emails, texts, or phone calls that look like they are from a government agency. If you receive a message and aren’t sure whether it’s legitimate, follow these steps:
+## Fraudulent emails and text messages
 
-{: .number-list}
+Login.gov will only email you if you take action on your account like updating your password or changing your email address.
 
-1. Check the sender’s details
-  - Email: Official agency emails typically end with .gov (e.g., name@agency.gov).
-  - Phone calls: Caller ID can be faked, so don’t rely on the number alone.
-  - Text messages: Most agencies do not request sensitive information by text.
+Check the sender’s details: Login.gov emails will only send emails from **<no-reply@login.gov>.**
 
-2. Look for signs of fraudulent messaging
-  - Urgent language like “Act now” or “Immediate action required”
-  - Requests for personal information, such as Social Security numbers or banking details
-  - Threats of arrest, loss of benefits, or legal action
-  - Payment requests via gift cards, wire transfers, or cryptocurrency
+<div class="grid-row grid-gap">
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-correct.html
+      image_alt_text='Sample email that highlights no-reply@login.gov'
+      image='/assets/img/fraud-concerns/en/login-email-address-real.svg'
+      text='Legitimate Login.gov email'
+    %}
+  </div>
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-incorrect.html
+      image_alt_text='Sample email that highlights login@logingov.net'
+      image='/assets/img/fraud-concerns/en/login-email-address-fake.svg'
+      bordered_image=true
+      text='Fraudulent email address'
+    %}
+  </div>
+</div>
 
-3. Do not click links or download attachments
-  - Scammers often include malicious links or files in emails and texts.
-  - Avoid clicking links or downloading attachments until you confirm the message is real.
+If you receive an unsolicited text or email, do not click any links or reply to the message. Login.gov will only text you if you take action on your account like requesting a one-time code or adding a phone number.
 
-4. Verify using official sources
-  - Call us directly: Use the official number listed on our [Contact Page](https://login.gov/contact/).
-  - Check your account: Sign in through the official [Login.gov](https://login.gov/) website, rather than by clicking links in the suspicious message.
+<div class="grid-row grid-gap">
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-correct.html
+      image_alt_text='Sample text message of a legitimate text from Login.gov that reads Dont share this code with anyone. Your code is 244251. It expires in 10 minutes'
+      image='/assets/img/fraud-concerns/en/login-sms-real-en.svg'
+      text='Legitimate Login.gov text message'
+    %}
+  </div>
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-incorrect.html
+      image_alt_text='Sample text message of a fraudelent text that is not from Login.gov that says URGENT: Click here to access your latest Login.gov benefits document'
+      image='/assets/img/fraud-concerns/en/login-sms-fake-en.svg'
+      bordered_image=true
+      text='Fraudulent text message'
+    %}
+  </div>
+</div>
 
-5. Report the fraud
-   - To report identity theft:
-     - Website: [IdentityTheft.gov](https://www.identitytheft.gov/){:class="usa-link--external"}, run by the FTC
-     - Phone: 1-877-438-4338
-   - To report online or cyber crime:
-     - [Internet Crime Complaint Center (IC3)](https://www.ic3.gov/){:class="usa-link--external"}
-     - FBI Field Offices
-   - To report federal program fraud (e.g., healthcare benefits):
-     - [HHS OIG Fraud Hotline](https://oig.hhs.gov/fraud/report-fraud/){:class="usa-link--external"}
-     - Phone: 1-800-HHS-TIPS (1-800-447-8477)
-   - To report other serious identity crimes:
-     - [U.S. Secret Service Field Offices](https://www.secretservice.gov/contact/field-offices/){:class="usa-link--external"}
+**Signs of fraudulent messaging include:**
 
-Your caution protects your personal information and helps stop fraud.
+- Urgent language like “Act now” or “immediate action required”
+- Requests for personal information, such as Social Security numbers or banking details
+- Threats of arrests, loss of benefits or legal action
+- Payment requests via gift cards, wire transfers, or cryptocurrency
+- Notes of benefits statements
+
+Login.gov will **NEVER** send you benefit information.
+
+<div class="grid-row grid-gap">
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-incorrect.html
+      image_alt_text='An image of a fraudlent email that says that it is from Login.gov. It has a header that says Updated Account Statement, statement date Tuesday May 5, 2026, Type Social Security Administration Benefits Report, Reference ID 162031'
+      image='/assets/img/fraud-concerns/en/login-email-fake-english.svg'
+      bordered_image=true
+      text='Fraudulent email'
+    %}
+  </div>
+</div>
+
+## Fake websites and online portals
+
+Scammers create fake websites designed to look like official government pages.
+
+**Check the URL**
+Before signing in, take a moment to verify that the website address is correct, it should end in .gov (for example, login.gov).
+
+<div class="grid-row grid-gap">
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-correct.html
+      image_alt_text='Browser window highlighting secure.login.gov'
+      image='/assets/img/fraud-concerns/en/login-URL-real-en.svg'
+      text='Legitimate Login.gov URL'
+    %}
+  </div>
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-incorrect.html
+      image_alt_text='Browser window highlighting ssalogin.org'
+      image='/assets/img/fraud-concerns/en/login-URL-fake.svg'
+      bordered_image=true
+      text='Fraudulent website'
+    %}
+  </div>
+</div>
+
+Look for a lock icon or https:// in your browser's address bar to confirm you have a secure connection. Stay alert for misspellings, extra characters, or unusual domain endings, such as login.gov.co or login-gov.com.
+
+## How do I report a suspicious website or message?
+
+If you’re unsure whether a message from Login.gov is legitimate, do not click any links, call any listed phone numbers, or download any attachments. Instead, forward the entire email to <phishing@gsa.gov>.
 
 ## Related articles
 
-* [How do I protect my account from fraud?](/help/fraud-concerns/protect-account-from-fraud/)
-* [Help with agencies](/help/specific-agencies/overview/)
-
+- [Help with agencies](/help/specific-agencies/overview/)
+- [How do I relink my account with a partner agency?](/help/manage-your-account/relink-your-accounts/)
