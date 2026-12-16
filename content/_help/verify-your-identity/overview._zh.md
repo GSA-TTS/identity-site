@@ -18,7 +18,7 @@ verify_identity_list:
 ## 我验证身份需要什么？
 
 要在 Login.gov 验证你的身份，你需要：
-{% include components/large-icon-check-list.html large_icon=verify_document items=page.verify_identity_list image_alt_text='verify-document' image='/assets/img/verify-document.svg' %}
+{% include components/large-icon-check-list.html large_icon=verify_document items=page.verify_identity_list image_alt_text='' image='/assets/img/verify-document.svg' %}
 
 如果你上述这些要求都满足不了，请联系你想访问的机构，了解可以采取的替代措施。
 

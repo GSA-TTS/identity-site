@@ -27,7 +27,7 @@ La vérification d'identité est le processus qui vous permet de prouver que vou
 ## De quoi ai-je besoin pour confirmer mon identité ?
 
 Pour confirmer votre identité auprès de Login.gov, il vous faut :
-{% include components/large-icon-check-list.html large_icon=verify_document items=page.verify_identity_list image_alt_text='verify-document' image='/assets/img/verify-document.svg' %}
+{% include components/large-icon-check-list.html large_icon=verify_document items=page.verify_identity_list image_alt_text='' image='/assets/img/verify-document.svg' %}
 
 Si vous ne remplissez pas toutes ces conditions, prenez contact avec l’organisme auquel vous cherchez à vous connecter pour trouver une autre solution.
 
