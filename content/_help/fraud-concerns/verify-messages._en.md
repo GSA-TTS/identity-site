@@ -10,48 +10,41 @@ order: 2
 
 Login.gov will only email you if you take action on your account like updating your password or changing your email address.
 
-Check the sender’s details: Login.gov emails will only send emails from **`no-reply@login.gov`**.
+Check the sender’s details: Login.gov emails will only send emails from **no-reply@login.gov**.
 
 <div class="grid-row grid-gap">
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-correct.html
-      image_alt_text='Sample email that highlights no-reply@login.gov'
-      image='/assets/img/fraud-concerns/en/login-email-address-real.svg'
-      text='Legitimate Login.gov email'
-    %}
-  </div>
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-incorrect.html
-      image_alt_text='Sample email that highlights login@logingov.net'
-      image='/assets/img/fraud-concerns/en/login-email-address-fake.svg'
-      bordered_image=true
-      text='Fraudulent email address'
-    %}
-  </div>
+  {%
+    include components/image-example-correct.html
+    image_alt_text='Sample email that highlights no-reply@login.gov'
+    class='display-inline-block margin-right-5'
+    image='/assets/img/fraud-concerns/en/login-email-address-real.svg'
+    text='Legitimate Login.gov email'
+  %}
+  {%
+    include components/image-example-incorrect.html
+    image_alt_text='Sample email that highlights login@logingov.net'
+    class='display-inline-block'
+    image='/assets/img/fraud-concerns/en/login-email-address-fake.svg'
+    text='Fraudulent email address'
+  %}
 </div>
 
 If you receive an unsolicited text or email, do not click any links or reply to the message. Login.gov will only text you if you take action on your account like requesting a one-time code or adding a phone number.
 
-<div class="grid-row grid-gap">
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-correct.html
-      image_alt_text='Sample text message of a legitimate text from Login.gov that reads Dont share this code with anyone. Your code is 244251. It expires in 10 minutes'
-      image='/assets/img/fraud-concerns/en/login-sms-real-en.svg'
-      text='Legitimate Login.gov text message'
-    %}
-  </div>
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-incorrect.html
-      image_alt_text='Sample text message of a fraudelent text that is not from Login.gov that says URGENT: Click here to access your latest Login.gov benefits document'
-      image='/assets/img/fraud-concerns/en/login-sms-fake-en.svg'
-      bordered_image=true
-      text='Fraudulent text message'
-    %}
-  </div>
+<div class="grid-row grid-gap margin-top-1">
+  {%
+    include components/image-example-correct.html
+    image_alt_text='Sample text message of a legitimate text from Login.gov that reads Dont share this code with anyone. Your code is 244251. It expires in 10 minutes'
+    class='margin-right-5'
+    image='/assets/img/fraud-concerns/en/login-sms-real-en.svg'
+    text='Legitimate Login.gov text message'
+  %}
+  {%
+    include components/image-example-incorrect.html
+    image_alt_text='Sample text message of a fraudelent text that is not from Login.gov that says URGENT: Click here to access your latest Login.gov benefits document'
+    image='/assets/img/fraud-concerns/en/login-sms-fake-en.svg'
+    text='Fraudulent text message'
+  %}
 </div>
 
 **Signs of fraudulent messaging include:**
@@ -70,7 +63,6 @@ Login.gov will **NEVER** send you benefit information.
       include components/image-example-incorrect.html
       image_alt_text='An image of a fraudlent email that says that it is from Login.gov'
       image='/assets/img/fraud-concerns/en/login-email-fake-english.svg'
-      bordered_image=true
       text='Fraudulent email'
     %}
   </div>
@@ -84,26 +76,22 @@ Scammers create fake websites designed to look like official government pages.
 Before signing in, take a moment to verify that the website address is correct, it should end in .gov (for example, login.gov).
 
 <div class="grid-row grid-gap">
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-correct.html
-      image_alt_text='Browser window highlighting secure.login.gov'
-      image='/assets/img/fraud-concerns/en/login-URL-real-en.svg'
-      text='Legitimate Login.gov URL'
-    %}
-  </div>
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-incorrect.html
-      image_alt_text='Browser window highlighting ssalogin.org'
-      image='/assets/img/fraud-concerns/en/login-URL-fake.svg'
-      bordered_image=true
-      text='Fraudulent website'
-    %}
-  </div>
+  {%
+    include components/image-example-correct.html
+    image_alt_text='Browser window highlighting secure.login.gov'
+    class='margin-right-5'
+    image='/assets/img/fraud-concerns/en/login-URL-real-en.svg'
+    text='Legitimate Login.gov URL'
+  %}
+  {%
+    include components/image-example-incorrect.html
+    image_alt_text='Browser window highlighting ssalogin.org'
+    image='/assets/img/fraud-concerns/en/login-URL-fake.svg'
+    text='Fraudulent website'
+  %}
 </div>
 
-Look for a lock icon or https:// in your browser's address bar to confirm you have a secure connection. Stay alert for misspellings, extra characters, or unusual domain endings, such as login.gov.co or login-gov.com.
+Look for a lock icon or `https://` in your browser's address bar to confirm you have a secure connection. Stay alert for misspellings, extra characters, or unusual domain endings, such as login.gov.co or login-gov.com.
 
 ## How do I report a suspicious website or message?
 

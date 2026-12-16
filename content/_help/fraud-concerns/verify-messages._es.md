@@ -14,43 +14,38 @@ Verifique los datos del remitente: los correos electrónicos de Login.gov se env
 
 
 <div class="grid-row grid-gap">
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-correct.html
-      image_alt_text='Ejemplo de correo electrónico que destaca no-reply@login.gov como el correo electrónico legítimo'
-      image='/assets/img/fraud-concerns/es/login-email-address-real-esp.svg'
-      text='Correo electrónico legítimo de login.gov'
-    %}
-  </div>
-  <div class="tablet:grid-co∂l">
-    {%
-      include components/image-example-incorrect.html
-      image_alt_text='Ejemplo de correo electrónico que destaca login@logingov.net como un correo electrónico fraudulento.'
-      image='/assets/img/fraud-concerns/es/login-email-address-fake-esp.svg'
-      text='Dirección de correo electrónico fraudulento'
-    %}
-  </div>
+  {%
+    include components/image-example-correct.html
+    image_alt_text='Ejemplo de correo electrónico que destaca no-reply@login.gov como el correo electrónico legítimo'
+    class='display-inline-block margin-right-5'
+    image='/assets/img/fraud-concerns/es/login-email-address-real-esp.svg'
+    text='Correo electrónico legítimo de login.gov'
+  %}
+  {%
+    include components/image-example-incorrect.html
+    image_alt_text='Ejemplo de correo electrónico que destaca login@logingov.net como un correo electrónico fraudulento.'
+    class='display-inline-block'
+    image='/assets/img/fraud-concerns/es/login-email-address-fake-esp.svg'
+    text='Dirección de correo electrónico fraudulento'
+  %}
 </div>
 
 Si recibe un mensaje de texto o un correo electrónico no solicitado, no haga clic en ningún enlace ni responda al mensaje. Login.gov solo le enviará mensajes de texto si realiza alguna acción en su cuenta, como solicitar un código de un solo uso o añadir un número de teléfono.
 
 <div class="grid-row grid-gap">
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-correct.html
-      image_alt_text='Ejemplo de correo electrónico que destaca no-reply@login.gov'
-      image='/assets/img/fraud-concerns/es/login-sms-real-es.svg'
-      text='Mensaje de texto legítimo de login.gov'
-    %}
-  </div>
-  <div class="tablet:grid-co∂l">
-    {%
-      include components/image-example-incorrect.html
-      image_alt_text='Ejemplo de correo electrónico que destaca login@logingov.net'
-      image='/assets/img/fraud-concerns/es/login-sms-fake-es.svg'
-      text='Mensaje de texto fraudulento'
-    %}
-  </div>
+  {%
+    include components/image-example-correct.html
+    image_alt_text='Ejemplo de correo electrónico que destaca no-reply@login.gov'
+    class='margin-right-5'
+    image='/assets/img/fraud-concerns/es/login-sms-real-es.svg'
+    text='Mensaje de texto legítimo de login.gov'
+  %}
+  {%
+    include components/image-example-incorrect.html
+    image_alt_text='Ejemplo de correo electrónico que destaca login@logingov.net'
+    image='/assets/img/fraud-concerns/es/login-sms-fake-es.svg'
+    text='Mensaje de texto fraudulento'
+  %}
 </div>
 
 **Entre las señales de mensajes fraudulentos se incluyen:**
@@ -80,25 +75,22 @@ Los estafadores crean sitios web falsos diseñados para parecerse a páginas gub
 Antes de iniciar sesión, tómese un momento para verificar que la dirección del sitio web sea correcta; debe terminar en .gov (por ejemplo, login.gov).
 
 <div class="grid-row grid-gap">
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-correct.html
-      image_alt_text='Ventana del navegador que resalta secure.login.gov'
-      image='/assets/img/fraud-concerns/es/login-URL-real-es.svg'
-      text='URL legítima de login.gov'
-    %}
-  </div>
-  <div class="tablet:grid-col">
-    {%
-      include components/image-example-incorrect.html
-      image_alt_text='Ventana del navegador con ssalogin.org resaltado'
-      image='/assets/img/fraud-concerns/es/login-URL-fake-es.svg'
-      text='Sitio web fraudulento'
-    %}
-  </div>
+  {%
+    include components/image-example-correct.html
+    image_alt_text='Ventana del navegador que resalta secure.login.gov'
+    class='margin-right-5'
+    image='/assets/img/fraud-concerns/es/login-URL-real-es.svg'
+    text='URL legítima de login.gov'
+  %}
+  {%
+    include components/image-example-incorrect.html
+    image_alt_text='Ventana del navegador con ssalogin.org resaltado'
+    image='/assets/img/fraud-concerns/es/login-URL-fake-es.svg'
+    text='Sitio web fraudulento'
+  %}
 </div>
 
-Busca un icono de candado o «https://» en la barra de direcciones de tu navegador para confirmar que tienes una conexión segura. Mantente alerta ante errores ortográficos, caracteres adicionales o terminaciones de dominio inusuales, como login.gov.co o login-gov.com.
+Busca un icono de candado o `https://` en la barra de direcciones de tu navegador para confirmar que tienes una conexión segura. Mantente alerta ante errores ortográficos, caracteres adicionales o terminaciones de dominio inusuales, como login.gov.co o login-gov.com.
 
 ## ¿Cómo puedo reportar un sitio web o un mensaje sospechoso?
 

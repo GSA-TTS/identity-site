@@ -4,10 +4,10 @@ include
 - image
 - show_do_label
 - text
-- bordered_image
+- class
 {% endcomment %}
 
-<div class="usa-image-example">
+<div class="usa-image-example {{ include.class }}">
   <figure class="usa-image-example__figure">
     <img
     alt="{{ include.image_alt_text }}"
