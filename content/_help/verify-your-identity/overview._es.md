@@ -26,7 +26,7 @@ La verificación de identidad es el proceso en el que comprueba que se trata de 
 ## ¿Qué necesito para verificar mi identidad?
 
 Para verificar su identidad con Login.gov, necesitará su:
-{% include components/large-icon-check-list.html large_icon=verify_document items=page.verify_identity_list image_alt_text='verify-document' image='/assets/img/verify-document.svg' %}
+{% include components/large-icon-check-list.html large_icon=verify_document items=page.verify_identity_list image_alt_text='' image='/assets/img/verify-document.svg' %}
 
 Si no tiene todos estos requisitos, contacte con la agencia a la que está intentando acceder para saber lo que puede hacer en ese caso.
 

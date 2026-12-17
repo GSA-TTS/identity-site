@@ -35,7 +35,7 @@ Identity verification is the process where you prove you are you — and not som
 ## What do I need to verify my identity?
 
 To verify your identity with Login.gov, you will need a:
-{% include components/large-icon-check-list.html large_icon=verify_document items=page.verify_identity_list image_alt_text='verify-document' image='/assets/img/verify-document.svg' %}
+{% include components/large-icon-check-list.html large_icon=verify_document items=page.verify_identity_list image_alt_text='' image='/assets/img/verify-document.svg' %}
 
 If you don’t have all of these requirements, contact the agency you are trying to access to find out what you can do instead.
 
