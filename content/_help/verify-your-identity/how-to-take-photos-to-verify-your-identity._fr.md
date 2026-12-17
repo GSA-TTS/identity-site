@@ -25,6 +25,7 @@ Vous avez besoin d’un téléphone ou d’une tablette avec caméra pour prendr
           show_dont_label=false
           image_alt_text='ID is placed on a white background.'
           image='/assets/img/help/id-dos-and-donts/id-dont-white-background.png'
+          image_class='usa-image-example__image--bordered'
           text='Utiliser un fond blanc'
         %}
       </div>
@@ -34,6 +35,7 @@ Vous avez besoin d’un téléphone ou d’une tablette avec caméra pour prendr
           show_dont_label=false
           image_alt_text='ID is placed on a textured background.'
           image='/assets/img/help/id-dos-and-donts/id-dont-textured-background.png'
+          image_class='usa-image-example__image--bordered'
           text="Utiliser un fond texturé ou à motif"
         %}
       </div>
@@ -57,6 +59,7 @@ Vous avez besoin d’un téléphone ou d’une tablette avec caméra pour prendr
           show_dont_label=false
           image_alt_text='ID edges are cropped out.'
           image='/assets/img/help/id-dos-and-donts/id-dont-cropped.png'
+          image_class='usa-image-example__image--bordered'
           text='Rogner les bords de votre pièce d’identité'
         %}
       </div>

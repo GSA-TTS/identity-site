@@ -25,6 +25,7 @@ redirect_from:
           show_dont_label=true
           image_alt_text='ID is placed on a white background.'
           image='/assets/img/help/id-dos-and-donts/id-dont-white-background.png'
+          image_class='usa-image-example__image--bordered'
           text='使用白色背景'
         %}
       </div>
@@ -34,6 +35,7 @@ redirect_from:
           show_dont_label=true
           image_alt_text='ID is placed on a textured background.'
           image='/assets/img/help/id-dos-and-donts/id-dont-textured-background.png'
+          image_class='usa-image-example__image--bordered'
           text="使用有纹路或图案的背景"
         %}
       </div>
@@ -57,6 +59,7 @@ redirect_from:
           show_dont_label=true
           image_alt_text='ID edges are cropped out.'
           image='/assets/img/help/id-dos-and-donts/id-dont-cropped.png'
+          image_class='usa-image-example__image--bordered'
           text='裁掉你 ID 的四边'
         %}
       </div>

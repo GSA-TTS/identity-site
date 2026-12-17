@@ -5,13 +5,14 @@ include
 - show_dont_label
 - text
 - class
+- image_class
 {% endcomment %}
 
 <div class="usa-image-example {{ include.class }}">
   <figure class="usa-image-example__figure">
     <img
     alt="{{ include.image_alt_text }}"
-    class="usa-image-example__image"
+    class="usa-image-example__image {{ include.image_class }}"
     src="{{ site.baseurl }}{{ include.image }}"
     />
     <figcaption class="usa-image-example__figcaption margin-bottom-4">
