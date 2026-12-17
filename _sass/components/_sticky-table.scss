@@ -4,6 +4,9 @@
 .usa-prose .usa-table--sticky-header {
   position: relative;
 
+  thead {
+    z-index: 2;
+  }
   .usa-table__header--sticky,
   thead th.usa-table__header--sticky {
     background-color: color('white');
