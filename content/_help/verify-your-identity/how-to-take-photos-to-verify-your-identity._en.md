@@ -23,18 +23,20 @@ You need a phone or tablet with a camera to take photos of your ID using Login.g
       <div class="tablet:grid-col">
         {%
           include components/image-example-incorrect.html
+          show_dont_label=true
           image_alt_text='ID is placed on a white background.'
           image='/assets/img/help/id-dos-and-donts/id-dont-white-background.png'
-          bordered_image=true
+          image_class='usa-image-example__image--bordered'
           text='Use a white background'
         %}
       </div>
       <div class="tablet:grid-col">
         {%
           include components/image-example-incorrect.html
+          show_dont_label=true
           image_alt_text='ID is placed on a textured background.'
           image='/assets/img/help/id-dos-and-donts/id-dont-textured-background.png'
-          bordered_image=true
+          image_class='usa-image-example__image--bordered'
           text="Use textured, patterned backgrounds."
         %}
       </div>
@@ -46,6 +48,7 @@ You need a phone or tablet with a camera to take photos of your ID using Login.g
       <div class="tablet:grid-col">
         {%
           include components/image-example-incorrect.html
+          show_dont_label=true
           image_alt_text='ID has a glare and shadows cast over it.'
           image='/assets/img/help/id-dos-and-donts/id-dont-shadow.png'
           text='Use photos with glare or shadows'
@@ -54,9 +57,10 @@ You need a phone or tablet with a camera to take photos of your ID using Login.g
       <div class="tablet:grid-col">
         {%
           include components/image-example-incorrect.html
+          show_dont_label=true
           image_alt_text='ID edges are cropped out.'
           image='/assets/img/help/id-dos-and-donts/id-dont-cropped.png'
-          bordered_image=true
+          image_class='usa-image-example__image--bordered'
           text='Crop the edges of your ID'
         %}
       </div>
@@ -68,6 +72,7 @@ You need a phone or tablet with a camera to take photos of your ID using Login.g
       <div class="tablet:grid-col">
         {%
           include components/image-example-correct.html
+          show_do_label=true
           image_alt_text="ID front is centered in the camera frame and placed on a dark background."
           image="/assets/img/help/id-dos-and-donts/id-do-front.png"
           text="Line up your ID with the guidelines"
@@ -76,6 +81,7 @@ You need a phone or tablet with a camera to take photos of your ID using Login.g
       <div class="tablet:grid-col">
         {%
           include components/image-example-correct.html
+          show_do_label=true
           image_alt_text="ID back is centered in the camera frame and placed on a dark background."
           image="/assets/img/help/id-dos-and-donts/id-do-back.png"
           text="Check that the barcode is not damaged or dirty"

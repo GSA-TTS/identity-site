@@ -1,51 +1,101 @@
 ---
 layout: help
-title: Comment puis-je m’assurer que les messages que je reçois sont authentiques ?
+title: Comment repérer les faux messages ou les faux sites web ?
 category: fraud-concerns
 permalink: /fr/help/fraud-concerns/verify-messages/
 order: 2
 ---
 
-Les escrocs créent souvent des courriels, des SMS ou des appels téléphoniques qui semblent provenir d'un organisme gouvernemental. Si vous recevez un message et que vous n'êtes pas sûr de sa légitimité, suivez ces étapes :
+## E-mails et SMS frauduleux
 
-{: .number-list}
+Login.gov ne vous envoie d’e-mail que lorsque vous modifiez les informations de votre compte, par exemple votre mot de passe ou votre adresse e-mail.
 
-1. Vérifiez les informations de l’expéditeur
-  - Courriel : Les adresses courriel officielles des organismes se terminent généralement par .gov (par exemple, nom@organisme.gov).
-  - Appels téléphoniques : L’affichage du numéro peut être falsifié ; ne vous fiez donc pas uniquement au numéro.
-  - SMS : La plupart des organismes ne demandent pas d’informations sensibles par SMS.
+Vérifiez les coordonnées de l'expéditeur : les e-mails de Login.gov sont uniquement envoyés depuis l'adresse **`no-reply@login.gov`** .
 
-2. Soyez vigilant face aux signes de messages frauduleux
-  - Langage urgent comme « Agissez maintenant » ou « Action immédiate requise »
-  - Demandes d’informations personnelles, telles que votre numéro de sécurité sociale ou vos coordonnées bancaires
-  - Menaces d’arrestation, de perte de prestations ou de poursuites judiciaires
-  - Demandes de paiement par cartes-cadeaux, virements bancaires ou crypto monnaie
+<div class="grid-row grid-gap">
+  {%
+    include components/image-example-correct.html
+    image_alt_text='Exemple de courriel indiquant que no-reply@login.gov'
+    class='display-inline-block margin-right-5'
+    image='/assets/img/fraud-concerns/fr/login-email-address-real-fr.svg'
+    text='E-mail légitime de login.gov'
+  %}
+  {%
+    include components/image-example-incorrect.html
+    image_alt_text='Exemple de courriel mettant en évidence login@logingov.net'
+    class='display-inline-block'
+    image='/assets/img/fraud-concerns/fr/login-email-address-fake-fr.svg'
+    text='Adresse e-mail frauduleuse'
+  %}
+</div>
 
-3. Ne cliquez pas sur les liens et ne téléchargez pas les pièces jointes
-  - Les escrocs incluent souvent des liens ou des fichiers malveillants dans leurs courriels et SMS.
-  - Évitez de cliquer sur les liens ou de télécharger les pièces jointes tant que vous n'avez pas vérifié l'authenticité du message.
+Si vous recevez un SMS ou un e-mail non sollicité, ne cliquez sur aucun lien et ne répondez pas au message. Login.gov ne vous enverra de SMS que si vous effectuez une opération sur votre compte, comme demander un code à usage unique ou ajouter un numéro de téléphone. 
 
-4. Vérifiez auprès de sources officielles
-  - Appelez-nous directement : utilisez le numéro officiel indiqué sur notre [page Contact](/fr/contact/).
-  - Vérifiez votre compte : connectez-vous via le site web officiel [Login.gov](https://login.gov/fr/), plutôt qu’en cliquant sur les liens contenus dans le message suspect.
+<div class="grid-row grid-gap">
+  {%
+    include components/image-example-correct.html
+    image_alt_text='Exemple de SMS légitime de Login.gov : Login.gov : Ne partagez ce code avec personne. Votre code est 244251. Il expire dans 10 minutes.'
+    class='margin-right-5'
+    image='/assets/img/fraud-concerns/fr/login-sms-real-fr.svg'
+    text='Message texte légitime de Login.gov'
+  %}
+  {%
+    include components/image-example-incorrect.html
+    image_alt_text='Exemple de texto frauduleux qui dit URGENT : Cliquez ici pour accéder à votre dernier document de prestations Login.gov'
+    image='/assets/img/fraud-concerns/fr/login-sms-fake-fr.svg'
+    text='SMS frauduleux'
+  %}
+</div>
 
-5. Signaler la fraude
-   - Pour signaler un vol d'identité :
-     - Site web : [IdentityTheft.gov](https://www.identitytheft.gov/){:class="usa-link--external"}, géré par la FTC
-     - Téléphone : 1-877-438-4338
-   - Pour signaler un crime en ligne ou un cybercrime :
-     - [Centre de signalement des crimes sur Internet (IC3)](https://www.ic3.gov/){:class="usa-link--external"}
-     - Bureaux extérieurs du FBI
-   - Pour signaler une fraude aux programmes fédéraux (par exemple, les prestations de santé) :
-     - [Ligne d'assistance téléphonique du Bureau de l'inspecteur général du HHS en cas de fraude](https://oig.hhs.gov/fraud/report-fraud/){:class="usa-link--external"}
-     - Téléphone : 1-800-HHS-TIPS (1-800-447-8477)
-   - Pour signaler d'autres crimes graves d'usurpation d'identité :
-     - [Bureaux de terrain du Secret Service américain](https://www.secretservice.gov/contact/field-offices/){:class="usa-link--external"}
+**Voici quelques signes pouvant indiquer qu’un message est frauduleux :**
 
-Votre prudence protège vos renseignements personnels et contribue à prévenir la fraude.
+* Des formules pressantes telles que « Agissez dès maintenant » ou « Vous devez agir immédiatement »   
+* Des demandes de renseignements personnels, comme votre numéro de sécurité sociale ou vos coordonnées bancaires.  
+* Des menaces d'arrestation, de perte de prestations ou de poursuites judiciaires  
+* Des demandes de paiement par cartes-cadeaux, virements bancaires ou cryptomonnaies  
+* Des avis concernant les relevés de prestations
+
+Login.gov ne vous enverra JAMAIS d'informations relatives à vos prestations. 
+
+<div class="grid-row grid-gap">
+  <div class="tablet:grid-col">
+    {%
+      include components/image-example-incorrect.html
+      image_alt_text='Une image d’un courriel frauduleux qui prétend provenir de Login.gov'
+      image='/assets/img/fraud-concerns/fr/login-email-fake-french.svg'
+      text='E-mail frauduleuse'
+    %}
+  </div>
+</div>
+
+## Faux sites web et portails en ligne
+Certaines arnaques utilisent des sites web frauduleux conçus pour ressembler à des pages gouvernementales officielles.
+
+**Vérifiez l'URL**
+
+Avant de vous connecter, prenez un moment pour vérifier que l'adresse du site web est correcte ; elle doit se terminer par .gov (par exemple, login.gov).
+
+<div class="grid-row grid-gap">
+  {%
+    include components/image-example-correct.html
+    image_alt_text='Exemple de courriel indiquant que no-reply@login.gov est l’adresse légitime'
+    class='margin-right-5'
+    image='/assets/img/fraud-concerns/fr/login-URL-real-fr.svg'
+    text='URL légitime de login.gov'
+  %}
+  {%
+    include components/image-example-incorrect.html
+    image_alt_text='Exemple de courriel mettant en évidence login@logingov.net'
+    image='/assets/img/fraud-concerns/fr/login-URL-fake-fr.svg'
+    text='Site web frauduleux'
+  %}
+</div>
+
+Vérifiez la présence d'une icône de cadenas ou de la mention `https://` dans la barre d'adresse de votre navigateur pour confirmer que vous disposez d'une connexion sécurisée. Soyez vigilant face aux fautes d'orthographe, aux caractères supplémentaires ou aux extensions de domaine inhabituelles, telles que login.gov.co ou login-gov.com
+
+## Comment signaler un site web ou un message suspect?
+Si vous avez un doute quant à l'authenticité d'un message provenant de Login.gov, ne cliquez sur aucun lien, n'appelez aucun numéro de téléphone indiqué et ne téléchargez aucune pièce jointe. Transférez plutôt l'e-mail dans son intégralité à l'adresse `phishing@gsa.gov`.
 
 ## Articles connexes
-
+* [Aide concernant des organismes spécifiques](/fr/help/specific-agencies/overview/)
 * [Comment protéger mon compte contre la fraude ?](/fr/help/fraud-concerns/protect-account-from-fraud/)
-* [Aide avec les organismes](/fr/help/specific-agencies/overview/)
-

@@ -1,16 +1,18 @@
 {% comment %}
 include
 - image_alt_text
-- image 
+- image
+- show_do_label
 - text
-- bordered_image
+- class
+- image_class
 {% endcomment %}
 
-<div class="usa-image-example">
+<div class="usa-image-example {{ include.class }}">
   <figure class="usa-image-example__figure">
     <img
     alt="{{ include.image_alt_text }}"
-    class="usa-image-example__image"
+    class="usa-image-example__image {{ include.image_class }}"
     src="{{ site.baseurl }}{{ include.image }}"
     />
     <figcaption class="usa-image-example__figcaption margin-bottom-4">
@@ -21,17 +23,20 @@ include
           </span>
           <div class="usa-icon-list__content">
             {% case page.lang %}
-            {% when "en" %}
-            <strong class="text-success">DO:</strong> {{ include.text }}
-            {% when "es" %}
-            <strong class="text-success">SÍ:</strong> {{ include.text }}
-            {% when "fr" %}
-            <strong class="text-success">MAIS :</strong> {{ include.text }}
-            {% when "zh" %}
-            <strong class="text-success">请务必</strong> {{ include.text }}
-            {% else %}
-            {{ include.text }}
+              {% when "en" %}
+              {% assign do_label = "DO:" %}
+              {% when "es" %}
+              {% assign do_label = "SÍ:" %}
+              {% when "fr" %}
+              {% assign do_label = "MAIS :" %}
+              {% when "zh" %}
+              {% assign do_label = "请务必" %}
             {% endcase %}
+            {% if include.show_do_label %}
+              <strong class="text-success">{{ do_label }}</strong> {{ include.text }}
+            {% else %}
+              {{ include.text }}
+            {% endif %}
           </div>
         </li>
       </ul>

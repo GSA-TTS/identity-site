@@ -22,18 +22,20 @@ Necesita un teléfono o una tableta con cámara para tomar las fotografías de s
       <div class="tablet:grid-col">
         {%
           include components/image-example-incorrect.html
+          show_dont_label=false
           image_alt_text='ID is placed on a white background.'
           image='/assets/img/help/id-dos-and-donts/id-dont-white-background.png'
-          bordered_image=true
+          image_class='usa-image-example__image--bordered'
           text='use un fondo de color blanco'
         %}
       </div>
       <div class="tablet:grid-col">
         {%
           include components/image-example-incorrect.html
+          show_dont_label=false
           image_alt_text='ID is placed on a textured background.'
           image='/assets/img/help/id-dos-and-donts/id-dont-textured-background.png'
-          bordered_image=true
+          image_class='usa-image-example__image--bordered'
           text="use un fondo con textura ni con dibujos"
         %}
       </div>
@@ -45,6 +47,7 @@ Necesita un teléfono o una tableta con cámara para tomar las fotografías de s
       <div class="tablet:grid-col">
         {%
           include components/image-example-incorrect.html
+          show_dont_label=false
           image_alt_text='ID has a glare and shadows cast over it.'
           image='/assets/img/help/id-dos-and-donts/id-dont-shadow.png'
           text='use fotos con reflejos o sombras'
@@ -53,9 +56,10 @@ Necesita un teléfono o una tableta con cámara para tomar las fotografías de s
       <div class="tablet:grid-col">
         {%
           include components/image-example-incorrect.html
+          show_dont_label=false
           image_alt_text='ID edges are cropped out.'
           image='/assets/img/help/id-dos-and-donts/id-dont-cropped.png'
-          bordered_image=true
+          image_class='usa-image-example__image--bordered'
           text='recorte los bordes de su identificación'
         %}
       </div>
@@ -67,6 +71,7 @@ Necesita un teléfono o una tableta con cámara para tomar las fotografías de s
       <div class="tablet:grid-col">
         {%
           include components/image-example-correct.html
+          show_do_label=true
           image_alt_text="ID front is centered in the camera frame and placed on a dark background."
           image="/assets/img/help/id-dos-and-donts/id-do-front.png"
           text="Alinee su identificación con las marcas de guía"
@@ -75,6 +80,7 @@ Necesita un teléfono o una tableta con cámara para tomar las fotografías de s
       <div class="tablet:grid-col">
         {%
           include components/image-example-correct.html
+          show_do_label=true
           image_alt_text="ID back is centered in the camera frame and placed on a dark background."
           image="/assets/img/help/id-dos-and-donts/id-do-back.png"
           text="Revise que el código de barras no esté dañado ni sucio"

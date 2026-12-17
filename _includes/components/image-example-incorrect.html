@@ -2,15 +2,17 @@
 include
 - image_alt_text
 - image 
+- show_dont_label
 - text
-- bordered_image
+- class
+- image_class
 {% endcomment %}
 
-<div class="usa-image-example">
+<div class="usa-image-example {{ include.class }}">
   <figure class="usa-image-example__figure">
     <img
     alt="{{ include.image_alt_text }}"
-    class="usa-image-example__image"
+    class="usa-image-example__image {{ include.image_class }}"
     src="{{ site.baseurl }}{{ include.image }}"
     />
     <figcaption class="usa-image-example__figcaption margin-bottom-4">
@@ -22,16 +24,19 @@ include
           <div class="usa-icon-list__content">
             {% case page.lang %}
             {% when "en" %}
-            <strong class="text-error">DON’T:</strong> {{ include.text }}
+            {% assign dont_label = "DON’T:" %}
             {% when "es" %}
-            <strong class="text-error">NO</strong> {{ include.text }}
+            {% assign dont_label = "NO" %}
             {% when "fr" %}
-            <strong class="text-error">NE PAS</strong> {{ include.text }}
+            {% assign dont_label = "NE PAS" %}
             {% when "zh" %}
-            <strong class="text-error">请勿</strong> {{ include.text }}
+            {% assign dont_label = "请勿" %}
+            {% endcase %}
+            {% if include.show_dont_label %}
+            <strong class="text-error">{{ dont_label }}</strong> {{ include.text }}
             {% else %}
             {{ include.text }}
-            {% endcase %}
+            {% endif %}
           </div>
         </li>
       </ul>
