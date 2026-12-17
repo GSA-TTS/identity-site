@@ -17,13 +17,9 @@ order: 2
 
 1. 选择一个可以安装应用程序的设备，比如电脑或移动设备（手机或平板电脑）。
 
-2. 在设备上下载并安装一个身份证实应用程序。常见的一些选项包括：
-
-   * 安卓选项：[Google Authenticator](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en), [Authy](https://authy.com/), [LastPass](https://lastpass.com/), [1Password](https://1password.com/).
-   * iOS选项：[Google Authenticator](https://itunes.apple.com/us/app/google-authenticator/id388497605?mt=8), [Authy](https://authy.com/), [LastPass](https://lastpass.com/), [1Password](https://1password.com/).
-   * Windows app: [1Password](https://1password.com/), [OTP Manager](https://apps.microsoft.com/detail/9nblggh6hngn?hl=zh-cn&gl=US).
-   * Mac app: [1Password](https://1password.com/), [Dashlane](https://apps.apple.com/us/app/dashlane-password-manager/id517914548?l=zh-Hant-TW&platform=mac).
-   * Chrome 扩展程序: [Authenticator](https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai?hl=en)
+2. 在设备应用商店搜索身份验证应用，确认选用正规应用，按指引下载并完成设置。 
+   
+   Login.gov 不拥有、不管理任何身份验证应用程序。
 
 3. 打开一个新的浏览器，在 <https://secure.login.gov/zh> 登录你的 Login.gov 账户。
 

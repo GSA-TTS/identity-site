@@ -17,12 +17,9 @@ Si vous choisissez cette option de sécurité, suivez les étapes suivantes pour
 
 1. Choisissez un appareil, tel qu'un ordinateur ou un appareil mobile (téléphone ou tablette), sur lequel vous pouvez installer des applications.
 
-2. Téléchargez et installez une application d'authentification sur votre appareil. Voici quelques options courantes :
-   * Options pour Android : [Google Authenticator](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=en), [Authy](https://authy.com/), [LastPass](https://lastpass.com/), [1Password](https://1password.com/).
-   * Options pour iOS : [Google Authenticator](https://itunes.apple.com/us/app/google-authenticator/id388497605?mt=8), [Authy](https://authy.com/), [LastPass](https://lastpass.com/), [1Password](https://1password.com/).
-   * Applications Windows : [1Password](https://1password.com/), [OTP Manager](https://apps.microsoft.com/detail/9nblggh6hngn?hl=fr-fr&gl=US).
-   * Applications Mac : [1Password](https://1password.com/), [Dashlane](https://apps.apple.com/us/app/dashlane-password-manager/id517914548?l=fr-FR&platform=mac).
-   * Extensions Chrome : [Authenticator](https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai?hl=en).
+2. Cherchez dans la boutique d’applications de votre appareil les options d’authentification. Veillez à identifier une application légitime. Suivez les étapes pour la télécharger et la configurer. 
+   
+   Login.gov ne possède ni ne gère d’application d’authentification.
 
 3. Ouvrez un nouveau navigateur et connectez-vous à votre compte Login.gov à l'adresse <https://secure.login.gov/fr/>.
 
