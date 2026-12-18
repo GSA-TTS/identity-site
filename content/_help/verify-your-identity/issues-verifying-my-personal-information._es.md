@@ -5,11 +5,11 @@ permalink: /es/help/verify-your-identity/issues-verifying-my-personal-informatio
 order: 3
 id_info_list:
 - Su nombre, fecha de nacimiento y la información en su identificación estén escritos correctamente.
-- Su número de Seguro Social se haya ingresado correctamente.
+- Su número de Seguro Social o número de Identificación Personal del Contribuyente (ITIN) se ingresó correctamente.
 - Su dirección sea la correcta y esté actualizada.
 ---
 
-Después de verificar su identificación, ingrese su número de Seguro Social y verificaremos la información de su identificación y la que ingresó en registros públicos y privados.
+Después de verificar su identidad, ingresará su número de Seguro Social o número de Identificación Personal del Contribuyente (ITIN) y verificaremos la información en su identificación y la información que ingresó con registros públicos y de propiedad exclusiva.
 
 ## Solución de problemas
 
@@ -19,7 +19,7 @@ Si recibe un mensaje de error que indica que “No pudimos encontrar registros q
 
 {% include components/icon-list.html items=page.id_info_list size='md' icon_color='success' icon_shape='check_circle' %}
 
-Si su dirección o su número del Seguro Social están equivocados, puede modificar su información antes de enviarla de nuevo.
+Si su número de Seguro Social, número de Identificación Personal del Contribuyente (ITIN) o dirección es incorrecto, puede actualizar su información antes de volver a enviarla.
 
 Si su nombre, apellido o fecha de nacimiento no son los correctos, puede ser que se hayan leído incorrectamente en su identificación. Comience de nuevo y agregue de nuevo las fotos de su identificación. Usted no puede cambiar el nombre ni la fecha de nacimiento que figuran en su identificación.
 
@@ -27,7 +27,7 @@ Si su nombre, apellido o fecha de nacimiento no son los correctos, puede ser que
 
 Si recibe un mensaje de error que indica que "No pudimos encontrar registros que coincidan con su dirección", compruebe que su dirección es correcta y está actualizada.
 
-Si su dirección actual es distinta de la que aparece en su identificación, puede modificarla después de ingresar su número de Seguro Social.
+Si su dirección actual es diferente de la dirección que aparece en su identificación, puede cambiar su dirección después de ingresar su número de Seguro Social o número de Identificación Personal del Contribuyente (ITIN).
 
 Si su dirección postal no es la misma que la de su domicilio, ingrese la dirección donde vive.
 

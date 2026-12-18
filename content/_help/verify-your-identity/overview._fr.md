@@ -18,7 +18,7 @@ redirect_from:
   - /fr/help/verifying-your-identity/why-do-i-need-to-verify-my-identity/
 verify_identity_list:
 - Permis de conduire américain, permis de conduire mobile (mDL), carte d'identité d'État ou carte de passeport/livret de passeport
-- Un numéro de sécurité sociale
+- Numéro de sécurité sociale ou numéro d’identification fiscale individuel (ITIN)
 - Un numéro de téléphone des États-Unis ou une adresse postale aux États-Unis
 ---
 
@@ -37,7 +37,7 @@ Si vous ne remplissez pas toutes ces conditions, prenez contact avec l’organis
 
 1. Prenez des [photos de votre pièce d’identité en ligne](/fr/help/verify-your-identity/how-to-take-photos-to-verify-your-identity/). Utilisez un [type de pièce d’identité accepté](/fr/help/verify-your-identity/accepted-id-type/). Il peut également vous être demandé de [prendre un selfie](/fr/help/verify-your-identity/issues-taking-a-photo-of-myself/) pour confirmer que vous êtes le titulaire de votre pièce d’identité. Si vous rencontrez des difficultés pour prendre des photos, vous devriez pouvoir [confirmer votre identité en personne](/fr/help/verify-your-identity/verify-your-identity-in-person/) dans un bureau de poste des États-Unis près de chez vous.
 
-1. Saisissez votre numéro de Sécurité sociale et nous vérifierons que vos [renseignements personnels](/fr/help/verify-your-identity/issues-verifying-my-personal-information/) correspondent aux informations enregistrées sur les registres publics et privés.
+1. Saisissez votre numéro de sécurité sociale ou votre ITIN, et nous vérifierons vos [renseignements personnels](/fr/help/verify-your-identity/issues-verifying-my-personal-information/) à l’aide de dossiers publics et exclusifs.
 
 1. [Vérifiez votre numéro de téléphone](/fr/help/verify-your-identity/phone-number/) et recevez un code à usage unique à ce numéro. Certaines agences vous permettent également de [vérifier votre adresse par courrier](/fr/help/verify-your-identity/verify-your-address-by-mail/).
 

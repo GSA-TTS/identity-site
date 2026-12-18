@@ -26,7 +26,7 @@ redirect_from:
 - /help/verifying-your-identity/why-do-i-need-to-verify-my-identity/
 verify_identity_list:
 - U.S. Driver’s license, mobile driver’s license (mDL), state ID, or passport book/card
-- Social Security number
+- Social Security number or Individual Taxpayer Identification Number (ITIN)
 - U.S. phone number or mailing address
 ---
 
@@ -46,7 +46,7 @@ If you don’t have all of these requirements, contact the agency you are trying
 
 1. Take [photos of your ID online](/help/verify-your-identity/how-to-take-photos-to-verify-your-identity/). Use an [accepted ID type](/help/verify-your-identity/accepted-id-type/). In some cases, you’ll be asked to [take a selfie](/help/verify-your-identity/issues-taking-a-photo-of-myself/) to confirm that you are the owner of your ID. If you have trouble taking photos, you may also be able to [verify your identity in person](/help/verify-your-identity/verify-your-identity-in-person/) at a United States Post Office near you.
 
-1. Enter your Social Security number and we will [verify your personal information](/help/verify-your-identity/issues-verifying-my-personal-information/) against public and proprietary records.
+1. Enter your Social Security number or ITIN and we will [verify your personal information](/help/verify-your-identity/issues-verifying-my-personal-information/) against public and proprietary records.
 
 1. [Verify your phone number](/help/verify-your-identity/phone-number/) and send a one-time code to your phone. If that doesn’t work, we may be able to [verify your address by mail](/help/verify-your-identity/verify-your-address-by-mail/) instead.
 
