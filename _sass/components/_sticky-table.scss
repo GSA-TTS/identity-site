@@ -4,12 +4,15 @@
 .usa-prose .usa-table--sticky-header {
   position: relative;
 
+  thead {
+    z-index: 2;
+  }
   .usa-table__header--sticky,
   thead th.usa-table__header--sticky {
     background-color: color('white');
     position: sticky;
     top: 0;
-    z-index: 1;
+    z-index: 2;
 
     &::after {
       content: '';
