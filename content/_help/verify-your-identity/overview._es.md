@@ -17,7 +17,7 @@ redirect_from:
   - /es/help/verifying-your-identity/why-do-i-need-to-verify-my-identity/
 verify_identity_list:
 - Licencia de conducir estadounidense, licencia de conducir móvil (mDL), identificación estatal o pasaporte (libreta/tarjeta)
-- Número de Seguro Social
+- Número de Seguro Social o número de Identificación Personal del Contribuyente (ITIN)
 - Número de teléfono o dirección postal en los EE. UU.
 ---
 
@@ -36,7 +36,7 @@ Si no tiene todos estos requisitos, contacte con la agencia a la que está inten
 
 1. Tome [fotos de su identificación en línea](/es/help/verify-your-identity/how-to-take-photos-to-verify-your-identity/). Use un [tipo de identificación aceptada](/es/help/verify-your-identity/accepted-id-type/). En algunos casos, se le pedirá que [se tome una selfi](/es/help/verify-your-identity/issues-taking-a-photo-of-myself/) para confirmar que es el propietario de su identificación. Si tiene problemas para tomarse fotos, también puede [verificar su identidad en persona](/es/help/verify-your-identity/verify-your-identity-in-person/) en una oficina cercana del Servicio Postal de los Estados Unidos.
 
-1. Ingrese su número de Seguro Social y [verificaremos su información personal](/es/help/verify-your-identity/issues-verifying-my-personal-information/) en registros públicos y privados.
+1. Ingrese su número de Seguro Social o ITIN y [verificaremos su información personal](/es/help/verify-your-identity/issues-verifying-my-personal-information/) con registros públicos y de propiedad exclusiva.
 
 1. [Verifique su número de teléfono](/es/help/verify-your-identity/phone-number/) y reciba un código de un solo uso en su móvil. Algunas agencias permiten [verificar su dirección por correo postal](/es/help/verify-your-identity/verify-your-address-by-mail/).
 

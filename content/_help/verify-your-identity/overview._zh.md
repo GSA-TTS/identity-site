@@ -9,7 +9,7 @@ redirect_from:
   - /zh/help/verify-your-identity/how-to-verify-your-identity/
 verify_identity_list:
 - 美国驾照、移动驾照 (mDL)、州身份证或护照/护照卡
-- 社会保障号码
+- 社会安全号码或个人纳税人识别号码 (ITIN)
 - 美国电话号码或邮政地址
 ---
 
@@ -29,7 +29,7 @@ verify_identity_list:
 1. 在网上[拍摄你的 ID 照片](/zh/help/verify-your-identity/how-to-take-photos-to-verify-your-identity/)。有时会请你[拍你本人的照片](/zh/help/verify-your-identity/issues-taking-a-photo-of-myself/)以确认你是你的身份证件的所有者。如果你拍照片有困难，也可以[前往你附近的美国邮局亲身验证你的身份](/zh/help/verify-your-identity/verify-your-identity-in-person/)。
 1. 使用[可接受的身份证件类型](/zh/help/verify-your-identity/accepted-id-type/)。
 
-1. 输入你的社会保障号码，我们将根据公开和专有记录[验证你的个人信息](/zh/help/verify-your-identity/issues-verifying-my-personal-information/)。
+1. 输入您的社会安全号码或 ITIN，我们将根据公共记录和专有记录[验证您的个人信息](/zh/help/verify-your-identity/issues-verifying-my-personal-information/)。
 
 1. [验证你的电话号码](/zh/help/verify-your-identity/phone-number/) 并向你的手机发送一次性验证码。部分机构允许[你通过邮寄方式验证地址](/zh/help/verify-your-identity/verify-your-address-by-mail/)。
 
