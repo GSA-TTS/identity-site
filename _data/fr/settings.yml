@@ -306,10 +306,10 @@ identifier:
     gsa_link_logo: Page d’accueil de la GSA
     identifier: Identifiant de l’organisme
     links: Liens importants
-    login_gov_logo: Login.gov logo
+    login_gov_logo: Logo de Login.gov
     usa_gov: Informations et services des autorités américaines
-  disclaimer: Un site officiel de la GSA [General Services
-    Administration](https://www.gsa.gov)
+  disclaimer: Proposé par l’[Administration des services généraux des
+    États-Unis](https://www.gsa.gov)
   links:
     about_agency: À propos de la GSA
     accessibility: Aide à l’accessibilité
@@ -318,6 +318,8 @@ identifier:
     no_fear_act: Données au titre de la loi No FEAR
     performance: Rapports sur les performances
     privacy: Politique de confidentialité
+  trademark: Login.gov® et le logo de Login.gov sont des marques déposées de
+    l’Administration des services généraux des États-Unis.
   usa_gov:
     link: Aller sur USA.gov
     text: Vous recherchez des informations et services concernant les autorités
