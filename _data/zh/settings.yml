@@ -274,7 +274,7 @@ identifier:
     links: 重要链接
     login_gov_logo: Login.gov 标志
     usa_gov: 美国政府信息与服务
-  disclaimer: 的官方网站[联邦总务管理局](https://www.gsa.gov)
+  disclaimer: 由[美国联邦总务管理局](https://www.gsa.gov)提供支持
   links:
     about_agency: 关于 GSA（联邦总务管理局）
     accessibility: 无障碍支持
@@ -283,6 +283,7 @@ identifier:
     no_fear_act: 《联邦雇员反歧视、反报复告示法》数据
     performance: 业绩报告
     privacy: 隐私政策
+  trademark: Login.gov® 和 Login.gov 标志是美国联邦总务管理局的注册商标。
   usa_gov:
     link: 访问 USA.gov
     text: 寻找美国政府信息与服务？
