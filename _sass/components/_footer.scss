@@ -45,3 +45,12 @@
     background: url(../img/system-status/icon-system-status.svg) left center no-repeat;
   }
 }
+
+// Trademark notice in a slim strip below the identifier, one shade darker.
+.footer__trademark {
+  @include u-padding-y(1.5);
+  background-color: color('primary-darkest');
+  color: color('base-lighter');
+  font-size: $base-font-xs;
+  line-height: 1.4;
+}

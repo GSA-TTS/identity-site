@@ -284,8 +284,7 @@ identifier:
     links: Important links
     login_gov_logo: Login.gov logo
     usa_gov: U.S. government information and services
-  disclaimer: An official website of the [General Services
-    Administration](https://www.gsa.gov)
+  disclaimer: Powered by the [U.S. General Services Administration](https://www.gsa.gov)
   links:
     about_agency: About GSA
     accessibility: Accessibility support
@@ -294,6 +293,8 @@ identifier:
     no_fear_act: No FEAR Act data
     performance: Performance reports
     privacy: Privacy policy
+  trademark: Login.gov® and the Login.gov logo are registered trademarks of the
+    U.S. General Services Administration.
   usa_gov:
     link: Visit USA.gov
     text: Looking for U.S. government information and services?
