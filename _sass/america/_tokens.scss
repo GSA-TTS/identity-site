@@ -1,0 +1,115 @@
+// America tokens.
+//
+// The site takes its look from the America app: a warm paper page by day and the navy of the night sky after dark,
+// one deep navy for whatever can be pressed (ivory at night), white sheets with a hairline, pill buttons, a serif
+// for headlines, and a gold accent. Every color below is a custom property so that a component asks for a role
+// ("the page", "a sheet", "what can be pressed") and never for a hex value. Dark follows the visitor's
+// `prefers-color-scheme`.
+//
+// America (expo/src/look.ts)     This site
+// ----------------------------   -------------------------------------------
+// PAPER.page      #FAF8F3        --america-page
+// PAPER.sheet     #FFFFFF        --america-sheet
+// PAPER.wash      #EFECE4        --america-wash
+// PAPER.title     #0D1424        --america-title
+// PAPER.text      #3D4554        --america-text
+// PAPER.quiet     #5E6573        --america-quiet
+// NAVY            #002664        --america-fill, --america-link, --america-band
+// GOLD            #A98B52        --america-gold
+// NIGHT.page      #0A0F26        --america-page (dark)
+// NIGHT.sheet     #151B38        --america-sheet (dark)
+// NIGHT.title     #F4F1EA        --america-title (dark), --america-fill (dark)
+// NIGHT.link      #A9C2FF        --america-link (dark), --america-focus (dark)
+// sun.ts DAY/NIGHT hues          --america-sky
+
+:root {
+  color-scheme: light dark;
+
+  --america-page: #faf8f3;
+  --america-sheet: #fff;
+  --america-wash: #efece4;
+  --america-tile: #f2efe8;
+  --america-title: #0d1424;
+  --america-text: #3d4554;
+  --america-quiet: #5e6573;
+  --america-link: #002664;
+  --america-visited: #54278f;
+  --america-line: rgb(13 20 36 / 10%);
+  --america-rule: rgb(13 20 36 / 20%);
+  --america-line-strong: rgb(13 20 36 / 55%);
+  --america-fill: #002664;
+  --america-fill-hover: #001b47;
+  --america-on-fill: #fff;
+  --america-band: #002664;
+  --america-band-deep: #001b47;
+  --america-on-band: #fff;
+  --america-on-band-quiet: #d3def5;
+  --america-banner: #002664;
+  --america-banner-edge: transparent;
+  --america-gold: #a98b52;
+  --america-focus: #1d5fd1;
+  --america-money: #126d3e;
+  --america-sky: linear-gradient(180deg, #bcd6f5 0%, #d3e3f6 38%, #eaeff3 72%, #faefdc 100%);
+  --america-night-sky: linear-gradient(180deg, #0a1130 0%, #111a44 38%, #1b285c 74%, #3f4f8c 100%);
+  --america-shadow: 0 1px 2px rgb(13 20 36 / 6%), 0 8px 24px rgb(13 20 36 / 6%);
+  --america-info-bg: #e8eefb;
+  --america-info-edge: #3a63c8;
+  --america-success-bg: #e6f3ea;
+  --america-success-edge: #126d3e;
+  --america-warning-bg: #fff3d4;
+  --america-warning-edge: #c96a00;
+  --america-error-bg: #fdeceb;
+  --america-error-edge: #b3261e;
+  --america-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23002664' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E");
+  --america-serif: 'Newsreader Display', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+  --america-sans: 'Public Sans Web', -apple-system, blinkmacsystemfont, 'Segoe UI', roboto, helvetica, arial, sans-serif;
+  --america-radius-sheet: 18px;
+  --america-radius-field: 12px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --america-page: #0a0f26;
+    --america-sheet: #151b38;
+    --america-wash: #10163a;
+    --america-tile: #1b2347;
+    --america-title: #f4f1ea;
+    --america-text: #c8ccdb;
+    --america-quiet: #9ba3b9;
+    --america-link: #a9c2ff;
+    --america-visited: #d0bdff;
+    --america-line: rgb(255 255 255 / 13%);
+    --america-rule: rgb(255 255 255 / 22%);
+    --america-line-strong: rgb(255 255 255 / 48%);
+    --america-fill: #f4f1ea;
+    --america-fill-hover: #fff;
+    --america-on-fill: #0b1433;
+    --america-band: #050816;
+    --america-band-deep: #03050e;
+    --america-on-band-quiet: #b6bfd8;
+    --america-banner: #141b3d;
+    --america-banner-edge: rgb(255 255 255 / 14%);
+    --america-gold: #d1ac6a;
+    --america-focus: #a9c2ff;
+    --america-money: #6fd39a;
+    --america-sky: var(--america-night-sky);
+    --america-shadow: 0 1px 2px rgb(0 0 0 / 30%);
+    --america-info-bg: #14204a;
+    --america-info-edge: #a9c2ff;
+    --america-success-bg: #12301f;
+    --america-success-edge: #6fd39a;
+    --america-warning-bg: #34280f;
+    --america-warning-edge: #f2a33a;
+    --america-error-bg: #3a1816;
+    --america-error-edge: #ff9a8f;
+    --america-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23a9c2ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E");
+  }
+}
+
+@font-face {
+  font-family: 'Newsreader Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(../fonts/newsreader/newsreader-display.woff2) format('woff2');
+}

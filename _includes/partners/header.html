@@ -15,11 +15,14 @@
     <div class="usa-navbar margin-bottom-3">
       <div class="usa-logo partners-logo" id="extended-logo">
         <a href="{{ '/partners/' | prepend: site.baseurl }}" aria-label="Home">
-          <img
-            src="{{ site.baseurl }}/assets/img/partners/partners_logo.svg"
-            class="usa-logo__img partners-logo__img padding-right-2"
-            alt="{{ site.data.[page.lang].settings.accessible_labels.partners_link_logo }}"
-          />
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="{{ site.baseurl }}/assets/img/partners/partners_logo-dark.svg" />
+            <img
+              src="{{ site.baseurl }}/assets/img/partners/partners_logo.svg"
+              class="usa-logo__img partners-logo__img padding-right-2"
+              alt="{{ site.data.[page.lang].settings.accessible_labels.partners_link_logo }}"
+            />
+          </picture>
         </a>
       </div>
 

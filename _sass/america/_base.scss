@@ -1,0 +1,154 @@
+// Page, type and focus. Roles come from tokens.
+
+html {
+  background-color: var(--america-page);
+}
+
+body {
+  color: var(--america-text);
+  background-color: var(--america-page);
+}
+
+main {
+  background: var(--america-page);
+}
+
+::selection {
+  color: var(--america-on-fill);
+  background-color: var(--america-fill);
+}
+
+// Headlines are set in a serif at its one regular weight, as America sets its greeting. Chinese has no serif cut
+// here, so it keeps the sans at a heavier weight rather than a synthesized one.
+h1,
+h2,
+.usa-prose > h1,
+.usa-prose > h2 {
+  font-family: var(--america-serif);
+  font-weight: 400;
+  letter-spacing: -0.022em;
+  color: var(--america-title);
+  text-wrap: balance;
+}
+
+h3,
+h4,
+h5,
+h6,
+.usa-prose > h3,
+.usa-prose > h4 {
+  color: var(--america-title);
+  letter-spacing: -0.005em;
+}
+
+:lang(zh) h1,
+:lang(zh) h2,
+.lang-zh h1,
+.lang-zh h2 {
+  font-family: var(--america-sans);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+main h2,
+.usa-prose > h2 {
+  font-size: clamp(1.75rem, 1.45rem + 1vw, 2.25rem);
+  line-height: 1.2;
+}
+
+.usa-prose > h1,
+.help-article > h1,
+main h1.text-center {
+  font-size: clamp(2rem, 1.6rem + 1.4vw, 2.75rem);
+  line-height: 1.12;
+}
+
+.usa-prose > h3,
+.usa-prose > h4 {
+  font-family: var(--america-sans);
+  font-weight: 700;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+// Links are the navy that can be pressed (ivory-blue at night). Body links stay underlined.
+a,
+.usa-link {
+  color: var(--america-link);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover,
+.usa-link:hover {
+  color: var(--america-link);
+  text-decoration-thickness: 2px;
+}
+
+.usa-link:visited,
+.partners-preview a:visited,
+.usa-prose a:not(.usa-button):visited {
+  color: var(--america-visited);
+}
+
+.usa-link:active,
+a:active {
+  color: var(--america-title);
+}
+
+hr,
+.usa-prose hr {
+  border-color: var(--america-line);
+}
+
+// Focus is a three pixel ring in a color that reads on both pages. It is never removed.
+:root :focus-visible,
+:root :focus {
+  outline: 3px solid var(--america-focus) !important;
+  outline-offset: 3px !important;
+  border-radius: 6px;
+}
+
+// Pointer focus on a mouse click does not draw a ring where the browser would not.
+:root :focus:not(:focus-visible) {
+  outline: none !important;
+}
+
+.usa-skipnav,
+.usa-skipnav:visited {
+  color: var(--america-link);
+  background: var(--america-sheet);
+  border-radius: 999px;
+}
+
+html {
+  @media (prefers-reduced-motion: no-preference) {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .usa-button,
+  .usa-nav__link,
+  .usa-sidenav a,
+  .sign-in-logo,
+  .card a {
+    transition:
+      background-color 0.15s ease,
+      color 0.15s ease,
+      box-shadow 0.15s ease;
+  }
+}
+
+// Native widgets (scrollbars, form controls, autofill) take the page's scheme.
+img {
+  @media (prefers-color-scheme: dark) {
+    // Screenshots and photographs sit a little lower in the night, as the app dims its cards.
+    &:not([src$='.svg']):not(.usa-identifier__logo-img) {
+      filter: brightness(0.92);
+    }
+  }
+}

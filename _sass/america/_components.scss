@@ -1,0 +1,699 @@
+// Components: banner, header, nav, buttons, forms, cards, alerts, tables, footer.
+@use 'uswds-core' as *;
+
+// The U.S. government banner is required. It stays, in the night band.
+.usa-banner {
+  background-color: var(--america-wash);
+  font-family: var(--america-sans);
+}
+
+.usa-banner__header {
+  color: var(--america-on-band);
+  background-color: var(--america-band);
+}
+
+.usa-banner__header-text,
+.usa-banner__header .usa-banner__header-action {
+  color: var(--america-on-band);
+}
+
+.usa-banner__header-action,
+.usa-banner__button,
+.usa-banner__button:hover,
+.usa-banner__button:active,
+.usa-banner__button:visited {
+  color: var(--america-on-band);
+}
+
+.usa-banner__header-action::after,
+.usa-banner__button::after {
+  background-color: var(--america-on-band);
+}
+
+.usa-banner__content {
+  color: var(--america-text);
+}
+
+.usa-banner__content a {
+  color: var(--america-link);
+}
+
+// Top bar: language and sign in.
+.top-navigation,
+.language-search,
+.login-developers-links {
+  background-color: var(--america-wash);
+  border-bottom: 1px solid var(--america-line);
+}
+
+.login-developers-links .links-separator {
+  color: var(--america-quiet);
+}
+
+.language-picker__label--button.usa-accordion__button:not(.usa-banner__button):not(.usa-nav__link) {
+  color: var(--america-link);
+  background-color: var(--america-sheet);
+  border: 1px solid var(--america-line-strong);
+  border-radius: 999px;
+  font-weight: 600;
+  padding: 0.625rem 1rem;
+  line-height: 1.2;
+}
+
+.language-picker__label--button.usa-accordion__button:not(.usa-banner__button):not(.usa-nav__link):hover {
+  color: var(--america-link);
+  background-color: var(--america-tile);
+}
+
+.language-picker .usa-accordion__content {
+  color: var(--america-text);
+  background-color: var(--america-sheet);
+  border: 1px solid var(--america-line);
+  border-radius: 14px;
+  box-shadow: var(--america-shadow);
+  overflow: hidden;
+}
+
+.language-picker--dropdown .language-picker__list li + li {
+  border-top-color: var(--america-line);
+}
+
+.language-picker__list a {
+  color: var(--america-link);
+}
+
+.sign-in-logo.usa-button {
+  color: var(--america-title);
+  background-color: var(--america-sheet);
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1px var(--america-line-strong);
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+
+  &:hover {
+    background-color: var(--america-tile);
+    color: var(--america-title);
+  }
+
+  span {
+    @media (prefers-color-scheme: dark) {
+      background-image: url(../img/logo_sign_in-dark.svg);
+    }
+  }
+}
+
+// Header and primary navigation.
+.usa-header,
+.usa-header--extended {
+  background-color: var(--america-page);
+}
+
+.usa-logo a,
+.usa-logo__help {
+  color: var(--america-title);
+}
+
+.usa-logo__text,
+.help-page .usa-logo__text {
+  color: var(--america-gold);
+}
+
+// Gold on paper is decorative at this size only: the help center wordmark. The words stay readable in the
+// title color for contrast, and the gold is carried by a rule beneath.
+.usa-logo__text,
+.help-page .usa-logo__text {
+  color: var(--america-quiet);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.usa-header--extended .usa-nav {
+  border-top-color: var(--america-line);
+}
+
+.usa-header--extended,
+.usa-header--extended.border-bottom {
+  border-bottom-color: var(--america-line);
+}
+
+.border-bottom-gray {
+  border-bottom-color: var(--america-line);
+}
+
+.usa-nav,
+.usa-nav__inner {
+  background-color: var(--america-page);
+}
+
+.usa-nav__primary > .usa-nav__primary-item > a,
+.usa-nav__primary a:not(.usa-button):not(.usa-current),
+.usa-nav__primary button,
+.usa-nav__primary > .usa-nav__primary-item > button {
+  color: var(--america-text);
+  font-weight: 600;
+}
+
+.usa-nav__primary a:not(.usa-button):hover,
+.usa-nav__primary button:hover,
+.usa-nav__primary > .usa-nav__primary-item > a:hover {
+  color: var(--america-title);
+  background-color: var(--america-tile);
+}
+
+.usa-nav__primary .usa-current,
+.usa-nav__primary > .usa-nav__primary-item > a.usa-current {
+  color: var(--america-title);
+  font-weight: 700;
+}
+
+.usa-header--extended .usa-nav__primary-item > .usa-current::after,
+.usa-header--extended .usa-nav__primary-item > .usa-nav__link:hover::after,
+.usa-nav__primary .usa-current::after {
+  background-color: var(--america-gold);
+  border-radius: 99rem;
+  height: 0.1875rem;
+}
+
+.usa-nav__primary-item {
+  border-top-color: var(--america-line);
+}
+
+.usa-nav__submenu {
+  background-color: var(--america-sheet);
+}
+
+.usa-nav__submenu-item {
+  border-top-color: var(--america-line);
+}
+
+.usa-nav__close img {
+  @media (prefers-color-scheme: dark) {
+    filter: invert(1) brightness(2);
+  }
+}
+
+.usa-menu-btn {
+  color: var(--america-on-fill);
+  background-color: var(--america-fill);
+  border-radius: 999px;
+  margin-right: 0.5rem;
+  padding: 0 1rem;
+  height: 2.5rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.usa-overlay.is-visible {
+  background-color: rgb(5 8 22 / 55%);
+}
+
+// Buttons are pills. The one thing to press is navy by day and ivory at night.
+.usa-button,
+.usa-button:visited {
+  color: var(--america-on-fill);
+  background-color: var(--america-fill);
+  border-radius: 999px;
+  font-weight: 600;
+  padding: 0.8125rem 1.5rem;
+  line-height: 1.2;
+  box-shadow: none;
+}
+
+.usa-button:hover,
+.usa-button.usa-button--hover {
+  color: var(--america-on-fill);
+  background-color: var(--america-fill-hover);
+}
+
+.usa-button:active,
+.usa-button.usa-button--active {
+  color: var(--america-on-fill);
+  background-color: var(--america-fill-hover);
+}
+
+.usa-button--outline,
+.usa-button--outline:visited,
+.usa-button--secondary,
+.usa-button--secondary:visited,
+.usa-button.usa-button-group__item,
+.usa-form a.usa-button.usa-button--outline,
+.usa-button--active.partners-usa-button--active {
+  color: var(--america-link) !important;
+  background-color: transparent !important;
+  box-shadow: inset 0 0 0 1.5px var(--america-link) !important;
+  border: 0;
+}
+
+.usa-button--outline:hover,
+.usa-button--secondary:hover,
+.usa-button.usa-button-group__item:hover {
+  background-color: var(--america-tile) !important;
+  color: var(--america-link) !important;
+}
+
+.usa-button--big {
+  padding: 1rem 2rem;
+  font-size: 1.125rem;
+}
+
+.usa-button:disabled,
+.usa-button[aria-disabled='true'] {
+  color: var(--america-quiet);
+  background-color: var(--america-tile);
+}
+
+// Search.
+.usa-search [type='search'],
+.usa-search__input,
+.usa-search .usa-input {
+  border-radius: 999px 0 0 999px;
+  padding-left: 1.125rem;
+}
+
+.usa-search [type='submit'],
+.usa-search .usa-button {
+  border-radius: 0 999px 999px 0;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.usa-search--big [type='search'] {
+  font-size: 1.0625rem;
+}
+
+// Forms: sheets with a hairline, 12pt corners, labels in the title color.
+.usa-label,
+.usa-fieldset,
+.usa-legend,
+.usa-form label {
+  color: var(--america-title);
+  font-weight: 600;
+}
+
+.usa-input,
+.usa-select,
+.usa-textarea,
+.usa-combo-box__input {
+  color: var(--america-title);
+  background-color: var(--america-sheet);
+  border: 1px solid var(--america-line-strong);
+  border-radius: var(--america-radius-field);
+  height: 3rem;
+  padding: 0.5rem 0.875rem;
+  font-weight: 500;
+}
+
+.usa-textarea {
+  height: 10rem;
+  padding-top: 0.75rem;
+}
+
+.usa-input:hover,
+.usa-select:hover,
+.usa-textarea:hover {
+  border-color: var(--america-title);
+}
+
+.usa-select {
+  background-image: var(--america-chevron);
+  background-position: right 0.875rem center;
+  background-size: 1.25rem;
+  padding-right: 2.75rem;
+}
+
+.usa-input::placeholder,
+.usa-textarea::placeholder {
+  color: var(--america-quiet);
+  opacity: 1;
+}
+
+.usa-input--error,
+.usa-input.usa-input--error {
+  border-color: var(--america-error-edge);
+}
+
+.usa-error-message,
+.usa-hint--required {
+  color: var(--america-error-edge);
+}
+
+.usa-hint {
+  color: var(--america-quiet);
+}
+
+.usa-checkbox__label::before,
+.usa-radio__label::before {
+  background-color: var(--america-sheet);
+  box-shadow: inset 0 0 0 1px var(--america-line-strong);
+}
+
+// Cards and sheets.
+.popular-topics-border {
+  background-color: var(--america-sheet);
+  border: 1px solid var(--america-line);
+  border-radius: var(--america-radius-sheet);
+  box-shadow: var(--america-shadow);
+}
+
+.card img,
+.usa-card__img {
+  background-color: var(--america-sheet);
+}
+
+.usa-card__img {
+  border-radius: 16px;
+  border: 1px solid var(--america-line);
+  overflow: hidden;
+
+  @media (prefers-color-scheme: dark) {
+    background-color: #f4f1ea;
+  }
+}
+
+.card a {
+  color: var(--america-link);
+  text-decoration-thickness: 1px;
+}
+
+.card a:hover {
+  text-decoration-thickness: 2px;
+}
+
+.card p {
+  color: var(--america-text);
+}
+
+.usa-accordion__button:not(.usa-banner__button):not(.usa-nav__link) {
+  color: var(--america-link);
+  background-color: var(--america-sheet);
+  border: 1px solid var(--america-line);
+  border-radius: 14px;
+  font-weight: 600;
+}
+
+.usa-accordion__button:not(.usa-banner__button):not(.usa-nav__link):hover {
+  color: var(--america-link);
+  background-color: var(--america-tile);
+}
+
+.usa-accordion__content {
+  color: var(--america-text);
+  background-color: var(--america-sheet);
+}
+
+.usa-accordion--bordered .usa-accordion__content {
+  border-color: var(--america-line);
+  border-radius: 0 0 14px 14px;
+}
+
+.usa-accordion__button,
+.usa-banner__button,
+.usa-nav__close {
+  &[aria-expanded]:not(.usa-banner__button):not(.usa-nav__link):not(.language-picker__label--button) {
+    @media (prefers-color-scheme: dark) {
+      background-image: none;
+    }
+  }
+}
+
+// Alerts: sheets with a bar and a tint, rounded.
+.usa-alert {
+  color: var(--america-text);
+  background-color: var(--america-sheet);
+  border-left-width: 0.375rem;
+  border-radius: 14px;
+  overflow: hidden;
+
+  .usa-alert__body {
+    color: var(--america-text);
+    background-color: transparent;
+  }
+
+  .usa-alert__body::before {
+    background-color: var(--america-title);
+  }
+
+  .usa-alert__heading {
+    font-family: var(--america-sans);
+    font-weight: 700;
+    letter-spacing: 0;
+    font-size: 1.0625rem;
+    color: var(--america-title);
+  }
+
+  .usa-link {
+    color: var(--america-link);
+  }
+}
+
+.usa-alert--info {
+  background-color: var(--america-info-bg);
+  border-left-color: var(--america-info-edge);
+
+  .usa-alert__body {
+    background-color: var(--america-info-bg);
+  }
+}
+
+.usa-alert--success {
+  background-color: var(--america-success-bg);
+  border-left-color: var(--america-success-edge);
+
+  .usa-alert__body {
+    background-color: var(--america-success-bg);
+  }
+}
+
+.usa-alert--warning {
+  background-color: var(--america-warning-bg);
+  border-left-color: var(--america-warning-edge);
+
+  .usa-alert__body {
+    background-color: var(--america-warning-bg);
+  }
+}
+
+.usa-alert--error {
+  background-color: var(--america-error-bg);
+  border-left-color: var(--america-error-edge);
+
+  .usa-alert__body {
+    background-color: var(--america-error-bg);
+  }
+}
+
+.text-success {
+  color: var(--america-money);
+}
+
+.text-error {
+  color: var(--america-error-edge);
+}
+
+// Tables.
+.usa-table,
+.usa-prose > table {
+  color: var(--america-text);
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.usa-table th,
+.usa-table td,
+.usa-prose > table th,
+.usa-prose > table td {
+  color: var(--america-text);
+  background-color: var(--america-sheet);
+  border: 0;
+  border-bottom: 1px solid var(--america-line);
+}
+
+.usa-table thead th,
+.usa-table thead td,
+.usa-prose > table thead th,
+.usa-table .usa-table__header--sticky,
+.usa-table--sticky-header thead th.usa-table__header--sticky,
+.usa-table-container--scrollable thead th {
+  color: var(--america-title);
+  background-color: var(--america-wash);
+  font-weight: 700;
+  border-bottom: 1px solid var(--america-rule);
+}
+
+.usa-table--sticky-header .usa-table__header--sticky::after,
+.usa-table--sticky-header thead th.usa-table__header--sticky::after {
+  background: var(--america-rule);
+}
+
+.usa-table--striped tbody tr:nth-child(odd) td,
+.usa-prose > .usa-table--striped tbody tr:nth-child(odd) td {
+  background-color: var(--america-tile);
+}
+
+.usa-table-container--scrollable {
+  border: 1px solid var(--america-line);
+  border-radius: 14px;
+}
+
+// Sidenav.
+.usa-sidenav,
+.usa-sidenav__item,
+.usa-sidenav__sublist-item,
+.usa-sidenav > .usa-sidenav__item > .usa-sidenav__sublist {
+  border-color: var(--america-line);
+}
+
+.usa-sidenav a:not(.usa-button):not(.usa-current) {
+  color: var(--america-text);
+  border-radius: 12px;
+}
+
+.usa-sidenav a:not(.usa-button):hover {
+  color: var(--america-title);
+  background-color: var(--america-tile);
+}
+
+.usa-sidenav .usa-current {
+  color: var(--america-title);
+  font-weight: 700;
+  border-radius: 12px;
+}
+
+.usa-sidenav .usa-current::after {
+  background-color: var(--america-gold);
+  border-radius: 99rem;
+  width: 0.25rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 0.25rem;
+}
+
+nav.policy li.active a,
+nav.policy li a:hover {
+  box-shadow: inset 4px 0 0 var(--america-gold);
+}
+
+// Numbered and question lists in help articles: the badge is the one thing to press.
+ol.number-list > li::before,
+ul.help-question-list > li::before {
+  background-color: var(--america-fill);
+  color: var(--america-on-fill);
+}
+
+.page-content__section,
+.page-content__footer,
+header.intro,
+.partners-border {
+  border-color: var(--america-line);
+}
+
+header.intro {
+  border-bottom-color: var(--america-rule);
+}
+
+// Banner that closes a page, and the partners panel.
+.one-account-banner,
+.partners-banner {
+  background-color: var(--america-page);
+}
+
+.one-account-banner__backdrop,
+.partners-banner__backdrop {
+  background-color: var(--america-banner);
+  border-radius: 24px;
+  box-shadow: inset 0 0 0 1px var(--america-banner-edge);
+}
+
+.one-account-banner__tagline,
+.partners-banner__tagline {
+  font-family: var(--america-serif);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  color: var(--america-on-band);
+}
+
+.one-account-banner__link,
+.partners-banner__link,
+.one-account-banner__link:visited,
+.partners-banner__link:visited {
+  color: var(--america-on-band);
+  font-weight: 600;
+  background-image: url(../img/partners/white-caret.svg);
+}
+
+.one-account-banner .usa-button--big,
+.partners-banner .usa-button--big {
+  color: #0b1433;
+  background-color: #f4f1ea;
+
+  &:hover {
+    color: #0b1433;
+    background-color: #fff;
+  }
+}
+
+.partners-blue-box {
+  background: var(--america-band);
+  color: var(--america-on-band);
+  border-radius: 24px;
+}
+
+.already-have-an-account-banner .one-account-banner__content:nth-child(2) {
+  border-color: rgb(255 255 255 / 30%);
+}
+
+// Footer: wash and hairline, then the identifier in the night band.
+.footer {
+  background-color: var(--america-wash);
+  border-top: 1px solid var(--america-line);
+}
+
+.footer-navigation h2,
+.footer-navigation a {
+  color: var(--america-link);
+}
+
+.footer-navigation h2 {
+  color: var(--america-title);
+  font-family: var(--america-sans);
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.system-status {
+  border-top-color: var(--america-line);
+}
+
+.usa-identifier {
+  color: var(--america-on-band);
+  background-color: var(--america-band);
+}
+
+.usa-identifier__identity-domain,
+.usa-identifier__identity-disclaimer,
+.usa-identifier__identity-disclaimer a {
+  color: var(--america-on-band);
+}
+
+.usa-identifier__required-link,
+.usa-identifier__required-link:visited,
+.usa-identifier__section--usagov a,
+.usa-identifier__section--usagov a:visited {
+  color: var(--america-on-band);
+}
+
+.usa-identifier__required-link:hover,
+.usa-identifier__section--usagov a:hover {
+  color: var(--america-on-band-quiet);
+}
+
+.footer__trademark {
+  background-color: var(--america-band-deep);
+  color: var(--america-on-band-quiet);
+}
+
+.usa-identifier :focus-visible {
+  outline-color: #fff !important;
+}

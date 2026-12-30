@@ -1,0 +1,197 @@
+// Pages: the hero is America's sky, light by day and the night sky after dark.
+
+.hero.usa-section--dark {
+  background-color: var(--america-page);
+  background-image: var(--america-sky);
+  color: var(--america-title);
+
+  h1,
+  h2,
+  h3,
+  p,
+  a,
+  a:visited,
+  .hero__title,
+  .hero__description {
+    color: var(--america-title);
+  }
+
+  .hero__description {
+    color: var(--america-text);
+  }
+
+  .hero__title {
+    font-size: clamp(2.125rem, 1.6rem + 2vw, 3.25rem);
+    line-height: 1.06;
+    letter-spacing: -0.03em;
+  }
+
+  &.hero--search {
+    .hero__title {
+      font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+      margin-bottom: 1.5rem;
+    }
+  }
+}
+
+// Two pages draw their artwork on the hero itself. Keep it, and put the sky behind it.
+@media (min-width: 64em) {
+  .hero.usa-section--dark.who-uses-login {
+    background-image: url(../img/who-uses-login/who-uses-illo-header/who-uses-illo-header@2x.png), var(--america-sky);
+    background-position:
+      right center,
+      0 0;
+    background-size:
+      45%,
+      100% 100%;
+    background-repeat: no-repeat;
+  }
+
+  .hero.usa-section--dark.create-an-account {
+    background-image: url(../img/create-an-account/header/create-account-illo-header@2x.png), var(--america-sky);
+    background-position:
+      right bottom,
+      0 0;
+    background-size:
+      45%,
+      100% 100%;
+    background-repeat: no-repeat;
+  }
+}
+
+// The design system's light utility backgrounds become the paper wash.
+.bg-primary-lightest,
+.bg-base-lightest {
+  background-color: var(--america-wash);
+}
+
+// A taller serif headline needs room: the hero grows with it instead of keeping the old fixed height.
+.hero {
+  padding-block: 2rem;
+
+  @media (min-width: 40em) {
+    height: auto;
+    min-height: 16rem;
+    padding-block: 2.5rem;
+  }
+
+  @media (min-width: 64em) {
+    min-height: 20rem;
+    padding-block: 3rem;
+  }
+
+  &.bg-none {
+    @media (min-width: 64em) {
+      min-height: 11rem;
+      height: auto;
+    }
+  }
+
+  &.hero--search {
+    min-height: 17rem;
+  }
+
+  .hero__title,
+  .hero__description {
+    margin-block: 0.75rem;
+  }
+}
+
+.hero.partners,
+.partners-hero {
+  background-color: var(--america-page);
+  color: var(--america-title);
+
+  .hero__title {
+    font-family: var(--america-serif);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    font-size: clamp(2.125rem, 1.6rem + 2.4vw, 3.5rem);
+    line-height: 1.06;
+    color: var(--america-title);
+  }
+
+  .hero__description {
+    color: var(--america-text);
+  }
+}
+
+.container.why-login-gov .hdr,
+.container.partners .hdr {
+  font-family: var(--america-sans);
+  font-weight: 700;
+  letter-spacing: -0.005em;
+}
+
+// Partner pages.
+.full-width-color {
+  background-color: var(--america-wash);
+
+  .intro {
+    border-bottom-color: var(--america-gold);
+  }
+}
+
+.external-link,
+.caret,
+.usa-nav__link.caret {
+  color: var(--america-link);
+}
+
+.container.is-login-for-you li::before {
+  filter: none;
+}
+
+// Help.
+.help-article,
+.usa-prose {
+  color: var(--america-text);
+}
+
+.usa-prose > p,
+.usa-prose li {
+  color: var(--america-text);
+}
+
+.usa-prose strong,
+.usa-prose b {
+  color: var(--america-title);
+}
+
+// Dark: the partner marks are drawn in dark ink, so they sit on a paper plate.
+@media (prefers-color-scheme: dark) and (min-width: 64em) {
+  .container.who-uses-login .partners {
+    position: relative;
+    background: none;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 1.5rem;
+      bottom: 1.5rem;
+      left: 0;
+      width: 36%;
+      padding: 1rem;
+      border-radius: 18px;
+      background: #f4f1ea url(../img/who-uses-login/who-uses-illo-partners/who-uses-login-logos.svg) center / contain
+        no-repeat;
+      background-origin: content-box;
+    }
+  }
+}
+
+// Dark: line art drawn for white sits on a paper plate rather than disappearing into the night.
+@media (prefers-color-scheme: dark) {
+  .container.why-login-gov .hdr,
+  .container.partners .hdr {
+    background-color: transparent;
+  }
+
+  .usa-prose img:not([src$='.gif']),
+  .who-we-work-with img,
+  .nist-fedramp img,
+  .image-example img {
+    background-color: #f4f1ea;
+    border-radius: 10px;
+  }
+}
