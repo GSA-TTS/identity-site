@@ -73,6 +73,7 @@ google_play_url:
       <li class="app-step">
         <h3 class="app-step__title">Show your ID or passport</h3>
         <p>Your digital ID or passport gives Login.gov your name and date of birth. You do not type them in.</p>
+        <p>With a digital ID, there is no selfie. With a passport, you also take a quick selfie, and Login.gov checks it against the photo in the passport’s chip.</p>
       </li>
       <li class="app-step">
         <h3 class="app-step__title">Check your Social Security number</h3>
@@ -117,6 +118,7 @@ google_play_url:
         <h3 class="app-panel__title">What the app sends to Login.gov</h3>
         <ul class="app-list">
           <li>What you share from your digital ID or passport, to check it is real.</li>
+          <li>If you verify with your passport, the selfie, to compare with the passport photo.</li>
           <li>The details you type into Login.gov’s own screens, such as your Social Security number and phone number.</li>
           <li>A code that identifies this copy of the app, to help stop fake apps.</li>
         </ul>
@@ -127,7 +129,7 @@ google_play_url:
         <h3 class="app-panel__title">What stays on your phone</h3>
         <ul class="app-list">
           <li>Your passkey, and the code that identifies this copy of the app.</li>
-          <li>The app does not keep your Social Security number or pictures of your ID.</li>
+          <li>The app does not keep your Social Security number, your selfie or pictures of your ID.</li>
         </ul>
        </div>
       </div>
