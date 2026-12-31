@@ -1,0 +1,28 @@
+{% comment %}
+A phone drawn in SVG. It is an illustration of the idea, not a screenshot of the app.
+Colors come from the .app-page custom properties so it follows the site's theme.
+{% endcomment %}
+<svg class="app-phone" viewBox="0 0 240 460" width="240" height="460" aria-hidden="true" focusable="false">
+  <rect class="app-phone__body" x="6" y="6" width="228" height="448" rx="38" />
+  <rect class="app-phone__screen" x="16" y="16" width="208" height="428" rx="30" />
+  <rect class="app-phone__island" x="90" y="26" width="60" height="16" rx="8" />
+
+  <!-- Emblem -->
+  <circle class="app-phone__halo" cx="120" cy="124" r="46" />
+  <circle class="app-phone__emblem" cx="120" cy="124" r="32" />
+  <path class="app-phone__keyhole" d="M120 108a9 9 0 0 1 4.5 16.8V138a4.5 4.5 0 0 1-9 0v-13.2A9 9 0 0 1 120 108Z" />
+
+  <!-- Name and one line of text -->
+  <text class="app-phone__name" x="120" y="204" text-anchor="middle">Login with America</text>
+  <rect class="app-phone__line" x="58" y="222" width="124" height="7" rx="3.5" />
+  <rect class="app-phone__line" x="76" y="237" width="88" height="7" rx="3.5" />
+
+  <!-- Two buttons -->
+  <rect class="app-phone__button" x="38" y="300" width="164" height="42" rx="21" />
+  <rect class="app-phone__button-label" x="86" y="318" width="68" height="7" rx="3.5" />
+  <rect class="app-phone__button app-phone__button--quiet" x="38" y="354" width="164" height="42" rx="21" />
+  <rect class="app-phone__line app-phone__line--strong" x="92" y="372" width="56" height="7" rx="3.5" />
+
+  <!-- Footer line -->
+  <rect class="app-phone__line" x="64" y="414" width="112" height="5" rx="2.5" />
+</svg>
