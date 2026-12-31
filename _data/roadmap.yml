@@ -1,0 +1,211 @@
+# Login.gov public roadmap (https://www.login.gov/partners/roadmap/)
+#
+# To update the page, edit this file:
+# - Change an item's `status` to move it (now, next, later, shipped).
+# - Set `updated` on any item you change, and `last_updated` at the top.
+# - Leave `target` as TBD until a date is agreed and announced.
+# Every change needs program and communications sign-off before it is merged.
+items:
+  - description: >-
+      Login.gov’s sign-in and identity verification pages are getting a
+      refreshed design, with clearer steps, larger text and buttons, and
+      stronger color contrast. It is rolling out gradually, so some of your
+      users may see it before it becomes the default.
+    featured: true
+    id: ui-refresh
+    link:
+      text: Preview the refreshed design
+      url: /new-user-interface/
+    partner_action: >-
+      No change to your integration. Your users keep the same account and come
+      back to your site the same way. If your help content shows Login.gov
+      screenshots, you may want to update them once the refreshed design is the
+      default.
+    status: now
+    target: TBD
+    title: A refreshed design for sign-in and identity verification
+    updated: 2026-12-30
+  - description: >-
+      We’re fixing accessibility issues in the refreshed pages: screen readers
+      announce status messages, form fields identify their purpose so browsers
+      can fill them in, summary lists are read correctly, and waiting pages no
+      longer reload on their own every 15 seconds.
+    id: accessibility
+    partner_action: None.
+    status: now
+    target: TBD
+    title: Accessibility fixes in the refreshed design
+    updated: 2026-12-30
+  - description: >-
+      More of the pages people reach when they can’t finish identity
+      verification, for example when phone verification attempts run out or
+      verification is temporarily unavailable, will name your agency and link
+      back to you.
+    id: ways-back-to-your-agency
+    link:
+      text: Failure to proof URL guidance
+      url: https://developers.login.gov/production/
+    partner_action: >-
+      Make sure the failure to proof URL registered for your app explains the
+      other ways people can reach your service.
+    status: next
+    target: TBD
+    title: Clearer ways back to your agency when verification can’t be completed
+    updated: 2026-12-30
+  - description: >-
+      Apps that authenticate with private_key_jwt will be able to add PKCE to
+      their sign-in requests as an extra safeguard. Login.gov’s OpenID Connect
+      discovery document will also list PKCE support, so libraries that
+      configure themselves from it can find it.
+    id: optional-pkce
+    link:
+      text: OpenID Connect developer guide
+      url: https://developers.login.gov/oidc/authorization/
+    partner_action: >-
+      Nothing required. PKCE stays optional for private_key_jwt apps, and apps
+      that don’t send a code challenge keep working as they do today.
+    status: next
+    target: TBD
+    title: Optional PKCE for apps that use private_key_jwt
+    updated: 2026-12-30
+  - description: >-
+      The discovery document at /.well-known/openid-configuration will state
+      which response modes and request options Login.gov supports, so client
+      libraries don’t assume features Login.gov doesn’t offer.
+    id: discovery-document
+    partner_action: None. Requests are handled the same way as today.
+    status: next
+    target: TBD
+    title: A more complete OpenID Connect discovery document
+    updated: 2026-12-30
+  - description: >-
+      For partners whose requirements call for assertions to be encrypted to
+      their own key, for example under NIST SP 800-63-4, Login.gov will be able
+      to encrypt the OpenID Connect ID token it sends to their app.
+    id: encrypted-id-tokens
+    partner_action: >-
+      Opt-in only. If you need this, contact us. You’ll decrypt the token with
+      the private key for the certificate registered for your app. Nothing
+      changes for other partners.
+    status: next
+    target: TBD
+    title: Encrypted ID tokens for partners that need them
+    updated: 2026-12-30
+  - description: >-
+      As a safeguard against software supply chain attacks, new versions of the
+      open-source packages Login.gov uses will need to be at least 7 days old
+      before we adopt them, with exceptions for urgent security fixes.
+    id: dependency-age
+    partner_action: None.
+    status: next
+    target: TBD
+    title: A waiting period before adopting new software dependency versions
+    updated: 2026-12-30
+  - description: >-
+      We’re exploring letting people sign in from the sign-in page with only a
+      passkey (face or touch unlock, or their device’s screen lock). Email and
+      password sign-in would stay available.
+    id: passkey-sign-in
+    partner_action: >-
+      Nothing yet. This isn’t decided. If it goes ahead, we’ll post what it
+      means for you here first.
+    status: later
+    target: TBD
+    title: Sign in with a passkey
+    updated: 2026-12-30
+  - description: >-
+      We’re exploring an optional dark appearance for Login.gov pages, shown
+      only when a person’s device is set to dark mode.
+    id: dark-mode
+    partner_action: >-
+      Nothing yet. This isn’t decided. If it goes ahead, we’ll post what it
+      means for you here first.
+    status: later
+    target: TBD
+    title: Dark mode
+    updated: 2026-12-30
+  - description: >-
+      We’re exploring a Login.gov app for iPhone and Android that could verify a
+      person’s identity by reading the chip in their passport, with Login.gov
+      checking the chip’s signature from the issuing country.
+    id: native-app-passport-chip
+    partner_action: >-
+      Nothing yet. This isn’t decided. If it goes ahead, we’ll post what it
+      means for you here first.
+    status: later
+    target: TBD
+    title: A Login.gov mobile app that can read passport chips
+    updated: 2026-12-30
+  - description: >-
+      We’re exploring accepting digital IDs and mobile driver’s licenses stored
+      in Apple Wallet and Google Wallet, verified directly by Login.gov, on the
+      web and in the app.
+    id: wallet-ids
+    partner_action: >-
+      Nothing yet. This isn’t decided. If it goes ahead, we’ll post what it
+      means for you here first.
+    status: later
+    target: TBD
+    title: Digital IDs from Apple Wallet and Google Wallet
+    updated: 2026-12-30
+last_updated: 2026-12-30
+# The official program roadmap, quoted from the August 2026 interim update.
+program_priorities:
+  columns:
+    - Recently launched
+    - Working on now
+    - Expected in 2027
+  note: >-
+    Last Updated August 2026 – This roadmap is forward-looking, subject to
+    change, and intended for informational purposes only
+  rows:
+    - cells:
+        - - Mobile driver’s licenses
+          - Passport cards as evidence
+          - Reduced friction in the identity verification process
+          - Workflow for users to merge duplicate accounts
+        - - A redesigned user interface
+          - Ability to reuse existing identity credentials (e.g., PIV)
+          - Streamlined account setup and recovery processes
+          - Limited roll-out of a new in-person proofing workflow
+        - - Proofing support for international users & minors
+          - Alternative pathways for hard-to-verify populations
+          - AI-assisted user support
+          - Continued UX investments across the full user journey
+      kind: users
+      title: End User Impact
+    - cells:
+        - - Significantly lower prices
+          - New partner portal & self-service reports
+          - State partner working group
+        - - New data sources and visualizations in the portal
+          - Improved partner help center
+        - - Cross-agency UX working group with shared research
+          - Streamlined process for launching new applications
+      kind: partners
+      title: Partner Support
+    - cells:
+        - - Deeper anti-fraud analytics and investigative tools
+          - Additional fraud checks at key points in the life cycle
+        - - NIST 800-63 Revision 4 certification (IAL1 & IAL2)
+          - Improved case management tooling and workflows
+        - - Cross-sector anti-fraud forums & collaboration
+          - Additional tooling & orchestration capabilities
+      kind: fraud
+      title: Fighting Fraud
+  title: Program Roadmap – August 2026
+statuses:
+  - description: Rolling out or being built now.
+    id: now
+    title: Now
+  - description: >-
+      Built or being built, and in review. Not scheduled yet. We’ll post a date
+      here before anything changes for you.
+    id: next
+    title: Next
+  - description: Ideas we’re exploring. Not decided.
+    id: later
+    title: Later / exploring
+  - description: Done and available.
+    id: shipped
+    title: Shipped
