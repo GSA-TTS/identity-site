@@ -8,6 +8,13 @@ class: login-with-america
 content_lang: en
 twitter_card: large
 image: /assets/img/login-gov-600x314.png
+screens:
+  - name: passport
+    alt: "The passport scan screen. A drawing of a passport is above the title “Scan the photo page”, and a sample passport photo page for an invented person is framed below it."
+  - name: welcome
+    alt: "The welcome screen. It reads “Login with America” and has the buttons “Sign in with a passkey”, “Continue with your digital ID” and “Scan your passport”. At the bottom it says the app is a service provided by Login.gov, a part of the U.S. General Services Administration."
+  - name: ssn
+    alt: "The Social Security number screen. It says Login.gov checks the number with the Social Security Administration, has a hidden number field with a Show button, and a Continue button."
 # Fill these in when the apps are live in the App Store and Google Play. While both are empty, the page shows
 # "Coming soon" and no store links.
 app_store_url:

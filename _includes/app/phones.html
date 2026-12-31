@@ -1,0 +1,31 @@
+{% comment %}
+Phones for the app hero, from page.screens (a list of name and alt). Each name has light and dark WebP files in
+assets/img/login-with-america/, at 300 and 600 px wide (the screenshots are 1170 x 2532, so 300 x 650 and 600 x 1299).
+The middle phone is raised. The screens show sample data from the app's design.
+{% endcomment %}
+{% assign dir = '/assets/img/login-with-america/' | prepend: site.baseurl %}
+<div class="app-phones">
+  {% for screen in page.screens %}
+    <div class="app-phone{% if forloop.index == 2 %} app-phone--raised{% endif %}">
+      <picture>
+        <source
+          media="(prefers-color-scheme: dark)"
+          srcset="{{ dir }}{{ screen.name }}-dark-300.webp 300w, {{ dir }}{{ screen.name }}-dark-600.webp 600w"
+          sizes="(min-width: 40em) 11rem, 30vw"
+          type="image/webp"
+        />
+        <img
+          class="app-phone__screen"
+          src="{{ dir }}{{ screen.name }}-light-300.webp"
+          srcset="{{ dir }}{{ screen.name }}-light-300.webp 300w, {{ dir }}{{ screen.name }}-light-600.webp 600w"
+          sizes="(min-width: 40em) 11rem, 30vw"
+          width="300"
+          height="650"
+          alt="{{ screen.alt }}"
+          {% if forloop.index == 2 %}fetchpriority="high"{% else %}loading="lazy"{% endif %}
+        />
+      </picture>
+    </div>
+  {% endfor %}
+</div>
+<p class="app-hero__note">Screens from the app, with sample data.</p>
