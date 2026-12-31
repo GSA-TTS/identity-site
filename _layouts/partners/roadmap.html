@@ -1,32 +1,108 @@
 ---
 layout: base
 ---
+{% assign roadmap = site.data.roadmap %}
+{% assign featured = roadmap.items | where: 'featured', true | first %}
 <header>
   {% include skip_nav.html %}
   {% include banner.html %}
   {% include partners/header.html %}
 </header>
 <main id="main-content">
-  <section>
-    <div class="container partners-container">
-      <div class="grid-row">
-        <h1 class="tablet:grid-col-6 partners-title">{{ page.title }}</h1>
-        <div class="tablet:grid-col-12 partners-border"></div>
-        <div class="roadmap-body grid-row">
-          <div class="tablet:grid-col-6 grid-col-12 display-inline-block">
-            <div>{{ page.subtitle | markdownify}}</div>
-            <div class="partners-subtitle">{{ page.subsection | markdownify }}</div>
-          </div>
-          <div class="tablet:grid-col-5 tablet:margin-left-6 grid-col-12 display-inline-block float-right">
-            <a href="{{ site.baseurl }}{{ page.roadmap-url }}"><img class="section-title-right" alt="Program Roadmap into slide" src="{{ site.baseurl }}/assets/img/partners/login-gov-roadmap-august-2026.png"/></a>
-          </div>
-        </div>
-        <div class="roadmap-body tablet:grid-col-8 grid-col-12 partners-body partners-body--wide">
-          <div>{{ page.body | markdownify }}</div>
-        </div>
-      </div>
+  <div class="container partners-container roadmap">
+    <div class="grid-row">
+      <h1 class="partners-title">{{ page.title }}</h1>
+      <div class="tablet:grid-col-12 partners-border"></div>
     </div>
-  </section>
+
+    <div class="roadmap__intro">
+      <div>{{ page.subtitle | markdownify }}</div>
+      <div class="partners-subtitle">{{ page.subsection | markdownify }}</div>
+      <p class="roadmap__updated">
+        Last updated
+        <time datetime="{{ roadmap.last_updated | date: '%Y-%m-%d' }}">{{ roadmap.last_updated | date: '%B %-d, %Y' }}</time>
+      </p>
+    </div>
+
+    <nav class="roadmap__toc" aria-labelledby="roadmap-toc-heading">
+      <h2 id="roadmap-toc-heading" class="roadmap__toc-heading">On this page</h2>
+      <ul class="roadmap__toc-list">
+        {% if featured %}<li><a href="#featured">{{ featured.title }}</a></li>{% endif %}
+        {% for status in roadmap.statuses %}
+          <li><a href="#{{ status.id }}">{{ status.title }}</a></li>
+        {% endfor %}
+        <li><a href="#how-we-tell-you-about-changes">How we tell you about changes</a></li>
+        <li><a href="#program-roadmap">Program roadmap</a></li>
+      </ul>
+    </nav>
+
+    {% if featured %}
+      <section id="featured" class="roadmap-featured" aria-labelledby="featured-heading">
+        {% assign status = roadmap.statuses | where: 'id', featured.status | first %}
+        <p class="roadmap-featured__eyebrow">
+          Featured
+          <span class="roadmap-tag roadmap-tag--{{ featured.status }}">{{ status.title }}</span>
+        </p>
+        <h2 id="featured-heading" class="roadmap-featured__title">{{ featured.title }}</h2>
+        <p class="roadmap-featured__description">{{ featured.description }}</p>
+        {% include partners/roadmap/item-details.html item=featured %}
+        {% if featured.link %}
+          <p class="margin-bottom-0">
+            <a class="usa-button roadmap-featured__button" href="{{ featured.link.url | relative_url }}">{{ featured.link.text }}</a>
+          </p>
+        {% endif %}
+      </section>
+    {% endif %}
+
+    {% for status in roadmap.statuses %}
+      {% assign items = roadmap.items | where: 'status', status.id | where_exp: 'item', 'item.featured != true' %}
+      <section id="{{ status.id }}" class="roadmap-status" aria-labelledby="{{ status.id }}-heading">
+        <div class="roadmap-status__header">
+          <h2 id="{{ status.id }}-heading" class="roadmap-status__title">
+            <span class="roadmap-tag roadmap-tag--{{ status.id }} roadmap-tag--big">{{ status.title }}</span>
+          </h2>
+          <p class="roadmap-status__description">{{ status.description }}</p>
+        </div>
+        {% if items.size > 0 %}
+          <ul class="roadmap-list" role="list">
+            {% for item in items %}
+              <li id="{{ item.id }}" class="roadmap-item roadmap-item--{{ status.id }}">
+                <h3 class="roadmap-item__title">{{ item.title }}</h3>
+                <p class="roadmap-item__description">{{ item.description }}</p>
+                {% include partners/roadmap/item-details.html item=item %}
+                {% if item.link %}
+                  <p class="roadmap-item__link">
+                    <a class="caret" href="{{ item.link.url | relative_url }}">{{ item.link.text }}</a>
+                  </p>
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p class="roadmap-status__empty">Nothing here right now.</p>
+        {% endif %}
+      </section>
+    {% endfor %}
+
+    <section id="how-we-tell-you-about-changes" class="roadmap-changes" aria-labelledby="how-we-tell-you-heading">
+      <h2 id="how-we-tell-you-heading">How we tell you about changes</h2>
+      <div class="roadmap-changes__body">{{ page.changes | markdownify }}</div>
+    </section>
+
+    <section id="program-roadmap" class="roadmap-program" aria-labelledby="program-roadmap-heading">
+      <h2 id="program-roadmap-heading">Program roadmap</h2>
+      <div class="partners-body partners-body--wide">{{ page.body | markdownify }}</div>
+      {% include partners/roadmap/priorities-table.html %}
+      <ul class="roadmap-program__documents" role="list">
+        {% for document in page.documents %}
+          <li class="roadmap-program__document">
+            <a class="roadmap-program__document-link" href="{{ document.url | relative_url }}">{{ document.title }}</a>
+            <span class="roadmap-program__document-description">{{ document.description }}</span>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  </div>
 </main>
 {% include partners/partners-banner.html %}
 {% include partners/footer.html %}
