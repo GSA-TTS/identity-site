@@ -166,6 +166,7 @@ workflows:
       - build
       - lint-js
       - lint-yaml
+      - lint-css
       - typecheck-js
       - check-optimized-assets
       - check-lockfiles
