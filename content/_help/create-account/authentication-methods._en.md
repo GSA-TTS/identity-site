@@ -45,7 +45,7 @@ We encourage you to add two authentication methods to your account. If you lose 
 
 Although you can choose from several authentication options, some authentication methods like face or touch unlock, security keys, and PIV/CAC cards are more secure against phishing and theft.
 
-**Warning**: We don't recommend backup codes are your only authentication method. If you ever lose your backup codes, you will not be able to sign in to your account.
+**Warning**: We don't recommend using backup codes as your only authentication method. If you ever lose your backup codes, you will not be able to sign in to your account.
 
 {: .help-question-list}
 
