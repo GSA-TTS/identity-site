@@ -38,12 +38,18 @@
   color: var(--america-link);
 }
 
-// Top bar: language and sign in.
+// Top bar: language and sign in. It shares the header's ground, with no band of its own.
 .top-navigation,
 .language-search,
 .login-developers-links {
-  background-color: var(--america-wash);
+  background-color: var(--america-page);
+  border-bottom: 0;
+  padding: 0.75rem 0 0;
+}
+
+.login-developers-links {
   border-bottom: 1px solid var(--america-line);
+  padding-bottom: 0.75rem;
 }
 
 .login-developers-links .links-separator {
@@ -51,18 +57,30 @@
 }
 
 .language-picker__label--button.usa-accordion__button:not(.usa-banner__button):not(.usa-nav__link) {
-  color: var(--america-link);
-  background-color: var(--america-sheet);
-  border: 1px solid var(--america-line-strong);
+  color: var(--america-fill);
+  background-color: transparent;
+  border: 0;
   border-radius: 999px;
+  box-shadow: inset 0 0 0 1px var(--america-line-strong);
+  font-size: 0.9375rem;
   font-weight: 600;
+  min-height: 2.75rem;
   padding: 0.625rem 1rem;
   line-height: 1.2;
 }
 
-.language-picker__label--button.usa-accordion__button:not(.usa-banner__button):not(.usa-nav__link):hover {
-  color: var(--america-link);
-  background-color: var(--america-tile);
+.language-picker__label--button.usa-accordion__button:not(.usa-banner__button):not(
+    .usa-nav__link
+  ):hover {
+  color: var(--america-fill);
+  background-color: var(--america-glass);
+  box-shadow: inset 0 0 0 1px var(--america-fill);
+}
+
+.language-picker__label--button img {
+  @media (prefers-color-scheme: dark) {
+    filter: brightness(0) invert(0.96);
+  }
 }
 
 .language-picker .usa-accordion__content {
@@ -78,21 +96,51 @@
   border-top-color: var(--america-line);
 }
 
-.language-picker__list a {
-  color: var(--america-link);
+.language-picker__list a,
+.language-picker__list a:visited {
+  color: var(--america-fill);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.language-picker__list a:hover {
+  text-decoration: underline;
+}
+
+.language-picker--dropdown .language-picker__list a:hover {
+  background-color: var(--america-tile);
+  text-decoration: none;
+}
+
+.language-picker__label--text {
+  color: var(--america-quiet);
+  font-weight: 600;
+
+  img {
+    filter: grayscale(1);
+  }
+}
+
+.usa-button.get-started {
+  font-size: 0.9375rem;
 }
 
 .sign-in-logo.usa-button {
-  color: var(--america-title);
-  background-color: var(--america-sheet);
+  color: var(--america-fill);
+  background-color: transparent;
   border-radius: 999px;
   box-shadow: inset 0 0 0 1px var(--america-line-strong);
+  font-size: 0.9375rem;
   font-weight: 600;
-  padding: 0.5rem 1rem;
+  min-height: 2.75rem;
+  padding: 0.75rem 1.125rem;
+  line-height: 1.2;
 
   &:hover {
-    background-color: var(--america-tile);
-    color: var(--america-title);
+    background-color: var(--america-glass);
+    box-shadow: inset 0 0 0 1px var(--america-fill);
+    color: var(--america-fill);
   }
 
   span {
@@ -113,13 +161,6 @@
   color: var(--america-title);
 }
 
-.usa-logo__text,
-.help-page .usa-logo__text {
-  color: var(--america-gold);
-}
-
-// Gold on paper is decorative at this size only: the help center wordmark. The words stay readable in the
-// title color for contrast, and the gold is carried by a rule beneath.
 .usa-logo__text,
 .help-page .usa-logo__text {
   color: var(--america-quiet);
@@ -145,33 +186,86 @@
   background-color: var(--america-page);
 }
 
+// Navigation is the one navy (ivory at night): it can be pressed. The current page keeps the same weight and is
+// marked with a rule, so the row does not shift when it changes.
 .usa-nav__primary > .usa-nav__primary-item > a,
 .usa-nav__primary a:not(.usa-button):not(.usa-current),
 .usa-nav__primary button,
 .usa-nav__primary > .usa-nav__primary-item > button {
-  color: var(--america-text);
+  color: var(--america-fill);
+  font-size: 0.9375rem;
   font-weight: 600;
 }
 
 .usa-nav__primary a:not(.usa-button):hover,
 .usa-nav__primary button:hover,
 .usa-nav__primary > .usa-nav__primary-item > a:hover {
-  color: var(--america-title);
-  background-color: var(--america-tile);
+  color: var(--america-fill);
+  background-color: transparent;
 }
 
 .usa-nav__primary .usa-current,
 .usa-nav__primary > .usa-nav__primary-item > a.usa-current {
-  color: var(--america-title);
-  font-weight: 700;
+  color: var(--america-fill);
+  font-size: 0.9375rem;
+  font-weight: 600;
 }
 
 .usa-header--extended .usa-nav__primary-item > .usa-current::after,
 .usa-header--extended .usa-nav__primary-item > .usa-nav__link:hover::after,
 .usa-nav__primary .usa-current::after {
-  background-color: var(--america-gold);
+  background-color: var(--america-fill);
   border-radius: 99rem;
-  height: 0.1875rem;
+  height: 0.125rem;
+}
+
+@media (width < 64em) {
+  // The menu is a sheet that slides over the page.
+  .usa-nav {
+    background-color: var(--america-sheet);
+    border-left: 1px solid var(--america-line);
+    padding: 1.25rem 1.25rem 2rem;
+  }
+
+  .usa-nav__inner {
+    background-color: transparent;
+  }
+
+  .usa-nav__primary > .usa-nav__primary-item > a,
+  .usa-nav__primary a:not(.usa-button):not(.usa-current),
+  .usa-nav__primary .usa-current {
+    font-size: 1.0625rem;
+    padding: 0.875rem 0;
+  }
+
+  .usa-nav__primary a:not(.usa-button):hover {
+    text-decoration: underline;
+  }
+
+  .usa-nav__primary button {
+    font-size: 1.0625rem;
+    padding: 0.875rem 2rem 0.875rem 0;
+  }
+
+  .usa-nav__inner > .usa-link,
+  .usa-nav__inner > .usa-link:visited {
+    color: var(--america-fill);
+    font-size: 1.0625rem;
+    font-weight: 600;
+  }
+
+  .usa-nav__primary .usa-current::after {
+    top: 0.75rem;
+    bottom: 0.75rem;
+    left: -0.75rem;
+    width: 0.125rem;
+    height: auto;
+  }
+
+  .usa-navbar {
+    border-bottom: 1px solid var(--america-line);
+    height: 3.5rem;
+  }
 }
 
 .usa-nav__primary-item {
@@ -186,21 +280,34 @@
   border-top-color: var(--america-line);
 }
 
+// The close mark is drawn in the design system's blue. It takes the one navy (ivory at night).
 .usa-nav__close img {
+  filter: brightness(0) saturate(100%) invert(11%) sepia(63%) saturate(3600%) hue-rotate(207deg)
+    brightness(92%);
+
   @media (prefers-color-scheme: dark) {
-    filter: invert(1) brightness(2);
+    filter: brightness(0) invert(0.96);
   }
 }
 
 .usa-menu-btn {
-  color: var(--america-on-fill);
-  background-color: var(--america-fill);
+  color: var(--america-fill);
+  background-color: transparent;
+  box-shadow: inset 0 0 0 1px var(--america-line-strong);
   border-radius: 999px;
-  margin-right: 0.5rem;
-  padding: 0 1rem;
-  height: 2.5rem;
+  margin: 0 1rem 0 0;
+  padding: 0 1.125rem;
+  height: 2.75rem;
+  align-self: center;
+  font-size: 0.9375rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
+  letter-spacing: 0;
+  text-transform: none;
+
+  &:hover {
+    color: var(--america-fill);
+    background-color: var(--america-glass);
+  }
 }
 
 .usa-overlay.is-visible {
@@ -214,6 +321,7 @@
   background-color: var(--america-fill);
   border-radius: 999px;
   font-weight: 600;
+  min-height: 2.75rem;
   padding: 0.8125rem 1.5rem;
   line-height: 1.2;
   box-shadow: none;
@@ -238,22 +346,29 @@
 .usa-button.usa-button-group__item,
 .usa-form a.usa-button.usa-button--outline,
 .usa-button--active.partners-usa-button--active {
-  color: var(--america-link) !important;
+  color: var(--america-fill) !important;
   background-color: transparent !important;
-  box-shadow: inset 0 0 0 1.5px var(--america-link) !important;
+  box-shadow: inset 0 0 0 1px var(--america-line-strong) !important;
   border: 0;
+  border-radius: 999px;
 }
 
 .usa-button--outline:hover,
 .usa-button--secondary:hover,
 .usa-button.usa-button-group__item:hover {
-  background-color: var(--america-tile) !important;
-  color: var(--america-link) !important;
+  background-color: var(--america-glass) !important;
+  box-shadow: inset 0 0 0 1px var(--america-fill) !important;
+  color: var(--america-fill) !important;
+}
+
+.form-actions {
+  margin-block: 2rem;
 }
 
 .usa-button--big {
-  padding: 1rem 2rem;
-  font-size: 1.125rem;
+  min-height: 3.25rem;
+  padding: 1rem 1.75rem;
+  font-size: 1.0625rem;
 }
 
 .usa-button:disabled,
@@ -262,23 +377,82 @@
   background-color: var(--america-tile);
 }
 
-// Search.
+// Search: one pill, a field and its button at the same height.
+.usa-search {
+  --america-search-height: 2.75rem;
+
+  align-items: stretch;
+}
+
+@media (width >= 64em) {
+  // The navigation and the search share one row and give way to each other, so long labels (Spanish, French)
+  // wrap under themselves instead of running behind the field.
+  .usa-header--extended .usa-nav__inner {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem 1rem;
+  }
+
+  .usa-header--extended .usa-nav__primary {
+    flex: 1 1 auto;
+    flex-wrap: wrap;
+    width: auto;
+  }
+
+  .usa-header .usa-nav .usa-search {
+    position: static;
+    flex: none;
+    justify-content: flex-end;
+    width: auto;
+    margin: 0.25rem 0 0.5rem;
+  }
+
+  .usa-header .usa-nav .usa-search .usa-input {
+    width: 10rem;
+  }
+
+  .usa-header--extended .usa-nav__primary > .usa-nav__primary-item > a {
+    padding-inline: 0.5rem;
+  }
+
+  .usa-header--extended .usa-nav__primary {
+    margin-left: -0.5rem;
+  }
+}
+
 .usa-search [type='search'],
 .usa-search__input,
 .usa-search .usa-input {
   border-radius: 999px 0 0 999px;
+  border-right: 0;
+  height: var(--america-search-height);
+  margin: 0;
   padding-left: 1.125rem;
+  font-size: 1rem;
 }
 
 .usa-search [type='submit'],
 .usa-search .usa-button {
   border-radius: 0 999px 999px 0;
-  padding-left: 1.25rem;
-  padding-right: 1.25rem;
+  height: var(--america-search-height);
+  min-height: 0;
+  margin: 0;
+  padding: 0 1.25rem 0 1rem;
+  font-size: 0.9375rem;
 }
 
-.usa-search--big [type='search'] {
-  font-size: 1.0625rem;
+.usa-search--big {
+  --america-search-height: 3.5rem;
+
+  [type='search'] {
+    padding-left: 1.5rem;
+    font-size: 1.125rem;
+  }
+
+  [type='submit'] {
+    padding: 0 1.75rem 0 1.5rem;
+    font-size: 1.0625rem;
+  }
 }
 
 // Forms: sheets with a hairline, 12pt corners, labels in the title color.
@@ -347,40 +521,102 @@
   box-shadow: inset 0 0 0 1px var(--america-line-strong);
 }
 
-// Cards and sheets.
+// Cards and sheets. Popular topics are a sheet of rows, each a hairline apart and as tall as a finger.
 .popular-topics-border {
   background-color: var(--america-sheet);
-  border: 1px solid var(--america-line);
+  border: 0;
   border-radius: var(--america-radius-sheet);
-  box-shadow: var(--america-shadow);
+  box-shadow:
+    0 0 0 1px var(--america-line),
+    var(--america-shadow);
+  padding: 0.25rem 1.25rem;
+
+  ul.spaced-list {
+    margin: 0;
+  }
+
+  ul.spaced-list li {
+    margin: 0;
+    max-width: none;
+  }
+
+  li + li {
+    border-top: 1px solid var(--america-line);
+  }
+
+  a,
+  a:visited {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 3.25rem;
+    padding: 0.75rem 0;
+    color: var(--america-fill);
+    font-weight: 600;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+
+  a::after {
+    content: '';
+    flex: none;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-top: 1.5px solid currentcolor;
+    border-right: 1.5px solid currentcolor;
+    opacity: 0.55;
+    transform: rotate(45deg);
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
 }
 
-.card img,
-.usa-card__img {
-  background-color: var(--america-sheet);
+// Illustrations are drawn on transparent ground with their own white discs, so they need no plate.
+.card img {
+  background-color: transparent;
 }
 
 .usa-card__img {
-  border-radius: 16px;
-  border: 1px solid var(--america-line);
-  overflow: hidden;
+  background-color: transparent;
+  border: 0;
+}
 
-  @media (prefers-color-scheme: dark) {
-    background-color: #f4f1ea;
+@media (width < 55em) {
+  .usa-card-group {
+    margin-inline: 0;
+  }
+
+  .card .grid-col-2 {
+    max-width: 4rem;
   }
 }
 
 .card a {
-  color: var(--america-link);
-  text-decoration-thickness: 1px;
+  color: var(--america-fill);
+  text-decoration: none;
 }
 
 .card a:hover {
-  text-decoration-thickness: 2px;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.card h2 {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  margin-bottom: 0.375rem;
 }
 
 .card p {
   color: var(--america-text);
+  font-size: 1rem;
+  line-height: 1.55;
+  margin: 0;
 }
 
 .usa-accordion__button:not(.usa-banner__button):not(.usa-nav__link) {
@@ -409,7 +645,9 @@
 .usa-accordion__button,
 .usa-banner__button,
 .usa-nav__close {
-  &[aria-expanded]:not(.usa-banner__button):not(.usa-nav__link):not(.language-picker__label--button) {
+  &[aria-expanded]:not(.usa-banner__button):not(.usa-nav__link):not(
+      .language-picker__label--button
+    ) {
     @media (prefers-color-scheme: dark) {
       background-image: none;
     }
@@ -543,6 +781,12 @@
   border-color: var(--america-line);
 }
 
+.usa-sidenav a:not(.usa-button) {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  padding-block: 0.75rem;
+}
+
 .usa-sidenav a:not(.usa-button):not(.usa-current) {
   color: var(--america-text);
   border-radius: 12px;
@@ -555,14 +799,14 @@
 
 .usa-sidenav .usa-current {
   color: var(--america-title);
-  font-weight: 700;
+  font-weight: 600;
   border-radius: 12px;
 }
 
 .usa-sidenav .usa-current::after {
-  background-color: var(--america-gold);
+  background-color: var(--america-fill);
   border-radius: 99rem;
-  width: 0.25rem;
+  width: 0.125rem;
   top: 0.5rem;
   bottom: 0.5rem;
   left: 0.25rem;
@@ -570,7 +814,7 @@
 
 nav.policy li.active a,
 nav.policy li a:hover {
-  box-shadow: inset 4px 0 0 var(--america-gold);
+  box-shadow: inset 2px 0 0 var(--america-fill);
 }
 
 // Numbered and question lists in help articles: the badge is the one thing to press.
@@ -591,84 +835,179 @@ header.intro {
   border-bottom-color: var(--america-rule);
 }
 
-// Banner that closes a page, and the partners panel.
+// The panel that closes a page is the sky at the gold hour (the night sky after dark), with words in ink.
 .one-account-banner,
 .partners-banner {
-  background-color: var(--america-page);
+  background-color: transparent;
+  padding-bottom: 4.5rem;
+
+  // The panel keeps the same side margins as the page's content at every width.
+  @media (width >= 64em) {
+    padding-inline: 3.5rem;
+  }
 }
 
 .one-account-banner__backdrop,
 .partners-banner__backdrop {
-  background-color: var(--america-banner);
-  border-radius: 24px;
-  box-shadow: inset 0 0 0 1px var(--america-banner-edge);
+  background-color: var(--america-wash);
+  background-image: var(--america-dusk);
+  border-radius: 22px;
+  box-shadow: var(--america-panel-shadow);
+  height: auto;
+  min-height: 13rem;
+  padding: 2.5rem 1.5rem;
+}
+
+.one-account-banner__backdrop::before,
+.partners-banner__backdrop::before {
+  content: none;
 }
 
 .one-account-banner__tagline,
 .partners-banner__tagline {
   font-family: var(--america-serif);
   font-weight: 400;
-  letter-spacing: -0.015em;
-  font-size: 1.75rem;
-  line-height: 1.2;
-  color: var(--america-on-band);
+  letter-spacing: -0.022em;
+  font-size: clamp(1.75rem, 1.4rem + 1.6vw, 2.5rem);
+  line-height: 1.1;
+  color: var(--america-on-sky);
+  text-wrap: balance;
+}
+
+:lang(zh) .one-account-banner__tagline {
+  font-family: var(--america-sans);
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+
+.one-account-banner__content p,
+.partners-banner__content p {
+  margin-top: 1rem;
 }
 
 .one-account-banner__link,
 .partners-banner__link,
 .one-account-banner__link:visited,
 .partners-banner__link:visited {
-  color: var(--america-on-band);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0;
+  color: var(--america-on-sky-press);
+  font-size: 1.0625rem;
   font-weight: 600;
-  background-image: url(../img/partners/white-caret.svg);
+  background: none;
+  text-decoration: none;
+
+  &::after {
+    content: '';
+    width: 0.45rem;
+    height: 0.45rem;
+    border-top: 2px solid currentcolor;
+    border-right: 2px solid currentcolor;
+    transform: rotate(45deg);
+  }
+
+  &:hover {
+    color: var(--america-on-sky-press);
+    text-decoration: underline;
+  }
 }
 
 .one-account-banner .usa-button--big,
 .partners-banner .usa-button--big {
-  color: #0b1433;
-  background-color: #f4f1ea;
-
-  &:hover {
-    color: #0b1433;
-    background-color: #fff;
-  }
+  box-shadow: var(--america-button-shadow);
 }
 
 .partners-blue-box {
   background: var(--america-band);
   color: var(--america-on-band);
-  border-radius: 24px;
+  border-radius: 22px;
 }
 
-.already-have-an-account-banner .one-account-banner__content:nth-child(2) {
-  border-color: rgb(255 255 255 / 30%);
+.one-account-banner.already-have-an-account-banner .one-account-banner__backdrop {
+  height: auto;
+  min-height: 13rem;
+  gap: 2rem;
+
+  .one-account-banner__content:nth-child(2) {
+    border-color: var(--america-on-sky-line);
+    padding-top: 2rem;
+
+    @media (width >= 40em) {
+      padding-top: 0;
+    }
+  }
 }
 
-// Footer: wash and hairline, then the identifier in the night band.
+// Footer: the site's own links on the page under a hairline, then the identifier in the night sky.
 .footer {
-  background-color: var(--america-wash);
+  background-color: transparent;
   border-top: 1px solid var(--america-line);
+}
+
+.footer-navigation {
+  padding-top: 3rem;
+  padding-bottom: 3.5rem;
+  // The link columns use a negative gutter that can reach past a narrow screen.
+  overflow-x: clip;
 }
 
 .footer-navigation h2,
 .footer-navigation a {
-  color: var(--america-link);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.footer-navigation a,
+.footer-navigation a:visited {
+  color: var(--america-fill);
+  text-decoration: none;
+}
+
+.footer-navigation a:hover {
+  text-decoration: underline;
 }
 
 .footer-navigation h2 {
-  color: var(--america-title);
+  color: var(--america-quiet);
   font-family: var(--america-sans);
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0;
+}
+
+.footer-navigation__section a {
+  margin-top: 0;
+  padding: 0.5rem 0;
+}
+
+.footer-navigation__section h2 {
+  margin-bottom: 0.375rem;
 }
 
 .system-status {
   border-top-color: var(--america-line);
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+
+  &::before {
+    margin-right: 0.5rem;
+  }
 }
 
 .usa-identifier {
   color: var(--america-on-band);
-  background-color: var(--america-band);
+  background-color: #0a1130;
+  background-image: var(--america-foot);
+  padding-top: 1.25rem;
+}
+
+.usa-identifier__section--masthead,
+.usa-identifier__section--required-links,
+.usa-identifier__section--usagov {
+  background-color: transparent;
 }
 
 .usa-identifier__identity-domain,
@@ -677,23 +1016,40 @@ header.intro {
   color: var(--america-on-band);
 }
 
+.usa-identifier__identity-domain {
+  color: var(--america-on-band-quiet);
+}
+
 .usa-identifier__required-link,
 .usa-identifier__required-link:visited,
 .usa-identifier__section--usagov a,
 .usa-identifier__section--usagov a:visited {
   color: var(--america-on-band);
+  text-decoration-color: rgb(255 255 255 / 45%);
 }
 
 .usa-identifier__required-link:hover,
 .usa-identifier__section--usagov a:hover {
+  color: var(--america-on-band);
+  text-decoration-color: currentcolor;
+}
+
+.usa-identifier__section--usagov {
   color: var(--america-on-band-quiet);
 }
 
 .footer__trademark {
-  background-color: var(--america-band-deep);
+  background-color: #0a1130;
+  border-top: 1px solid rgb(255 255 255 / 12%);
   color: var(--america-on-band-quiet);
+  padding-block: 1rem 1.25rem;
+
+  @media (prefers-color-scheme: dark) {
+    background-color: #050816;
+  }
 }
 
-.usa-identifier :focus-visible {
+.usa-identifier :focus-visible,
+.footer__trademark :focus-visible {
   outline-color: #fff !important;
 }
