@@ -59,6 +59,11 @@
 <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | relative_url }}" />
 <link rel="icon" type="image/png" href="{{ '/favicon-32x32.png' | relative_url }}" sizes="32x32" />
 <link rel="icon" type="image/png" href="{{ '/favicon-16x16.png' | relative_url }}" sizes="16x16" />
+{% unless page.url contains '/partners/' or page.url contains '/developers/' %}
+  {% if site.app_store_id %}
+    <meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}" />
+  {% endif %}
+{% endunless %}
 <link rel="manifest" href="{{ '/manifest.json' | relative_url }}" />
 <link rel="mask-icon" href="{{ '/safari-pinned-tab.svg' | relative_url }}" color="#e21c3d" />
 <meta content="#ffffff" name="theme-color" />
