@@ -1,0 +1,42 @@
+@use 'uswds-core' as *;
+
+.pricing {
+  padding-bottom: 4rem;
+
+  p {
+    line-height: 1.6;
+    max-width: 42rem;
+  }
+}
+
+.pricing .pricing__intro {
+  font-size: 1.25rem;
+}
+
+.pricing__plans {
+  display: grid;
+  gap: 1.5rem;
+  margin: 2rem 0 3rem;
+
+  @include at-media('tablet') {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pricing__plan {
+  background: color('primary-lightest');
+  border-radius: 0.5rem;
+  padding: 2rem;
+}
+
+.pricing__plan .pricing__name {
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.pricing__price strong {
+  color: color('primary-darker');
+  display: block;
+  font-size: 3.5rem;
+  line-height: 1.2;
+}

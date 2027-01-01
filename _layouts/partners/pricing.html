@@ -1,0 +1,43 @@
+---
+layout: base
+---
+<header>
+  {% include skip_nav.html %}
+  {% include banner.html %}
+  {% include partners/header.html %}
+</header>
+<main id="main-content">
+  <div class="container partners-container pricing">
+    <h1 class="partners-title">{{ page.title }}</h1>
+    <p class="pricing__intro">{{ page.subtitle }}</p>
+    <div class="pricing__plans">
+      {% for plan in page.plans %}
+        <section class="pricing__plan">
+          <h2 class="pricing__name">{{ plan.name }}</h2>
+          <p class="pricing__price"><strong>{{ plan.price }}</strong> {{ plan.unit }}</p>
+          <p>{{ plan.text }}</p>
+        </section>
+      {% endfor %}
+    </div>
+    <h2>{{ page.examples_title }}</h2>
+    <table class="usa-table usa-table--borderless usa-table--stacked width-full">
+      <thead>
+        <tr>
+          {% for column in page.examples_columns %}<th scope="col">{{ column }}</th>{% endfor %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for example in page.examples %}
+          <tr>
+            <th scope="row" data-label="{{ page.examples_columns[0] }}">{{ example.who }}</th>
+            <td data-label="{{ page.examples_columns[1] }}">{{ example.math }}</td>
+            <td data-label="{{ page.examples_columns[2] }}">{{ example.cost }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <h2>{{ page.estimate_title }}</h2>
+    {{ page.estimate | markdownify }}
+  </div>
+</main>
+{% include partners/footer.html %}
