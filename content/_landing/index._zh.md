@@ -27,6 +27,15 @@ three_col:
 
 
     [参见开发人员指南](https://developers.login.gov/){:class="why-more-info"}
+growth:
+  heading: "单月登录 7330 万次，创历史新高"
+  text: "2026 年，公众使用 Login.gov 登录政府服务 6.78 亿次，比 2025 年增长 22%。12 月有 1860 万次登录使用了经过验证的身份，接近一年前的两倍。"
+  note: "这里统计的是登录次数，不是人数。同一个人可以多次登录。"
+  chart_label: "每月登录次数柱状图，从 2021 年 9 月的 1300 万次增加到 2026 年 12 月的 7330 万次。"
+  start: "2021 年 9 月"
+  end: "2026 年 12 月"
+  verified: "使用经过验证的身份"
+  unverified: "未经身份验证"
 twitter_card: large
 image: /assets/img/login-gov-600x314.png
 ---

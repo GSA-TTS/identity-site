@@ -1,0 +1,36 @@
+{% assign max = 0 %}
+{% for row in site.data.sign_ins %}
+  {% assign total = row.verified | plus: row.unverified %}
+  {% if total > max %}{% assign max = total %}{% endif %}
+{% endfor %}
+{% assign width = site.data.sign_ins.size | times: 10 | minus: 2 %}
+<section class="growth">
+  <div class="container growth__content">
+    <div>
+      <h2 class="growth__heading">{{ include.growth.heading }}</h2>
+      <p>{{ include.growth.text }}</p>
+      <p class="growth__note">{{ include.growth.note }}</p>
+    </div>
+    <figure class="growth__figure">
+      <svg class="growth__chart" viewBox="0 0 {{ width }} 260" role="img" aria-label="{{ include.growth.chart_label }}">
+        {% for row in site.data.sign_ins %}
+          {% assign x = forloop.index0 | times: 10 %}
+          {% assign verified = row.verified | times: 260.0 | divided_by: max | round: 1 %}
+          {% assign unverified = row.unverified | times: 260.0 | divided_by: max | round: 1 %}
+          {% assign verified_y = 260 | minus: verified | round: 1 %}
+          {% assign unverified_y = verified_y | minus: unverified | round: 1 %}
+          <rect class="growth__bar" x="{{ x }}" y="{{ unverified_y }}" width="8" height="{{ unverified }}"/>
+          <rect class="growth__bar growth__bar--verified" x="{{ x }}" y="{{ verified_y }}" width="8" height="{{ verified }}"/>
+        {% endfor %}
+      </svg>
+      <div class="growth__axis" aria-hidden="true">
+        <span>{{ include.growth.start }}</span>
+        <span>{{ include.growth.end }}</span>
+      </div>
+      <figcaption class="growth__key">
+        <span class="growth__key-item growth__key-item--verified">{{ include.growth.verified }}</span>
+        <span class="growth__key-item">{{ include.growth.unverified }}</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>

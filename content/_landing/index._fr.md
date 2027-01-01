@@ -37,6 +37,15 @@ three_col:
 
 
     [Voir le guide du développeur](https://developers.login.gov/){:class="why-more-info"}
+growth:
+  heading: "73,3 millions de connexions en un mois, un record"
+  text: "En 2026, Login.gov a servi 678 millions de fois à se connecter à des services publics, soit 22 % de plus qu’en 2025. En décembre, 18,6 millions de connexions ont utilisé une identité vérifiée, près de deux fois plus qu’un an plus tôt."
+  note: "Il s’agit de connexions et non de personnes. Une même personne peut se connecter plusieurs fois."
+  chart_label: "Graphique en colonnes des connexions par mois, qui passent de 13,0 millions en septembre 2021 à 73,3 millions en décembre 2026."
+  start: "Sept. 2021"
+  end: "Déc. 2026"
+  verified: "Avec une identité vérifiée"
+  unverified: "Sans vérification d’identité"
 twitter_card: large
 image: /assets/img/login-gov-600x314.png
 ---

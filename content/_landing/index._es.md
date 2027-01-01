@@ -38,6 +38,15 @@ three_col:
 
 
     [Vea la guía para desarrolladores](https://developers.login.gov/){:class="why-more-info"}
+growth:
+  heading: "73.3 millones de inicios de sesión en un mes, la cifra más alta hasta ahora"
+  text: "En 2026 se inició sesión en servicios del gobierno con Login.gov 678 millones de veces, un 22 % más que en 2025. En diciembre, 18.6 millones de inicios de sesión usaron una identidad verificada, casi el doble que un año antes."
+  note: "Son inicios de sesión, no personas. Una misma persona puede iniciar sesión muchas veces."
+  chart_label: "Gráfico de columnas de inicios de sesión por mes, que suben de 13.0 millones en septiembre de 2021 a 73.3 millones en diciembre de 2026."
+  start: "Sept. 2021"
+  end: "Dic. 2026"
+  verified: "Con identidad verificada"
+  unverified: "Sin verificación de identidad"
 twitter_card: large
 image: /assets/img/login-gov-600x314.png
 ---
