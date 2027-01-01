@@ -1,0 +1,112 @@
+partners:
+  - date: 2024-08-26
+    name: Jonathan Porat
+    quote: >-
+      I am proud of what we have already achieved with Login.gov, and for what’s
+      ahead. We continue to lead the nation by using technology to simplify how
+      we deliver services to Californians.
+    role: California State CTO
+    source: GSA blog
+    url: https://www.gsa.gov/blog/2024/08/26/gsas-logingov-expands-services-into-states
+  - date: 2023-09-20
+    name: Andrew Stettner
+    quote: >-
+      We are thankful for GSA’s partnership, and particularly for the Login.gov
+      team’s support in moving quickly to help those in need in Hawaii.
+    role: Deputy director for policy, unemployment insurance modernization, U.S.
+      Department of Labor
+    source: MeriTalk
+    url: https://meritalk.com/articles/gsa-dol-expand-login-gov-partnership-to-modernize-state-ui-systems/
+  - date: 2022-08-17
+    name: Guy Cavallo
+    quote: >-
+      From a staffing side, my technical team is working with a common solution,
+      so when they add login.gov to one of our applications, it’s the same code,
+      it’s the same approach, and it makes it easier for my staff to support it.
+    role: Chief information officer, U.S. Office of Personnel Management
+    source: MeriTalk
+    url: https://meritalk.com/articles/opms-cavallo-login-gov-central-to-agencys-common-identity-efforts/
+  - date: 2024-08-26
+    name: Gillian Gillett
+    quote: >-
+      Cal-ITP is thrilled to partner with Login.gov on this project.
+      Verification using Login.gov opens the door to delivering benefits
+      digitally, making transit more accessible and welcoming to some of the
+      people who need it most.
+    role: Chief of the Data and Digital Services Division, California Department of
+      Transportation
+    source: GSA blog
+    url: https://www.gsa.gov/blog/2024/08/26/gsas-logingov-expands-services-into-states
+  - date: 2024-07-15
+    name: Martin O’Malley
+    quote: >-
+      We’re excited to transition to Login.gov to access our online services,
+      streamlining the process and ease of use for the public across agencies.
+    role: Commissioner of Social Security
+    source: MeriTalk
+    url: https://meritalk.com/articles/ssa-transitioning-online-accounts-to-login-gov/
+  - date: 2025-01-21
+    name: Liana Bailey-Crimmins
+    quote: >-
+      This partnership with the U.S. General Services Administration (GSA) and
+      Login.gov will make recovery easier and faster for Los Angeles wildfire
+      survivors.
+    role: California’s chief information officer
+    source: StateScoop
+    url: https://statescoop.com/california-login-gov-website-la-wildfire-victims-2025/
+  - date: 2022-04-19
+    name: Denis McDonough
+    quote: >-
+      We want veterans to easily and securely access the care and benefits
+      they’ve earned, and implementing Login.gov creates a trusted government
+      credential to do that.
+    role: Secretary of Veterans Affairs
+    source: FedScoop
+    url: https://fedscoop.com/department-of-veterans-affairs-receives-10-5m-from-tmf-to-support-login-gov-transition/
+  - date: 2026-11-04
+    name: Jeremy Grant
+    quote: >-
+      In some ways, Login.gov is a little further ahead of some private sector
+      companies. The problems that an agency had a few years ago aren’t the ones
+      they have now, and that’s leveling the playing field quite a bit.
+    role: Director, Better Identity Coalition
+    source: Federal News Network
+    url: https://federalnewsnetwork.com/technology-main/2026/11/senators-question-treasurys-continued-reliance-on-idme-for-identity-verification/
+# Quotes about Login.gov, each copied word for word from the page at `url`.
+# Before adding one: check the wording on that page, don't shorten it in a way that changes
+# its meaning, and leave out the names of private individuals.
+public:
+  - date: 2024-12-17
+    quote: >-
+      The login.gov SSO is unironically one of the best signup experiences on
+      the web today.
+    source: Bluesky
+    url: https://bsky.app/profile/swizec.com/post/3ldj5as5gbs2a
+  - date: 2025-02-03
+    quote: >-
+      login.gov is amazing software. Highly tested. Expertly implemented. It
+      might be the most tested IdP available today.
+    source: Hacker News
+    url: https://news.ycombinator.com/item?id=42922735
+  - date: 2025-03-02
+    quote: >-
+      When I first encountered login.gov several years ago I rolled my eyes and
+      thought, “there’s absolutely no way that anybody in the government got all
+      these different organizations to have any sort of effective common logon
+      scheme.” Yet, three years later, I’m always amazed that it works
+      effectively as it does across so many systems.
+    source: Hacker News
+    url: https://news.ycombinator.com/item?id=43231245
+  - date: 2023-09-21
+    quote: >-
+      I’m a huge fan of login.gov – It’s just really nicely implemented, simple
+      to use, accessible, and I love their reuse of well thought out ideas in
+      the Federal Government of IALs (Identity Assurance Levels).
+    source: Hacker News
+    url: https://news.ycombinator.com/item?id=37601587
+  - date: 2024-03-16
+    quote: >-
+      The central login.gov site is great. Even allows hardware based
+      multi-factor auth.
+    source: Bluesky
+    url: https://bsky.app/profile/blowdart.me/post/3knrofeo6gs2n

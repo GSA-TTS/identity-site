@@ -24,7 +24,7 @@ component:
     [Instituto Nacional de Estándares y Tecnología](https://www.nist.gov/).
 
 
-    Las agencias eligen Login.gov porque ofrecemos una solución segura y sencilla. [Lea más sobre nuestro programa de socios](https://partners.login.gov/).
+    Las agencias eligen Login.gov porque ofrecemos una solución segura y sencilla. [Lea más sobre nuestro programa de socios](https://partners.login.gov/). [Vea lo que se dice de Login.gov](/es/what-people-say/).
 permalink: /es/who-uses-login/
 twitter_card: large
 image: /assets/img/login-gov-600x314.png

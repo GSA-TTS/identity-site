@@ -24,7 +24,7 @@ component:
     l’[Institut national des normes et de la technologie](https://www.nist.gov/).
 
 
-    Les organismes choisissent Login.gov parce que notre solution est sécurisée — et simple. [En savoir plus au sujet des programmes de nos partenaires](https://partners.login.gov/).
+    Les organismes choisissent Login.gov parce que notre solution est sécurisée — et simple. [En savoir plus au sujet des programmes de nos partenaires](https://partners.login.gov/). [Découvrez ce que l’on dit de Login.gov](/fr/what-people-say/).
 permalink: /fr/who-uses-login/
 twitter_card: large
 image: /assets/img/login-gov-600x314.png
