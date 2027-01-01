@@ -2,7 +2,7 @@
 //
 // The site takes its look from the America app: a warm paper page by day and the navy of the night sky after dark,
 // one deep navy for whatever can be pressed (ivory at night), white sheets with a hairline, pill buttons, a serif
-// for headlines, and a gold accent. Every color below is a custom property so that a component asks for a role
+// for headlines, and the sky behind a hero. Every color below is a custom property so that a component asks for a role
 // ("the page", "a sheet", "what can be pressed") and never for a hex value. Dark follows the visitor's
 // `prefers-color-scheme`.
 //
@@ -15,12 +15,11 @@
 // PAPER.text      #3D4554        --america-text
 // PAPER.quiet     #5E6573        --america-quiet
 // NAVY            #002664        --america-fill, --america-link, --america-band
-// GOLD            #A98B52        --america-gold
 // NIGHT.page      #0A0F26        --america-page (dark)
 // NIGHT.sheet     #151B38        --america-sheet (dark)
 // NIGHT.title     #F4F1EA        --america-title (dark), --america-fill (dark)
 // NIGHT.link      #A9C2FF        --america-link (dark), --america-focus (dark)
-// sun.ts DAY/NIGHT hues          --america-sky
+// sun.ts DAY/NIGHT hues          --america-sky, --america-dusk, --america-night-sky, --america-foot
 
 :root {
   color-scheme: light dark;
@@ -38,19 +37,33 @@
   --america-rule: rgb(13 20 36 / 20%);
   --america-line-strong: rgb(13 20 36 / 55%);
   --america-fill: #002664;
+  --america-glass: rgb(255 255 255 / 60%);
+  --america-on-sky: #0d1424;
+  --america-on-sky-text: #2b3650;
+  --america-on-sky-press: #002664;
+  --america-on-sky-line: rgb(13 20 36 / 22%);
+  --america-panel-shadow: 0 1px 2px rgb(20 33 61 / 14%), 0 14px 30px rgb(20 33 61 / 10%);
+  --america-button-shadow: 0 1px 2px rgb(0 38 100 / 20%), 0 8px 20px rgb(0 38 100 / 18%);
   --america-fill-hover: #001b47;
   --america-on-fill: #fff;
   --america-band: #002664;
-  --america-band-deep: #001b47;
   --america-on-band: #fff;
   --america-on-band-quiet: #d3def5;
-  --america-banner: #002664;
-  --america-banner-edge: transparent;
-  --america-gold: #a98b52;
   --america-focus: #1d5fd1;
   --america-money: #126d3e;
-  --america-sky: linear-gradient(180deg, #bcd6f5 0%, #d3e3f6 38%, #eaeff3 72%, #faefdc 100%);
+  // The morning sky, as America draws it, settling into the paper so the page has no seam under the hero.
+  --america-sky: linear-gradient(
+    180deg,
+    #b7ccee 0%,
+    #d5ddf0 36%,
+    #f3e6da 68%,
+    #faefdc 86%,
+    #faf8f3 100%
+  );
+  // The gold hour, for the panel that closes a page.
+  --america-dusk: linear-gradient(180deg, #a9bde8 0%, #cdc8e4 34%, #f3d8d0 66%, #fbdfbb 100%);
   --america-night-sky: linear-gradient(180deg, #0a1130 0%, #111a44 38%, #1b285c 74%, #3f4f8c 100%);
+  --america-foot: linear-gradient(180deg, #111a44, #0a1130);
   --america-shadow: 0 1px 2px rgb(13 20 36 / 6%), 0 8px 24px rgb(13 20 36 / 6%);
   --america-info-bg: #e8eefb;
   --america-info-edge: #3a63c8;
@@ -61,8 +74,10 @@
   --america-error-bg: #fdeceb;
   --america-error-edge: #b3261e;
   --america-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23002664' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 8 5 5 5-5'/%3E%3C/svg%3E");
-  --america-serif: 'Newsreader Display', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
-  --america-sans: 'Public Sans Web', -apple-system, blinkmacsystemfont, 'Segoe UI', roboto, helvetica, arial, sans-serif;
+  --america-serif: 'Newsreader Display', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia,
+    'Times New Roman', serif;
+  --america-sans: 'Public Sans Web', -apple-system, blinkmacsystemfont, 'Segoe UI', roboto,
+    helvetica, arial, sans-serif;
   --america-radius-sheet: 18px;
   --america-radius-field: 12px;
 }
@@ -82,17 +97,29 @@
     --america-rule: rgb(255 255 255 / 22%);
     --america-line-strong: rgb(255 255 255 / 48%);
     --america-fill: #f4f1ea;
+    --america-glass: rgb(255 255 255 / 10%);
+    --america-on-sky: #fff;
+    --america-on-sky-text: #d5ddec;
+    --america-on-sky-press: #fff;
+    --america-on-sky-line: rgb(255 255 255 / 24%);
+    --america-panel-shadow: inset 0 0 0 1px rgb(255 255 255 / 12%);
+    --america-button-shadow: 0 10px 26px rgb(0 0 0 / 34%);
     --america-fill-hover: #fff;
     --america-on-fill: #0b1433;
     --america-band: #050816;
-    --america-band-deep: #03050e;
     --america-on-band-quiet: #b6bfd8;
-    --america-banner: #141b3d;
-    --america-banner-edge: rgb(255 255 255 / 14%);
-    --america-gold: #d1ac6a;
     --america-focus: #a9c2ff;
     --america-money: #6fd39a;
-    --america-sky: var(--america-night-sky);
+    --america-sky: linear-gradient(
+      180deg,
+      #0a1130 0%,
+      #101943 30%,
+      #18245a 58%,
+      #141e4d 80%,
+      #0a0f26 100%
+    );
+    --america-dusk: var(--america-night-sky);
+    --america-foot: linear-gradient(180deg, #080d22, #050816);
     --america-shadow: 0 1px 2px rgb(0 0 0 / 30%);
     --america-info-bg: #14204a;
     --america-info-edge: #a9c2ff;
