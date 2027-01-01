@@ -25,6 +25,37 @@ function fetchSelectInput(name) {
   return document.querySelector(`#contact-us-form select[name="${name}"]`).value;
 }
 
+/**
+ * Formats a date as YYYY-MM-DD in the visitor's own time zone. `toISOString` would give the day
+ * before to anyone east of UTC, such as in Guam.
+ *
+ * @param {Date} date
+ * @return {string}
+ */
+function formatLocalDate(date) {
+  const month = String(date.getMonth() + 1).padStart(2, '0');
+  const day = String(date.getDate()).padStart(2, '0');
+  return `${date.getFullYear()}-${month}-${day}`;
+}
+
+/**
+ * @param {object} requestBody
+ * @return {Promise<boolean>} Whether the request was created
+ */
+async function createRequest(requestBody) {
+  try {
+    const response = await fetch('https://logingov.zendesk.com/api/v2/requests.json', {
+      method: 'POST',
+      body: JSON.stringify(requestBody),
+      headers: { 'Content-Type': 'application/json' },
+    });
+    return response.status === 201;
+  } catch {
+    // The request never got an answer, for example because the visitor is offline
+    return false;
+  }
+}
+
 async function submitPartnerContact(event) {
   event.preventDefault();
 
@@ -35,6 +66,10 @@ async function submitPartnerContact(event) {
   const formSuccess = document.getElementById('form-success-message');
   const captchaError = document.getElementById('captcha-error-message');
   const captcha = document.getElementById('g-recaptcha-response');
+
+  // clear what an earlier try left behind
+  formSubmitError.classList.add('display-none');
+  formEmailError.classList.add('display-none');
 
   // skip captcha check when debug flag is turned on
   if (!debug || (debug && !+debug.value)) {
@@ -69,7 +104,7 @@ async function submitPartnerContact(event) {
   let launchDate = fetchTextInput('launch_date');
 
   if (launchDate) {
-    launchDate = new Date(launchDate).toISOString().slice(0, 10);
+    launchDate = formatLocalDate(new Date(launchDate));
   }
 
   const estimatedUsers = fetchTextInput('estimated_users');
@@ -110,13 +145,7 @@ async function submitPartnerContact(event) {
     },
   };
 
-  const response = await fetch('https://logingov.zendesk.com/api/v2/requests.json', {
-    method: 'POST',
-    body: JSON.stringify(requestBody),
-    headers: { 'Content-Type': 'application/json' },
-  });
-
-  if (response.status === 201) {
+  if (await createRequest(requestBody)) {
     form.classList.add('display-none');
     form.reset();
     formSuccess.classList.remove('display-none');

@@ -8,7 +8,7 @@ order: 5
 
 Si vous pensez que votre compte [Login.gov](https://login.gov/fr/) a été compromis ou si vous êtes victime d'une fraude, nous vous recommandons de :
 
-- Changer votre mot de passe
+- [Changer votre mot de passe](/fr/help/manage-your-account/change-your-password/)
 - Contacter Login.gov en utilisant le formulaire de contact sur notre [page Contactez-nous](/fr/contact/) ou appelez notre numéro de téléphone 24h/24 et 7j/7, (844) 875-6446.
 
 Login.gov ne peut enquêter sur les plaintes pour fraude impliquant d’autres organismes ou services. Toutefois, si vous pensez que vos informations personnelles ont été utilisées de manière frauduleuse, ou que quelqu’un a créé un compte à votre nom, vous devez le signaler aux autorités compétentes :

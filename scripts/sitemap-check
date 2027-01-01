@@ -2,8 +2,8 @@
 # Script that checks that all URLs in the currently-deployed sitemap still exist
 # in a given directory, or at least have a redirect
 require 'cgi'
-require 'net/http'
 require 'nokogiri'
+require 'open-uri'
 require 'optparse'
 require 'yaml'
 
@@ -43,11 +43,11 @@ if !directory
 end
 
 def load_sitemap_urls(sitemap_url)
-  uri = URI(sitemap_url)
-  response = Net::HTTP.start(uri.host, uri.port, use_ssl: true) do |http|
-    http.request(Net::HTTP::Get.new(uri))
-  end
-  Nokogiri::XML(response.body).css('loc').map(&:text)
+  # Follows redirects, and raises if the sitemap can't be loaded
+  body = URI(sitemap_url).open(&:read)
+  urls = Nokogiri::XML(body).css('loc').map(&:text)
+  raise "No URLs found in #{sitemap_url}" if urls.empty?
+  urls
 end
 
 def to_relative_path(str)

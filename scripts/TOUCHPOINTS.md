@@ -8,9 +8,9 @@ data can be used for in-depth discovery of survey results.
 
 ## How to use it
 
-### Modify `_touchpoint.yml`
+### Modify `_touchpoints.yml`
 
-In the `_touchpoint.yml` file, enter the form id you wish to retrieve results for
+In the `_touchpoints.yml` file, enter the form id you wish to retrieve results for
 as well as your API Key. Change the `filename` if you don't want to overwrite
 the output from the last time you ran the script. Modify the other variables as
 needed:
@@ -27,7 +27,7 @@ needed:
 ### Run the script
 
 ```bash
-ruby touchpoint.rb
+ruby touchpoints.rb
 ```
 
 ## What happens?
@@ -51,7 +51,7 @@ will be no results.
 - `raw answer`: The untranslated response to the yes/no survey. Since mobile devices
   can translate on the fly, this value can vary wildly.
 - `language`: This is scraped from the page and is relevant for comparing data
-  for specifically supported languages (`'fr'`, `'en'`, `'es'`).
+  for specifically supported languages (`'en'`, `'es'`, `'fr'`, `'zh'`).
 - `english answer`: Translated from the raw language (not all are captured) to
   `'yes'`/`'no'`. For those languages not specifically being translated, the value `'err'`
   is used instead of `'yes'` or `'no'`.

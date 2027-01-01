@@ -35,7 +35,7 @@ order: 2
 <div class="grid-row grid-gap">
   {%
     include components/image-example-correct.html
-    image_alt_text='突出显示 no-reply@login.gov 的电子邮件示例 Login.gov：请勿与任何人分享此验证码。您的验证码是 244251，将在 10 分钟后失效。'
+    image_alt_text='来自 Login.gov 的正规短信示例，其内容为：请勿与任何人分享此验证码。您的验证码是 244251，将在 10 分钟后失效。'
     class='margin-right-5'
     image='/assets/img/fraud-concerns/zh/login-sms-real-zh.svg'
     text='来自 Login.gov 的正规短信'

@@ -1,3 +1,4 @@
+require 'csv'
 require 'optparse'
 require 'rest-client'
 require 'json'
@@ -44,7 +45,7 @@ def translate(response)
     'Si' => 'yes', 'si' => 'yes', 'yes' => 'yes', 'Yes' => 'yes', 'Oui' => 'yes', 'no' => 'no', 'Non' => 'no',
     'No' => 'no', '是的' => 'yes', '是' => 'yes', '否' => 'no', '不' => 'no', 'はい' => 'yes', '예' => 'yes',
     '아니오' => 'no', 'បាទ' => 'yes', 'ไม่ใช่' => 'no', 'ใช่' => 'yes', 'না' => 'no', 'हां' => 'yes',
-    'नहीं' => 'no', 'نعم' => 'yes', 'لا' => 'no', 'خیر' => 'yes', 'بەڵێ' => 'yes', 'بله' => 'yes',
+    'नहीं' => 'no', 'نعم' => 'yes', 'لا' => 'no', 'خیر' => 'no', 'بەڵێ' => 'yes', 'بله' => 'yes',
     'أوي' => 'yes', 'Нет' => 'no', 'НЕТ' => 'no', 'Да' => 'yes', 'ДA' => 'yes', 'Ναι' => 'yes',
     'Hayır' => 'no'
   }
@@ -58,6 +59,9 @@ def process_data(form_id, api_key, start_date, end_date)
   (1..MAX_PAGES).each do |page|
     result = make_single_call(base_url, page, start_date, end_date, api_key)
 
+    # Keep the pages already received when a later one fails
+    break if result.nil?
+
     included = result['included'] || []
     break if included.empty?
 
@@ -68,9 +72,16 @@ def process_data(form_id, api_key, start_date, end_date)
       language = get_language(attrs['page'])
       translated_answer = translate(attrs['answer_01'].strip)
       updated_at = attrs['updated_at'][0..9]
-      new_line = "#{submission_id},#{updated_at},#{attrs['referer']},#{user_agent},#{attrs['page']},\
-                  #{attrs['answer_01']},#{language},#{translated_answer}\n"
-      final_result += new_line
+      final_result += [
+        submission_id,
+        updated_at,
+        attrs['referer'],
+        user_agent,
+        attrs['page'],
+        attrs['answer_01'],
+        language,
+        translated_answer,
+      ].to_csv
     end
 
     puts "Received page #{page}/#{MAX_PAGES}"

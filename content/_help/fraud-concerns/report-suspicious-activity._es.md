@@ -8,7 +8,7 @@ order: 5
 
 Si sospecha que su cuenta de [Login.gov](https://login.gov/es/) ha sido comprometida o es víctima de fraude, le recomendamos que:
 
-- Cambie su contraseña
+- [Cambie su contraseña](/es/help/manage-your-account/change-your-password/)
 - Se comunique con Login.gov utilizando el formulario de contacto en nuestra [página Contáctenos](/es/contact/) o llame a nuestro número de teléfono disponible las 24 horas, los 7 días de la semana, (844) 875-6446.
 
 Login.gov no puede investigar las denuncias de fraude relacionado con otras agencias o servicios. No obstante, si considera que su información personal fue usada de manera fraudulenta, o que alguien creó una cuenta en su nombre, debería denunciarlo a las autoridades correspondientes:

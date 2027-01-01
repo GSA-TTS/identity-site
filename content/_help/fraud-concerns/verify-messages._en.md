@@ -10,7 +10,7 @@ order: 2
 
 Login.gov will only email you if you take action on your account like updating your password or changing your email address.
 
-Check the sender’s details: Login.gov emails will only send emails from **no-reply@login.gov**.
+Check the sender’s details: Login.gov will only send emails from **no-reply@login.gov**.
 
 <div class="grid-row grid-gap">
   {%
@@ -34,14 +34,14 @@ If you receive an unsolicited text or email, do not click any links or reply to 
 <div class="grid-row grid-gap margin-top-1">
   {%
     include components/image-example-correct.html
-    image_alt_text='Sample text message of a legitimate text from Login.gov that reads Dont share this code with anyone. Your code is 244251. It expires in 10 minutes'
+    image_alt_text='Sample text message of a legitimate text from Login.gov that reads Don’t share this code with anyone. Your code is 244251. It expires in 10 minutes'
     class='margin-right-5'
     image='/assets/img/fraud-concerns/en/login-sms-real-en.svg'
     text='Legitimate Login.gov text message'
   %}
   {%
     include components/image-example-incorrect.html
-    image_alt_text='Sample text message of a fraudelent text that is not from Login.gov that says URGENT: Click here to access your latest Login.gov benefits document'
+    image_alt_text='Sample text message of a fraudulent text that is not from Login.gov that says URGENT: Click here to access your latest Login.gov benefits document'
     image='/assets/img/fraud-concerns/en/login-sms-fake-en.svg'
     text='Fraudulent text message'
   %}
@@ -61,7 +61,7 @@ Login.gov will **NEVER** send you benefit information.
   <div class="tablet:grid-col">
     {%
       include components/image-example-incorrect.html
-      image_alt_text='An image of a fraudlent email that says that it is from Login.gov'
+      image_alt_text='An image of a fraudulent email that says that it is from Login.gov'
       image='/assets/img/fraud-concerns/en/login-email-fake-english.svg'
       text='Fraudulent email'
     %}
