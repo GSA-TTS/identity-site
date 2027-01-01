@@ -92,7 +92,9 @@ export function setUpPricing(form) {
     const link = form.ownerDocument.createElement('a');
     link.className = 'usa-link';
     if (omb) {
-      link.href = `https://www.reginfo.gov/public/do/PRAOMBHistory?ombControlNumber=${encodeURIComponent(omb)}`;
+      link.href = `https://www.reginfo.gov/public/do/PRAOMBHistory?ombControlNumber=${encodeURIComponent(
+        omb,
+      )}`;
       link.textContent = `OMB ${omb}`;
       source.append(`Starts from ${number(count)} ${basis} a year, counted as one person each (`);
     } else {
