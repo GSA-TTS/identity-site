@@ -13,7 +13,6 @@ plans:
     price: 2.5¢
     unit: per active user, per month
     text: For applications that only need a secure account. You pay for people who sign in that month, no matter how many times they do. Verified users aren’t counted here.
-recaptcha: true
 scripts:
   - /assets/js/pricing.js
 ---

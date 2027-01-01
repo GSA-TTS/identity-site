@@ -183,11 +183,8 @@ export function setUpPricing(form) {
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();
-    const captcha = form.querySelector('.g-recaptcha');
-    const captchaMissing = captcha && !form.elements['g-recaptcha-response']?.value;
-    find('captcha-error').hidden = !captchaMissing;
     find('send-error').hidden = true;
-    if (captchaMissing || website.value) {
+    if (website.value) {
       return;
     }
     const button = form.querySelector('[type=submit]');

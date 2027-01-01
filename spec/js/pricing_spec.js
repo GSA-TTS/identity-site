@@ -67,7 +67,7 @@ describe('pricing', () => {
         <div data-pricing="months"><select name="months"><option>1</option><option>12</option></select></div>
         <div data-pricing="result"><b data-pricing="cost"></b><p data-pricing="math"></p></div>
         <div data-pricing="contact"><input name="name"><input name="email"><input name="website">
-        <p data-pricing="captcha-error" hidden></p><button type="submit"></button><p data-pricing="send-error" hidden></p></div>
+        <button type="submit"></button><p data-pricing="send-error" hidden></p></div>
         <p data-pricing="sent" tabindex="-1" hidden></p></form>`));
       form = window.document.querySelector('form');
       setUpPricing(form);

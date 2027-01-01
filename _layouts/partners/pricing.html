@@ -66,8 +66,6 @@ layout: base
               <label for="website">Leave this empty</label>
               <input id="website" name="website" tabindex="-1" autocomplete="off">
             </div>
-            {% if site.recaptcha_site_key %}<div class="g-recaptcha margin-top-3" data-sitekey="{{ site.recaptcha_site_key }}"></div>{% endif %}
-            <p class="usa-error-message" role="alert" data-pricing="captcha-error" hidden>{{ site.data.en.settings.contact_page.support_request_form.errors.captcha_required }}</p>
             <button class="usa-button usa-button--big margin-top-3" type="submit">Talk to us about this estimate</button>
             <p class="usa-error-message" role="alert" data-pricing="send-error" hidden>That didn’t send. Try again, or email <a class="usa-link" href="mailto:partners@login.gov">partners@login.gov</a>.</p>
           </div>
