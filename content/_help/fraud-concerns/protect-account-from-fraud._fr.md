@@ -24,7 +24,7 @@ Sécuriser votre compte permet de prévenir l'usurpation d'identité et les pert
   - Vérifiez vos agences et services connectés afin de vous assurer qu'aucune connexion inattendue n'est établie.
   - Veillez à ce que votre adresse électronique et vos méthodes d'authentification soient toujours à jour, au cas où vous en perdriez l'accès.
 
-4. Méfiez-vous des courriels ou messages suspects
+4. Méfiez-vous des [courriels ou messages suspects](/fr/help/fraud-concerns/verify-messages/)
   - Ne partagez jamais votre mot de passe ou vos codes de sécurité avec qui que ce soit.
   - Ne cliquez pas sur les liens suspects et ne téléchargez pas les pièces jointes provenant d'expéditeurs inconnus.
   - Ajoutez à vos favoris les pages légitimes, telles que la [page de connexion de Login.gov](https://secure.login.gov/fr/), afin d'éviter le risque de cliquer sur de faux liens.
