@@ -4,6 +4,9 @@ layout: base
 <header>
   {% include skip_nav.html %}
   {% include banner.html %}
+  {% if page.class == 'why-login-gov' %}
+    {% include components/status-bar.html %}
+  {% endif %}
   {% include header.html %}
 </header>
 <main id="main-content">

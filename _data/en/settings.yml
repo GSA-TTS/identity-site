@@ -380,3 +380,10 @@ nav:
   system_status: Login.gov system status
   what_is_login_gov: What is Login.gov?
   who_uses_login_gov: Who uses Login.gov?
+status_bar:
+  check: Check Login.gov status
+  details: See details
+  maintenance: Login.gov maintenance is under way
+  outage: Login.gov is having an outage
+  problems: Some Login.gov services have problems
+  working: Login.gov is working normally

@@ -369,3 +369,10 @@ nav:
   system_status: Login.gov 系统状态
   what_is_login_gov: 什么是Login.gov？
   who_uses_login_gov: 谁使用 Login.gov?
+status_bar:
+  check: 查看 Login.gov 状态
+  details: 查看详情
+  maintenance: Login.gov 正在维护
+  outage: Login.gov 服务中断
+  problems: Login.gov 的部分服务出现问题
+  working: Login.gov 运行正常
