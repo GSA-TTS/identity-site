@@ -111,7 +111,6 @@ contact_page:
       'USAJOBS': USAJOBS
       'VA MyHealtheVet (MHV)': VA MyHealtheVet (MHV)
     errors:
-      captcha_required: 你必须完成预防滥发邮件测验。
       pii_found: 为了保护你的隐私，请勿向该表格提交敏感信息。我们的客服代表在没有这一信息的情况下，仍能帮助你。
     form_helpers:
       select_agency: '- 你试图访问的机构 -'

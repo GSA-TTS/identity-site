@@ -116,7 +116,6 @@ contact_page:
       'USAJOBS': USAJOBS
       'VA MyHealtheVet (MHV)': VA MyHealtheVet (MHV)
     errors:
-      captcha_required: Debe completar la prueba para prevención de correo no deseado.
       pii_found: Por su privacidad, no incluya información sensible en este
         formulario. Nuestros agentes de atención al cliente pueden ayudarle
         igualmente sin esta información.
