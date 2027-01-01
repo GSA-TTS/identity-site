@@ -13,22 +13,7 @@ plans:
     price: 2.5¢
     unit: per active user, per month
     text: For applications that only need a secure account. You pay for people who sign in that month, no matter how many times they do. Verified users aren’t counted here.
-examples_title: What it adds up to
-examples_columns:
-  - Who uses your application
-  - How it’s worked out
-  - Cost for a year
-examples:
-  - who: 100,000 verified users
-    math: 100,000 × $1
-    cost: $100,000
-  - who: 100,000 people who sign in every month, without verification
-    math: 100,000 × $0.025 × 12 months
-    cost: $30,000
-  - who: Both of the above
-    math: $100,000 + $30,000
-    cost: $130,000
-estimate_title: Get an estimate
-estimate: >-
-    Login.gov is a cost-recoverable service for government agencies, billed through an agreement with GSA. [Contact our partnerships team](/partners/business-inquiries/) for an estimate based on your users.
+recaptcha: true
+scripts:
+  - /assets/js/pricing.js
 ---

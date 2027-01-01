@@ -40,3 +40,52 @@
   font-size: 3.5rem;
   line-height: 1.2;
 }
+
+.pricing-form__result .pricing__price strong {
+  font-size: clamp(2rem, 11vw, 3.5rem);
+}
+
+.pricing-form__columns {
+  display: grid;
+  gap: 2rem;
+
+  @include at-media('tablet') {
+    gap: 3rem;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.pricing-form [hidden] {
+  display: none;
+}
+
+.pricing-form .pricing-form__hint {
+  color: color('base-dark');
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+.pricing-form__result {
+  background: color('primary-lightest');
+  border-radius: 0.5rem;
+  padding: 2rem;
+}
+
+.pricing-form__trap {
+  left: -7000px;
+  position: absolute;
+}
+
+.pricing__all {
+  margin-top: 3rem;
+
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+  }
+}
+
+.pricing__number {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
