@@ -1,0 +1,454 @@
+// Pages: the hero is America's sky, the morning by day and the night sky after dark.
+
+// The sky is one calm gradient from under the government banner to the foot of the hero. It is drawn behind the
+// hero and reaches up behind the header, so the top bar, the logo and the navigation stand on it with no seam.
+// Where `:has()` is not supported, the header keeps the page color and the sky starts at the hero.
+:root {
+  --america-sky-lift: 6.5rem;
+
+  @media (width >= 64em) {
+    --america-sky-lift: 14.5rem;
+  }
+}
+
+.hero.usa-section--dark {
+  position: relative;
+  background-color: transparent;
+  color: var(--america-on-sky);
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: calc(-1 * var(--america-sky-lift)) 0 0;
+    z-index: -1;
+    background-image: var(--america-sky);
+    pointer-events: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  .hero__title {
+    color: var(--america-on-sky);
+  }
+
+  .hero__description {
+    color: var(--america-on-sky-text);
+    font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+    line-height: 1.42;
+    max-width: 26em;
+  }
+
+  .hero__title {
+    font-size: clamp(2.5rem, 1.55rem + 4vw, 4.25rem);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+  }
+
+  &.hero--search {
+    .hero__title {
+      font-size: clamp(2.375rem, 1.6rem + 3.2vw, 3.75rem);
+      margin-bottom: 1.75rem;
+    }
+
+    .hero__description {
+      max-width: none;
+    }
+  }
+
+  @media (forced-colors: active) {
+    &::before {
+      content: none;
+    }
+  }
+}
+
+// Chinese headlines wrap where they need to, and balance, instead of staying on one line.
+.lang-zh .hero .hero__title {
+  font-size: clamp(1.75rem, 1.2rem + 2.6vw, 3rem);
+  line-height: 1.25;
+  letter-spacing: 0;
+  white-space: normal;
+  line-break: strict;
+}
+
+body:has(.hero.usa-section--dark) {
+  .language-search,
+  .usa-header,
+  .usa-header--extended {
+    background-color: transparent;
+  }
+
+  .usa-header--extended,
+  .usa-header--extended.border-bottom {
+    border-bottom-color: transparent;
+  }
+
+  @media (width >= 64em) {
+    .usa-nav,
+    .usa-nav__inner {
+      background-color: transparent;
+    }
+  }
+
+  @media (width < 64em) {
+    .usa-navbar {
+      border-bottom-color: transparent;
+    }
+  }
+}
+
+// On the sky, a field is frosted glass: a white sheet by day, a tinted one at night.
+.hero.usa-section--dark .usa-search {
+  margin-inline: auto;
+  max-width: 36rem;
+  border-radius: 999px;
+  box-shadow: var(--america-button-shadow);
+
+  .usa-input {
+    border-color: transparent;
+    background-color: var(--america-sheet);
+  }
+}
+
+// Each landing page keeps its artwork. It is drawn once, on the right half of the hero, and fades out at the
+// foot with the sky instead of being cut by the hero's edge.
+@media (width >= 64em) {
+  .hero.usa-section--dark:not(.bg-none, .hero--search, .partners) {
+    background-image: none;
+
+    > .container {
+      background-image: none;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0 0 0 52%;
+      background: url(../img/header@2x.png) left 42% / min(100%, 38rem) no-repeat;
+      mask-image: linear-gradient(180deg, #000 62%, transparent 94%),
+        linear-gradient(90deg, #000 78%, transparent 99%);
+      mask-composite: intersect;
+      pointer-events: none;
+    }
+
+    &.what-is-login::after {
+      background-image: url(../img/what-is-login/header/what-is-illo-header@2x.png);
+      background-position: left 70%;
+      background-size: min(92%, 33rem);
+      mask-image: linear-gradient(180deg, #000 74%, transparent 96%);
+    }
+
+    &.who-uses-login::after {
+      background-image: url(../img/who-uses-login/who-uses-illo-header/who-uses-illo-header@2x.png);
+      background-position: left 30%;
+      background-size: auto 88%;
+      mask-image: linear-gradient(180deg, #000 55%, transparent 92%),
+        linear-gradient(90deg, #000 78%, transparent 99%);
+    }
+
+    &.create-an-account::after {
+      background-image: url(../img/create-an-account/header/create-account-illo-header@2x.png);
+      background-position: left 34%;
+      background-size: max(100%, 40rem);
+    }
+
+    &.new-user-interface::after {
+      content: none;
+    }
+  }
+}
+
+// The design system's light utility backgrounds become the paper wash. Under a sky that has just settled into
+// the page, the partners block stays on the page with no band.
+.bg-primary-lightest,
+.bg-base-lightest {
+  background-color: var(--america-wash);
+}
+
+.bg-primary-lightest:has(> .container.who-uses-login) {
+  background-color: transparent;
+}
+
+// A taller serif headline needs room: the hero grows with it instead of keeping the old fixed height.
+.hero {
+  padding-block: 2.5rem 3.5rem;
+
+  @media (width >= 40em) {
+    height: auto;
+    min-height: 17rem;
+    padding-block: 3rem 4.5rem;
+  }
+
+  @media (width >= 64em) {
+    min-height: 23rem;
+    padding-block: 3.5rem 5.5rem;
+  }
+
+  &.bg-none {
+    @media (width >= 64em) {
+      min-height: 0;
+      height: auto;
+      padding-block: 3rem 4.5rem;
+    }
+  }
+
+  &.hero--search {
+    height: auto;
+    min-height: 0;
+    padding-block: 3rem 5rem;
+
+    @media (width >= 64em) {
+      padding-block: 4rem 7rem;
+    }
+  }
+
+  .hero__title,
+  .hero__description {
+    margin-block: 0.75rem;
+  }
+}
+
+.hero.partners,
+.partners-hero {
+  background-color: var(--america-page);
+  color: var(--america-title);
+
+  .hero__title {
+    font-family: var(--america-serif);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    font-size: clamp(2.125rem, 1.6rem + 2.4vw, 3.5rem);
+    line-height: 1.06;
+    color: var(--america-title);
+  }
+
+  .hero__description {
+    color: var(--america-text);
+  }
+}
+
+// Home: three short columns under one headline.
+.container.why-login-gov {
+  padding-top: 2.5rem;
+  padding-bottom: 5rem;
+
+  > h2 {
+    margin-block: 0 1.5rem;
+  }
+
+  .hdr {
+    font-family: var(--america-sans);
+    font-size: 1.25rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    margin-block: 1.5rem 0.5rem;
+  }
+
+  p {
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    margin-block: 0 0.75rem;
+  }
+
+  .why-more-info,
+  .why-more-info:visited {
+    display: inline-block;
+    padding-block: 0.625rem;
+    color: var(--america-fill);
+    font-weight: 600;
+    text-decoration: none;
+
+    &::after {
+      top: -0.08em;
+      left: 0.45rem;
+      width: 0.45rem;
+      height: 0.45rem;
+      background: none;
+      border-top: 2px solid currentcolor;
+      border-right: 2px solid currentcolor;
+      transform: rotate(45deg);
+    }
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  @media (width >= 64em) {
+    .tablet\:grid-col + .tablet\:grid-col {
+      margin-left: 3rem;
+    }
+  }
+}
+
+.container.partners .hdr {
+  font-family: var(--america-sans);
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+
+// Partner pages.
+.full-width-color {
+  background-color: var(--america-wash);
+
+  .intro {
+    border-bottom-color: var(--america-rule);
+  }
+}
+
+.external-link,
+.caret,
+.usa-nav__link.caret {
+  color: var(--america-link);
+}
+
+.container.is-login-for-you li::before {
+  filter: none;
+}
+
+// Help and long reading: a little larger than the design system's default, on a measure that is easy to follow.
+.help-article,
+.usa-prose {
+  color: var(--america-text);
+}
+
+.usa-prose > p,
+.usa-prose > ul li,
+.usa-prose > ol li,
+.usa-prose li {
+  color: var(--america-text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.usa-prose > p,
+.usa-prose > ul,
+.usa-prose > ol {
+  max-width: 40em;
+}
+
+.usa-prose strong,
+.usa-prose b {
+  color: var(--america-title);
+  font-weight: 600;
+}
+
+.anchor-to-top {
+  font-size: 0.9375rem;
+}
+
+// Dark: most illustrations carry their own white discs and read on the night page as they are. Only artwork
+// that is dark ink on nothing (agency marks, the one-account drawing) sits on a paper plate.
+@media (prefers-color-scheme: dark) {
+  .container.why-login-gov .hdr,
+  .container.partners .hdr {
+    background-color: transparent;
+  }
+
+  .who-we-work-with img,
+  .nist-fedramp img,
+  .image-example img {
+    background-color: #f4f1ea;
+    border-radius: 14px;
+  }
+
+  // These three are flat pictures with a white ground of their own: the ground becomes a rounded plate.
+  .container.what-is-login .one-account-img,
+  .container.what-is-login .one-account > div:first-child img,
+  .container.what-is-login .how-it-works-image {
+    border-radius: var(--america-radius-sheet);
+  }
+
+  .container.what-is-login .one-account-img {
+    background-color: #f4f1ea;
+  }
+}
+
+// The second picture carries a utility's padding, which would sit inside the plate. It becomes a margin.
+.container.what-is-login .how-it-works-image.pad-left-element {
+  padding-right: 0;
+  max-width: calc(90% - 2em);
+}
+
+@media (width < 64em) {
+  // Small screens: these blocks keep the page's own gutter instead of a second one.
+  .container.who-uses-login .partners,
+  .container.who-uses-login .security {
+    padding-inline: 0;
+  }
+}
+
+// By day the same three pictures take the paper as their ground.
+@media (prefers-color-scheme: light) {
+  .container.what-is-login .one-account > div:first-child img,
+  .container.what-is-login .how-it-works-image {
+    mix-blend-mode: multiply;
+  }
+}
+
+@media (prefers-color-scheme: dark) and (width >= 64em) {
+  .container.who-uses-login .partners {
+    position: relative;
+    background: none;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: 2.5rem;
+      bottom: 2.5rem;
+      left: 0;
+      width: 34%;
+      padding: 1.5rem;
+      border-radius: var(--america-radius-sheet);
+      background: #f4f1ea url(../img/who-uses-login/who-uses-illo-partners/who-uses-login-logos.svg)
+        center / contain no-repeat;
+      background-origin: content-box;
+    }
+  }
+}
+
+@media (prefers-color-scheme: dark) and (width < 64em) {
+  .container.who-uses-login .mobile.partners-img {
+    background-color: #f4f1ea;
+    background-origin: content-box;
+    border-radius: var(--america-radius-sheet);
+    padding: 1.25rem;
+    height: 12rem;
+  }
+}
+
+// The page that is not there stands in the night sky, with its words in white.
+body.not-found {
+  main {
+    background-color: #0a1130;
+    background-image: var(--america-night-sky);
+    min-height: 100vh;
+  }
+
+  h1 {
+    color: #fff;
+    font-size: clamp(2rem, 1.5rem + 2.4vw, 3.25rem);
+    line-height: 1.08;
+  }
+
+  p {
+    color: #d5ddec;
+  }
+
+  a,
+  a:visited,
+  a:hover {
+    color: #fff;
+  }
+
+  li {
+    display: inline-block;
+    margin: 0.5rem 1rem;
+  }
+
+  :focus-visible {
+    outline-color: #fff !important;
+  }
+}

@@ -25,6 +25,7 @@ RSpec.describe '_site' do
     allowlisted_files = %w[
       admin/config.yml
       assets/css/main.css.map
+      assets/fonts/newsreader/OFL.txt
       assets/js/main.js.LICENSE.txt
       assets/js/cms.js.LICENSE.txt
       assets/js/post_office_search.js.LICENSE.txt

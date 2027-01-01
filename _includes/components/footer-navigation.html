@@ -5,12 +5,18 @@
 {% assign logo_alt = include.logo_alt | default: site.data.[page.lang].settings.identifier.accessible_labels.login_gov_logo %}
 <div class="footer-navigation container grid-row">
   <div class="grid-col-12 margin-y-2 tablet:grid-col-auto">
-    <img
-      src="{{ site.baseurl }}/assets/img/{{ logo }}"
-      alt="{{ logo_alt }}"
-      width="{{ logo_width }}"
-      height="{{ logo_height }}"
-    />
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="{{ site.baseurl }}/assets/img/{{ logo | replace: '.svg', '-dark.svg' }}"
+      />
+      <img
+        src="{{ site.baseurl }}/assets/img/{{ logo }}"
+        alt="{{ logo_alt }}"
+        width="{{ logo_width }}"
+        height="{{ logo_height }}"
+      />
+    </picture>
   </div>
   <div class="grid-col-fill"></div>
   <div class="grid-col-12 tablet:grid-col-auto">
