@@ -26,7 +26,7 @@ component:
     of Standards and Technology](https://www.nist.gov/).
 
 
-    Agencies choose Login.gov because we provide a secure — and simple — solution. [Read more about our partner program](https://partners.login.gov/).
+    Agencies choose Login.gov because we provide a secure — and simple — solution. [Read more about our partner program](https://partners.login.gov/). [See what people say about Login.gov](/what-people-say/).
 twitter_card: large
 image: /assets/img/login-gov-600x314.png
 redirect_from:

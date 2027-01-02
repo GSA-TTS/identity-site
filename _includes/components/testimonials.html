@@ -1,0 +1,33 @@
+{% comment %}
+  Quotes live in _data/testimonials.yml, each copied word for word from the page at `url`.
+  Before adding one: check the wording on that page, don't shorten it in a way that changes its
+  meaning, and leave out the names of private individuals.
+{% endcomment %}
+{% for group in include.groups %}
+  <section class="testimonials">
+    <div class="container">
+      <h2>{{ group.heading }}</h2>
+      <ul class="testimonials__list">
+        {% for item in site.data.testimonials[group.key] %}
+          <li class="testimonials__item">
+            <figure class="testimonials__card">
+              <blockquote class="testimonials__quote" lang="en" cite="{{ item.url }}">
+                <p>“{{ item.quote | escape }}”</p>
+              </blockquote>
+              <figcaption class="testimonials__source">
+                {% if item.name %}
+                  <strong>{{ item.name }}</strong>
+                  <span lang="en">{{ item.role }}</span>
+                {% endif %}
+                <span><a href="{{ item.url }}">{{ item.source }}</a>, {{ item.date | date: '%Y' }}</span>
+              </figcaption>
+            </figure>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </section>
+{% endfor %}
+<div class="container">
+  <p class="testimonials__note">{{ include.note }}</p>
+</div>
