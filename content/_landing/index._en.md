@@ -38,6 +38,15 @@ three_col:
 
 
     [See developer guide](https://developers.login.gov/){:class="why-more-info"}
+growth:
+  heading: "73.3 million sign-ins in one month, the most yet"
+  text: "People signed in to government services with Login.gov 678 million times in 2026, up 22% from 2025. In December, 18.6 million sign-ins used a verified identity, nearly twice as many as a year earlier."
+  note: "These are sign-ins, not people. One person can sign in many times."
+  chart_label: "Column chart of monthly sign-ins, rising from 13.0 million in September 2021 to 73.3 million in December 2026."
+  start: "Sept. 2021"
+  end: "Dec. 2026"
+  verified: "With a verified identity"
+  unverified: "Without identity verification"
 twitter_card: large
 image: /assets/img/login-gov-600x314.png
 ---
