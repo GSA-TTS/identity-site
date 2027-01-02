@@ -1,0 +1,68 @@
+@use 'uswds-core' as *;
+
+.status-bar,
+.status-bar:visited {
+  background: color('base-lightest');
+  color: color('ink');
+  display: block;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.status-bar:hover .status-bar__text {
+  text-decoration: underline;
+}
+
+.status-bar__content {
+  align-items: center;
+  display: flex;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+}
+
+.status-bar__dot {
+  background: color('base');
+  border-radius: 50%;
+  flex: none;
+  height: 0.75rem;
+  width: 0.75rem;
+}
+
+.status-bar__details {
+  text-decoration: underline;
+}
+
+.status-bar--working {
+  background: color('success-lighter');
+
+  .status-bar__dot {
+    background: color('success');
+  }
+}
+
+.status-bar--problems {
+  background: color('warning-lighter');
+
+  .status-bar__dot {
+    background: color('warning-dark');
+  }
+}
+
+.status-bar--maintenance {
+  background: color('info-lighter');
+
+  .status-bar__dot {
+    background: color('info-dark');
+  }
+}
+
+.status-bar--outage,
+.status-bar--outage:visited {
+  background: color('error-dark');
+  color: color('white');
+  font-weight: 700;
+
+  .status-bar__dot {
+    background: color('white');
+  }
+}

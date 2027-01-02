@@ -1,0 +1,16 @@
+{% assign text = site.data.[page.lang].settings.status_bar %}
+<a
+  class="status-bar"
+  href="https://status.login.gov"
+  data-working="{{ text.working }}"
+  data-problems="{{ text.problems }}"
+  data-outage="{{ text.outage }}"
+  data-maintenance="{{ text.maintenance }}"
+  data-details="{{ text.details }}"
+>
+  <span class="container status-bar__content">
+    <span class="status-bar__dot" aria-hidden="true"></span>
+    <span class="status-bar__text">{{ text.check }}</span>
+    <span class="status-bar__details" hidden></span>
+  </span>
+</a>

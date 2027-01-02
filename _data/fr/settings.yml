@@ -406,3 +406,10 @@ nav:
   system_status: État du système Login.gov
   what_is_login_gov: Qu’est-ce que Login.gov ?
   who_uses_login_gov: Qui utilise Login.gov ?
+status_bar:
+  check: Vérifier l’état de Login.gov
+  details: Voir les détails
+  maintenance: Login.gov est en maintenance
+  outage: Login.gov est en panne
+  problems: Certains services de Login.gov rencontrent des problèmes
+  working: Login.gov fonctionne normalement
