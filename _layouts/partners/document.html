@@ -1,0 +1,44 @@
+---
+layout: base
+---
+<header>
+  {% include skip_nav.html %}
+  {% include banner.html %}
+  {% include partners/header.html %}
+</header>
+<main id="main-content">
+  <div class="container partners-container document">
+    <header class="document__header">
+      {% if page.eyebrow %}<p class="document__eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1 class="partners-title document__title">{{ page.title }}</h1>
+      {% if page.description %}<p class="document__lede">{{ page.description }}</p>{% endif %}
+      {% if page.published %}
+        <p class="document__meta">
+          Published <time datetime="{{ page.published_iso }}">{{ page.published }}</time>
+        </p>
+      {% endif %}
+      {% if page.notice %}
+        <div class="document__notice">{{ page.notice | markdownify }}</div>
+      {% endif %}
+      <div class="partners-border"></div>
+    </header>
+
+    <div class="document__layout">
+      {% if page.toc %}
+        <nav class="document__toc" aria-labelledby="document-toc-heading">
+          <h2 id="document-toc-heading" class="document__toc-heading">On this page</h2>
+          <ol class="document__toc-list">
+            {% for entry in page.toc %}
+              <li><a href="#{{ entry.id }}">{{ entry.title }}</a></li>
+            {% endfor %}
+          </ol>
+        </nav>
+      {% endif %}
+      <div class="document__content">
+        {{ content }}
+      </div>
+    </div>
+  </div>
+</main>
+{% include partners/partners-banner.html %}
+{% include partners/footer.html %}

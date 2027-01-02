@@ -1,0 +1,33 @@
+{% assign priorities = include.priorities | default: site.data.roadmap.program_priorities %}
+<div class="roadmap-priorities">
+  <table class="usa-table usa-table--borderless usa-table--stacked roadmap-priorities__table">
+    <caption class="roadmap-priorities__caption">{{ priorities.title }}</caption>
+    <thead>
+      <tr>
+        <td class="roadmap-priorities__corner"></td>
+        {% for column in priorities.columns %}
+          <th scope="col">
+            {% if column.period %}<span class="roadmap-priorities__period">{{ column.period }}</span>{% endif %}
+            {{ column.title | default: column }}
+          </th>
+        {% endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {% for row in priorities.rows %}
+        <tr class="roadmap-priorities__row roadmap-priorities__row--{{ row.kind }}">
+          <th scope="row" class="roadmap-priorities__area">{{ row.title }}</th>
+          {% for cell in row.cells %}
+            {% assign column = priorities.columns[forloop.index0] %}
+            <td data-label="{% if column.period %}{{ column.period }}: {% endif %}{{ column.title | default: column }}">
+              <ul class="roadmap-priorities__list">
+                {% for entry in cell %}<li>{{ entry }}</li>{% endfor %}
+              </ul>
+            </td>
+          {% endfor %}
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p class="roadmap-priorities__note">{{ priorities.note }}</p>
+</div>

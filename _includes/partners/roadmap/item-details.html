@@ -1,0 +1,14 @@
+<dl class="roadmap-details">
+  <div class="roadmap-details__row roadmap-details__row--action">
+    <dt>What you need to do</dt>
+    <dd>{{ include.item.partner_action }}</dd>
+  </div>
+  <div class="roadmap-details__row">
+    <dt>Expected</dt>
+    <dd>{{ include.item.target | default: 'TBD' }}</dd>
+  </div>
+  <div class="roadmap-details__row">
+    <dt>Last updated</dt>
+    <dd><time datetime="{{ include.item.updated | date: '%Y-%m-%d' }}">{{ include.item.updated | date: '%B %-d, %Y' }}</time></dd>
+  </div>
+</dl>

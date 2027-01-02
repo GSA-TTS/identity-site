@@ -1,0 +1,45 @@
+{% assign level = include.level | default: 2 %}{% assign sub = level | plus: 1 %}{% assign subsub = level | plus: 2 %}
+{% if level == 2 %}<section id="{{ include.heading_id }}" aria-labelledby="{{ include.heading_id }}-heading">{% else %}<div id="{{ include.heading_id }}">{% endif %}
+  <h{{ level }} id="{{ include.heading_id }}-heading">{{ include.heading }}</h{{ level }}>
+  {% if include.subtitle %}<p class="document__subtitle">{{ include.subtitle }}</p>{% endif %}
+  <div class="doc-platform">
+    <div class="doc-platform__core">
+      <h{{ sub }} class="doc-platform__title">Government-wide Identity Platform</h{{ sub }}>
+      <p class="doc-platform__tagline">Saves people time | Saves taxpayer dollars</p>
+    </div>
+    <ul class="doc-platform__outcomes" role="list">
+      <li class="doc-platform__outcome doc-platform__outcome--access">Enabling privacy-centric sign-in &amp; profile sharing</li>
+      <li class="doc-platform__outcome doc-platform__outcome--fraud">Blocking identity fraud &amp; improper payments</li>
+    </ul>
+    <div class="doc-platform__agencies">
+      <h{{ subsub }}>Government Agencies</h{{ subsub }}>
+      <ul class="doc-platform__exchanges" role="list">
+        <li>Sharing user attribute updates</li>
+        <li>Sharing fraud / threat signals</li>
+      </ul>
+    </div>
+    <div class="doc-platform__powered">
+      <p class="doc-platform__powered-label">Powered by</p>
+      <div class="doc-platform__sources">
+        <div class="doc-platform__source">
+          <h{{ subsub }}>Marketplace of Private Sector Tools</h{{ subsub }}>
+          <ul class="doc-platform__chips" role="list">
+            <li>Doc Auth</li>
+            <li>Biometrics</li>
+            <li>Fraud Checks</li>
+          </ul>
+        </div>
+        <div class="doc-platform__source">
+          <h{{ subsub }}>Authoritative Government Records*</h{{ subsub }}>
+          <ul class="doc-platform__chips" role="list">
+            <li>SSN</li>
+            <li>DL</li>
+            <li>Passport</li>
+            <li>Address</li>
+          </ul>
+        </div>
+      </div>
+      <p class="document__footnotes">*Includes current and planned</p>
+    </div>
+  </div>
+{% if level == 2 %}</section>{% else %}</div>{% endif %}

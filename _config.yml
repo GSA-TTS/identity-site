@@ -122,14 +122,6 @@ defaults:
       path: 'admin/'
     values:
       sitemap: false
-  - scope:
-      path: 'docs/login-gov-press-kit.pdf'
-    values:
-      sitemap: false
-  - scope:
-      path: 'docs/fact-sheet.pdf'
-    values:
-      sitemap: false
 
 include:
   # dotfiles are excluded by default
@@ -138,10 +130,6 @@ include:
   - docs/2025-02-26_VPAT2.5Rev508-Identity-Authentication.docx
   - docs/2025-02-26_VPAT2.4Rev508-Identity-Verification-IdV.docx
   - docs/2025-02-26_VPAT2.4Rev508-Identity-Verification-IdV.pdf
-  - docs/login-gov-roadmap-august-2026.pdf
-  - docs/login-gov-roadmap-dec-2025.pdf
-  - docs/login-gov-press-kit.pdf
-  - docs/fact-sheet.pdf
 
 exclude:
   - babel.config.json

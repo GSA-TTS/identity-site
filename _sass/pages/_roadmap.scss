@@ -1,0 +1,968 @@
+@use 'uswds-core' as *;
+@use '../colors' as *;
+@use '../variables' as *;
+
+// Shared by the partner roadmap and the partner document pages (roadmaps, fact sheet, press kit)
+// that replaced PDFs.
+
+$roadmap-ink: $navy;
+$roadmap-surface: $blue-lightest;
+$roadmap-line: $blue-light;
+$roadmap-now: #e3f5e1;
+$roadmap-now-ink: #19311e;
+$roadmap-now-accent: #00a91c;
+$roadmap-next-ink: $navy;
+$roadmap-later: #f0f0f0;
+$roadmap-later-ink: #2e2e2e;
+$roadmap-fraud: #f1f1f1;
+$roadmap-partners: #fbe7ea;
+$roadmap-users: #e1edf8;
+
+.roadmap-tag {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0.125rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: $bold-font-weight;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  vertical-align: middle;
+
+  &--big {
+    font-size: 1.125rem;
+    padding: 0.25rem 1rem;
+  }
+
+  &--now {
+    background-color: $roadmap-now;
+    color: $roadmap-now-ink;
+    box-shadow: inset 0 0 0 1px $roadmap-now-accent;
+  }
+
+  &--next {
+    background-color: $roadmap-surface;
+    color: $roadmap-next-ink;
+    box-shadow: inset 0 0 0 1px $blue;
+  }
+
+  &--later {
+    background-color: $roadmap-later;
+    color: $roadmap-later-ink;
+    box-shadow: inset 0 0 0 1px $grey;
+  }
+
+  &--shipped {
+    background-color: $navy;
+    color: $white;
+  }
+}
+
+.roadmap {
+  &__intro {
+    max-width: 880px;
+  }
+
+  &__updated {
+    display: inline-block;
+    margin: 0.5rem 0 0;
+    padding: 0.25rem 0.75rem;
+    border-radius: $border-radius;
+    background-color: $roadmap-surface;
+    color: $roadmap-ink;
+    font-weight: $bold-font-weight;
+  }
+
+  &__toc {
+    margin-top: 2rem;
+  }
+
+  &__toc-heading {
+    @include u-margin-y(0);
+    font-size: 1rem;
+    color: $grey-darker;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  &__toc-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 0.5rem 0 0;
+    padding: 0;
+    list-style: none;
+
+    a {
+      color: $blue;
+    }
+  }
+}
+
+.roadmap-featured {
+  position: relative;
+  margin-top: 2.5rem;
+  padding: 2rem 1.5rem;
+  border-radius: 1rem;
+  background: linear-gradient(135deg, $navy 0%, $blue-mid 100%);
+  color: $white;
+  overflow: hidden;
+
+  @include at-media('tablet') {
+    padding: 2.5rem 3rem;
+  }
+
+  &::after {
+    // Decorative accent echoing the Login.gov shield red.
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0.5rem;
+    height: 100%;
+    background-color: $red;
+  }
+
+  &__eyebrow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    margin: 0;
+    font-weight: $bold-font-weight;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-size: 0.875rem;
+  }
+
+  &__title {
+    margin: 0.75rem 0;
+    max-width: 40rem;
+    font-size: 1.75rem;
+    line-height: 1.25;
+    color: $white;
+
+    @include at-media('desktop') {
+      font-size: 2.25rem;
+    }
+  }
+
+  &__description {
+    max-width: 44rem;
+    font-size: 1.125rem;
+    line-height: 1.6;
+  }
+
+  .roadmap-details {
+    max-width: 44rem;
+    border-color: rgba(255, 255, 255, 0.35);
+
+    dt {
+      color: $blue-lighter;
+    }
+
+    dd {
+      color: $white;
+    }
+  }
+
+  .roadmap-details__row {
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+
+  &__button.usa-button {
+    margin-top: 1rem;
+    background-color: $white;
+    color: $navy;
+
+    &:hover,
+    &:focus {
+      background-color: $blue-lighter;
+      color: $navy;
+    }
+  }
+
+  a:focus,
+  .usa-button:focus {
+    outline-color: $white;
+  }
+}
+
+.roadmap-status {
+  margin-top: 3rem;
+
+  &__header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    align-items: center;
+    padding-bottom: 0.75rem;
+    border-bottom: $border-style;
+  }
+
+  &__title {
+    margin: 0;
+  }
+
+  &__description {
+    margin: 0;
+    color: $grey-darker;
+  }
+
+  &__empty {
+    color: $grey-darker;
+  }
+}
+
+.roadmap-list {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+
+  @include at-media('tablet') {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.roadmap-item {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border: $border-style;
+  border-top-width: 0.375rem;
+  border-radius: $border-radius;
+  background-color: $white;
+
+  &--now {
+    border-top-color: $roadmap-now-accent;
+  }
+
+  &--next {
+    border-top-color: $blue;
+  }
+
+  &--later {
+    border-top-color: $grey;
+    border-top-style: dashed;
+  }
+
+  &--shipped {
+    border-top-color: $navy;
+  }
+
+  &:target {
+    outline: 0.25rem solid $blue;
+    outline-offset: 0.25rem;
+  }
+
+  &__title {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    color: $roadmap-ink;
+  }
+
+  &__description {
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  &__link {
+    margin: 1rem 0 0;
+  }
+}
+
+.roadmap-details {
+  margin: 1.25rem 0 0;
+  border-top: 1px solid $roadmap-line;
+
+  &__row {
+    display: grid;
+    gap: 0.25rem;
+    padding: 0.625rem 0;
+    border-bottom: 1px solid $roadmap-line;
+
+    @include at-media('mobile-lg') {
+      grid-template-columns: 11rem minmax(0, 1fr);
+      gap: 1rem;
+    }
+  }
+
+  dt {
+    font-weight: $bold-font-weight;
+    color: $grey-darker;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
+
+.roadmap-changes {
+  margin-top: 3.5rem;
+  padding: 2rem 1.5rem;
+  border-radius: 1rem;
+  background-color: $roadmap-surface;
+
+  @include at-media('tablet') {
+    padding: 2rem 3rem;
+  }
+
+  h2 {
+    margin-top: 0;
+  }
+
+  &__body {
+    max-width: 50rem;
+    line-height: 1.6;
+
+    li + li {
+      margin-top: 0.5rem;
+    }
+  }
+}
+
+.roadmap-program {
+  margin-top: 3.5rem;
+
+  &__documents {
+    display: grid;
+    gap: 1rem;
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
+
+    @include at-media('tablet') {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  &__document {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 1.25rem 1.5rem;
+    border: $border-style;
+    border-radius: $border-radius;
+  }
+
+  &__document-link {
+    font-size: 1.125rem;
+    font-weight: $bold-font-weight;
+    color: $blue;
+  }
+
+  &__document-description {
+    color: $grey-darker;
+  }
+}
+
+// Program priorities: End user impact / Partner support / Fighting fraud by period.
+.roadmap-priorities {
+  margin-top: 1.5rem;
+
+  &__table.usa-table {
+    width: 100%;
+    margin: 0;
+    border-collapse: separate;
+    border-spacing: 0.375rem;
+    font-size: 1rem;
+
+    thead th {
+      background-color: $navy;
+      color: $white;
+      text-align: center;
+      border-radius: 0.25rem;
+    }
+
+    th,
+    td {
+      vertical-align: top;
+      padding: 0.75rem 1rem;
+    }
+  }
+
+  &__caption {
+    text-align: left;
+    font-size: 1.375rem;
+    font-weight: $bold-font-weight;
+    color: $roadmap-ink;
+    padding-bottom: 0.5rem;
+  }
+
+  &__table.usa-table &__corner {
+    background-color: transparent;
+    border: 0;
+  }
+
+  &__area {
+    width: 9rem;
+    color: $white;
+    font-weight: $bold-font-weight;
+    border-radius: 0.25rem;
+  }
+
+  &__row--users {
+    .roadmap-priorities__area {
+      background-color: $blue-mid;
+    }
+
+    td {
+      background-color: $roadmap-users;
+    }
+  }
+
+  &__row--partners {
+    .roadmap-priorities__area {
+      background-color: #b50909;
+    }
+
+    td {
+      background-color: $roadmap-partners;
+    }
+  }
+
+  &__row--fraud {
+    .roadmap-priorities__area {
+      background-color: #3d4551;
+    }
+
+    td {
+      background-color: $roadmap-fraud;
+    }
+  }
+
+  &__list {
+    margin: 0;
+    padding-left: 1.125rem;
+
+    li + li {
+      margin-top: 0.375rem;
+    }
+  }
+
+  &__note {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    font-style: italic;
+    color: $grey-darker;
+  }
+
+  @include at-media-max('tablet') {
+    &__table.usa-table {
+      border-spacing: 0;
+
+      thead {
+        display: none;
+      }
+
+      tr,
+      th,
+      td {
+        display: block;
+        width: 100%;
+      }
+
+      tr {
+        margin-bottom: 1rem;
+      }
+
+      td::before {
+        content: attr(data-label);
+        display: block;
+        margin-bottom: 0.25rem;
+        font-weight: $bold-font-weight;
+        color: $roadmap-ink;
+      }
+    }
+
+    &__area {
+      width: 100%;
+    }
+  }
+}
+
+// Pages rebuilt from PDFs.
+.document {
+  &__header {
+    max-width: 880px;
+  }
+
+  &__eyebrow {
+    margin: 0;
+    font-weight: $bold-font-weight;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: $red;
+  }
+
+  &__title {
+    margin-top: 0.5rem;
+  }
+
+  &__lede {
+    font-size: 1.25rem;
+    line-height: 1.5;
+  }
+
+  &__meta {
+    color: $grey-darker;
+  }
+
+  &__notice {
+    margin: 1rem 0 1.5rem;
+    padding: 1rem 1.25rem;
+    border-left: 0.375rem solid $blue;
+    background-color: $roadmap-surface;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &__layout {
+    display: block;
+    margin-top: 2rem;
+
+    @include at-media('desktop') {
+      display: grid;
+      grid-template-columns: 15rem minmax(0, 1fr);
+      gap: 3rem;
+      align-items: start;
+    }
+  }
+
+  &__toc {
+    margin-bottom: 2rem;
+    padding: 1rem 1.25rem;
+    border: $border-style;
+    border-radius: $border-radius;
+
+    @include at-media('desktop') {
+      position: sticky;
+      top: 1.5rem;
+    }
+  }
+
+  &__toc-heading {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+  }
+
+  &__toc-list {
+    margin: 0;
+    padding-left: 1.25rem;
+
+    li + li {
+      margin-top: 0.375rem;
+    }
+
+    a {
+      color: $blue;
+    }
+  }
+
+  &__content {
+    min-width: 0;
+    max-width: 960px;
+    line-height: 1.6;
+
+    > section {
+      scroll-margin-top: 1rem;
+      padding-bottom: 2rem;
+      margin-bottom: 2rem;
+      border-bottom: $border-style;
+
+      &:last-child {
+        border-bottom: 0;
+      }
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 1.75rem;
+      color: $roadmap-ink;
+
+      &::after {
+        content: '';
+        display: block;
+        width: 4rem;
+        height: 0.25rem;
+        margin-top: 0.5rem;
+        background-color: $red;
+      }
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      color: $roadmap-ink;
+    }
+
+    h4 {
+      font-size: 1.125rem;
+      margin-bottom: 0.25rem;
+      color: $roadmap-ink;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+
+  &__subtitle {
+    margin-top: -0.5rem;
+    font-size: 1.25rem;
+    color: $grey-darker;
+  }
+
+  &__footnotes {
+    font-size: 0.875rem;
+    color: $grey-darker;
+  }
+
+  &__figure {
+    margin: 1.5rem 0;
+    padding: 0;
+
+    img {
+      display: block;
+      border: $border-style;
+      border-radius: $border-radius;
+    }
+
+    figcaption {
+      margin-top: 0.5rem;
+      font-size: 0.875rem;
+      color: $grey-darker;
+    }
+  }
+
+  &__italic {
+    font-style: italic;
+  }
+}
+
+// A row of cards (2 to 4 across).
+.doc-cards {
+  display: grid;
+  gap: 1rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+
+  @include at-media('tablet') {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include at-media('desktop') {
+    &--3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    &--4 {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+}
+
+.doc-card {
+  padding: 1.25rem;
+  border: $border-style;
+  border-top: 0.25rem solid $navy;
+  border-radius: $border-radius;
+  background-color: $white;
+
+  &--tinted {
+    background-color: $roadmap-surface;
+  }
+
+  &__title {
+    margin: 0 0 0.5rem;
+    font-size: 1.125rem;
+    color: $roadmap-ink;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+
+  p + ul,
+  p + p {
+    margin-top: 0.5rem;
+  }
+}
+
+// Big numbers.
+.doc-stats {
+  display: grid;
+  gap: 1rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+  grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+
+  &__item {
+    padding: 1.25rem;
+    border-radius: $border-radius;
+    background-color: $navy;
+    color: $white;
+  }
+
+  &__value {
+    display: block;
+    font-size: 1.625rem;
+    font-weight: $bold-font-weight;
+    line-height: 1.2;
+  }
+
+  &__label {
+    display: block;
+    margin-top: 0.25rem;
+  }
+}
+
+// Numbered steps (Initiate, Authenticate, Verify, Reuse).
+.doc-steps {
+  display: grid;
+  gap: 1rem;
+  margin: 1.25rem 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: doc-step;
+
+  @include at-media('tablet') {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  &__item {
+    counter-increment: doc-step;
+    padding: 1rem 1.25rem;
+    border-radius: $border-radius;
+    border: $border-style;
+
+    &::before {
+      content: counter(doc-step);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem;
+      height: 2rem;
+      margin-bottom: 0.5rem;
+      border-radius: 50%;
+      background-color: $navy;
+      color: $white;
+      font-weight: $bold-font-weight;
+    }
+  }
+
+  &__title {
+    display: block;
+    font-weight: $bold-font-weight;
+    color: $roadmap-ink;
+  }
+}
+
+// Collapsible sections that work without JavaScript.
+.doc-details {
+  margin: 1rem 0;
+  border: $border-style;
+  border-radius: $border-radius;
+
+  > summary {
+    cursor: pointer;
+    padding: 1rem 1.25rem;
+    font-weight: $bold-font-weight;
+    color: $roadmap-ink;
+
+    &:focus {
+      outline: 0.25rem solid $blue;
+      outline-offset: 0;
+    }
+  }
+
+  &__body {
+    padding: 0 1.25rem 1rem;
+  }
+}
+
+.doc-table.usa-table {
+  width: 100%;
+  font-size: 1rem;
+
+  th,
+  td {
+    vertical-align: top;
+  }
+
+  thead th {
+    background-color: $navy;
+    color: $white;
+  }
+}
+
+.doc-pullquote {
+  margin: 1.5rem 0;
+  padding: 1.25rem 1.5rem;
+  border-left: 0.375rem solid $red;
+  background-color: $roadmap-surface;
+  font-size: 1.125rem;
+
+  p {
+    margin: 0;
+  }
+}
+
+.roadmap-priorities__period {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: normal;
+}
+
+// "Government-wide Identity Platform" diagram, rebuilt as lists.
+.doc-platform {
+  display: grid;
+  gap: 1rem;
+  margin: 1.25rem 0;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background-color: $roadmap-surface;
+
+  @include at-media('desktop') {
+    grid-template-columns: 1fr 1.2fr 1fr;
+    grid-template-areas:
+      'outcomes core agencies'
+      'powered powered powered';
+    align-items: center;
+    padding: 2rem;
+  }
+
+  h3,
+  h4,
+  h5 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+  }
+
+  &__core {
+    grid-area: core;
+    padding: 1.25rem;
+    border-radius: $border-radius;
+    background-color: $navy;
+    color: $white;
+    text-align: center;
+  }
+
+  .doc-platform__title {
+    margin: 0;
+    color: $white;
+    font-size: 1.25rem;
+  }
+
+  &__tagline {
+    margin: 0.25rem 0 0;
+  }
+
+  &__outcomes {
+    grid-area: outcomes;
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__outcome {
+    padding: 0.75rem 1rem;
+    border-radius: $border-radius;
+    border-left: 0.375rem solid;
+    background-color: $white;
+    font-weight: $bold-font-weight;
+    color: $roadmap-ink;
+
+    &--access {
+      border-left-color: #008817;
+    }
+
+    &--fraud {
+      border-left-color: $red;
+    }
+  }
+
+  &__agencies {
+    grid-area: agencies;
+    padding: 1rem;
+    border: 1px dashed $blue;
+    border-radius: $border-radius;
+    background-color: $white;
+  }
+
+  &__exchanges {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      padding: 0.375rem 0;
+
+      &::before {
+        content: '\21C4\00a0';
+        color: $blue;
+      }
+    }
+  }
+
+  &__powered {
+    grid-area: powered;
+  }
+
+  &__powered-label {
+    margin: 0 0 0.75rem;
+    font-weight: $bold-font-weight;
+    text-align: center;
+    color: $roadmap-ink;
+  }
+
+  &__sources {
+    display: grid;
+    gap: 1rem;
+
+    @include at-media('tablet') {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  &__source {
+    padding: 1rem;
+    border: 1px dashed $blue;
+    border-radius: $border-radius;
+    background-color: $white;
+  }
+
+  &__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background-color: $roadmap-surface;
+      color: $roadmap-ink;
+    }
+  }
+}
+
+.doc-chips--stacked {
+  flex-direction: column;
+  align-items: flex-start;
+}
