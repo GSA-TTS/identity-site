@@ -1,3 +1,6 @@
+---
+layout: null
+---
 {
   "name": "login.gov",
   "icons": [
@@ -8,5 +11,7 @@
     }
   ],
   "theme_color": "#ffffff",
-  "display": "standalone"
+  "display": "standalone"{% if site.play_store_package %},
+  "prefer_related_applications": true,
+  "related_applications": [{ "platform": "play", "id": "{{ site.play_store_package }}" }]{% endif %}
 }

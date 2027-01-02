@@ -42,6 +42,10 @@ osc_analytics_ga_measurement_id: null
 # Google reCAPTCHA
 recaptcha_site_key: null
 
+# The Login.gov app. Each store's banner shows once its ID is set
+app_store_id: null
+play_store_package: null
+
 # Google Tag Manager
 gtm_id: null
 
