@@ -22,9 +22,9 @@ Le recomendamos que configure más de un método de autenticación para evitar q
 
 {% include country_support_table.html
            heading_country="País"
-           heading_dialing_code="Código de marcado"
-           heading_sms="Compatible con SMS"
-           heading_voice="Compatible con mensajes de voz"
+           heading_dialing_code="Código de mar&shy;cado"
+           heading_sms="Compa&shy;tible con SMS"
+           heading_voice="Compa&shy;tible con mensa&shy;jes de voz"
            option_yes="Sí"
            option_no="No"
            error_heading="Error al cargar los datos"

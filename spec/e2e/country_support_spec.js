@@ -29,25 +29,40 @@ describe('country support', () => {
     },
   };
 
-  test('renders a table of country codes', async () => {
+  /**
+   * @param {string} path
+   * @param {{
+   *   viewport?: import('puppeteer').Viewport,
+   *   response?: import('../../assets/js/country_support.js').CountrySupport,
+   * }=} options
+   */
+  async function openPage(path, { viewport, response = RESPONSE } = {}) {
     const page = await global.browser.newPage();
+    if (viewport) {
+      await page.setViewport(viewport);
+    }
     await page.setRequestInterception(true);
 
     page.on('request', (interceptedRequest) => {
-      if (interceptedRequest.url().endsWith('/country-support?locale=en')) {
+      if (/\/country-support\?locale=(en|es|fr|zh)$/.test(interceptedRequest.url())) {
         interceptedRequest.respond({
           contentType: 'application/json',
           headers: {
             'Access-Control-Allow-Origin': '*',
           },
-          body: JSON.stringify(RESPONSE),
+          body: JSON.stringify(response),
         });
       } else {
         interceptedRequest.continue();
       }
     });
 
-    await page.goto(getURL('/help/manage-your-account/international-phone-support/'));
+    await page.goto(getURL(path));
+    return page;
+  }
+
+  test('renders a table of country codes', async () => {
+    const page = await openPage('/help/manage-your-account/international-phone-support/');
 
     const table = await page.waitForSelector('.js-country-support:not([hidden]) table');
     assert.equal((await table.$$('tbody tr')).length, 3);
@@ -72,5 +87,35 @@ describe('country support', () => {
       'No',
     );
     await page.close();
+  });
+
+  // One of the longest words in the list
+  const LONG_NAME_RESPONSE = {
+    countries: {
+      LI: {
+        name: 'Liechtenstein',
+        country_code: '423',
+        supports_sms: true,
+        supports_voice: true,
+      },
+    },
+  };
+
+  ['', '/es', '/fr', '/zh'].forEach((prefix) => {
+    const path = `${prefix}/help/trouble-signing-in/international-phone-number-support/`;
+
+    test(`${path} fits a 320px wide screen with its table`, async () => {
+      const page = await openPage(path, {
+        viewport: { width: 320, height: 640 },
+        response: LONG_NAME_RESPONSE,
+      });
+      await page.waitForSelector('.js-country-support:not([hidden]) table');
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+      );
+      await page.close();
+
+      assert.equal(overflow, 0);
+    });
   });
 });

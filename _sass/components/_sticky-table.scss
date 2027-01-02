@@ -14,6 +14,11 @@
     top: 0;
     z-index: 2;
 
+    // Four headings next to each other don't fit a narrow screen at the full size.
+    @include at-media-max('mobile-lg') {
+      font-size: size('ui', '2xs');
+    }
+
     &::after {
       content: '';
       position: absolute;
