@@ -28,6 +28,7 @@ body {
   .hero .hero__title {
 
     font-size: 150%; // responsive text to ensure zh translations display correctly
-    white-space: nowrap; // nowrap to ensure zh translations do not line break incorrectly
+    // Titles that fit stay on one line; longer ones wrap instead of running off narrow screens.
+    line-break: strict;
   }
 }
