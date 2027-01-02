@@ -24,7 +24,7 @@ Mantener su cuenta segura ayuda a prevenir el robo de identidad y pérdidas fina
   - Revise las agencias y servicios vinculados para asegurarse de que no haya ninguna conexión inesperada.
   - Mantenga su dirección de correo electrónico y métodos de autenticación actualizados en caso de que pierda el acceso a ellos.
 
-4. Tenga cuidado con los correos electrónicos o mensajes sospechosos
+4. Tenga cuidado con los [correos electrónicos o mensajes sospechosos](/es/help/fraud-concerns/verify-messages/)
   - Nunca comparta su contraseña o códigos de seguridad con nadie.
   - No haga clic en enlaces sospechosos ni descargue archivos adjuntos de remitentes desconocidos.
   - Marque como favoritas páginas legítimas, como la [página de inicio de sesión de Login.gov](https://secure.login.gov/es/), para evitar el riesgo de hacer clic en enlaces falsos.
