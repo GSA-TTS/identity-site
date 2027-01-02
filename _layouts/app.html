@@ -1,0 +1,53 @@
+---
+layout: base
+---
+{% comment %}
+Layout for a page about a mobile app.
+
+Front matter
+- title, description
+- app_store_url (optional): link to the App Store listing. Leave empty until the listing is live.
+- google_play_url (optional): link to the Google Play listing. Leave empty until the listing is live.
+{% endcomment %}
+<header>
+  {% include skip_nav.html %}
+  {% include banner.html %}
+  {% include header.html %}
+</header>
+<main id="main-content" class="app-page"{% if page.content_lang %} lang="{{ page.content_lang }}"{% endif %}>
+  <section class="hero usa-section--dark app-hero {{ page.class }}">
+    <div class="container">
+      <div class="grid-row grid-gap flex-align-center">
+        <div class="tablet:grid-col-7">
+          <h1 class="hero__title">{{ page.title }}</h1>
+          <p class="hero__description">{{ page.description }}</p>
+          {% if page.app_store_url or page.google_play_url %}
+            <ul class="app-hero__stores">
+              {% if page.app_store_url %}
+                <li><a class="usa-button usa-button--big" href="{{ page.app_store_url }}">Download on the App Store</a></li>
+              {% endif %}
+              {% if page.google_play_url %}
+                <li><a class="usa-button usa-button--big" href="{{ page.google_play_url }}">Get it on Google Play</a></li>
+              {% endif %}
+            </ul>
+          {% else %}
+            {% comment %}
+              Not in the stores yet. When the listings exist, set app_store_url and google_play_url in the
+              page's front matter and this status is replaced by links to them.
+            {% endcomment %}
+            <span class="app-hero__status">
+              <span class="app-hero__status-dot" aria-hidden="true"></span>
+              Coming soon to the App Store and Google Play
+            </span>
+          {% endif %}
+        </div>
+        <div class="tablet:grid-col-5 app-hero__art">
+          {% include app/phones.html %}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {{ content }}
+</main>
+{% include footer.html %}
