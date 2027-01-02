@@ -16,6 +16,11 @@ body {
   font-size: $base-font-xs;
 }
 
+// Let long link text, such as a full URL, wrap instead of overflowing narrow screens.
+.usa-prose a {
+  overflow-wrap: break-word;
+}
+
 
 // Typography updates for language specific spacing
 .lang-zh {
