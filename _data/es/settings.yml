@@ -140,7 +140,6 @@ contact_page:
       topic: Tema
     other: Otro
     required_text: Los campos obligatorios están marcados con un asterisco
-    reset: Borrar formulario
     submit: Enviar
     subtopics:
       account_deactivated: Mi cuenta fue desactivada

@@ -17,6 +17,12 @@ RSpec.describe 'Contact us' do
     expect(ret_url['value']).to end_with('/contact/contact-submitted/#success')
   end
 
+  it 'has one button, which sends the form' do
+    buttons = doc.css('form#contact-us-form button')
+
+    expect(buttons.map { |button| button['type'] }).to eq(['submit'])
+  end
+
   describe 'English' do
     let(:lang) { 'en' }
 

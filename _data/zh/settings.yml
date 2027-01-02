@@ -130,7 +130,6 @@ contact_page:
       topic: 主题
     other: 其他
     required_text: 星号标出了必填字段
-    reset: 清空表格
     submit: 提交
     subtopics:
       account_deactivated: 我的账户已被停用

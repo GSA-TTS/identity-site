@@ -137,7 +137,6 @@ contact_page:
       topic: Topic
     other: Other
     required_text: Required fields are marked with an asterisk
-    reset: Clear form
     submit: Submit
     subtopics:
       account_deactivated: My account has been deactivated

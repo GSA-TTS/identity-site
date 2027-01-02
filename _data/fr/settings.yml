@@ -145,7 +145,6 @@ contact_page:
       topic: Sujet
     other: Autre
     required_text: Les champs requis sont marqués d’une astérisque
-    reset: Effacer le formulaire
     submit: Valider
     subtopics:
       account_deactivated: Mon compte a été désactivé
