@@ -30,6 +30,9 @@ three_col:
 
 
     [Become a partner](https://partners.login.gov/){:class="why-more-info"}
+
+
+    [See pricing](/partners/pricing/){:class="why-more-info"}
   subheading3: Agency developers
   col_class3: developers
   col3: >-

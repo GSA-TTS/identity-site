@@ -19,6 +19,10 @@ contact_form_agency: '00N3d0000013vIB'
 contact_form_integration: '00N3d0000013vIC'
 contact_form_topic_id: '00NU0000004z903'
 
+# Also send pricing page requests to Salesforce as leads. Set this to
+# 'https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8' once Web-to-Lead is on.
+partner_lead_action: null
+
 # Contact page phone number enabled (overridden in Cloud.gov Pages)
 contact_phone_number_enabled: false
 contact_phone_number: ''

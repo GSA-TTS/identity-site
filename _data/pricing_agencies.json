@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "abilityone_commission",
+    "name": "AbilityOne Commission",
+    "email_domain": "abilityone.gov"
+  },
+  {
+    "id": "access_board",
+    "name": "Access Board",
+    "email_domain": "access-board.gov",
+    "people": 400,
+    "basis": "accessibility complaints",
+    "omb": "3014-0012"
+  },
+  {
+    "id": "administrative_conference_of_the_united_states",
+    "name": "Administrative Conference of the United States",
+    "email_domain": "acus.gov"
+  },
+  {
+    "id": "advisory_council_on_historic_preservation",
+    "name": "Advisory Council on Historic Preservation",
+    "email_domain": "achp.gov"
+  },
+  {
+    "id": "african_development_foundation",
+    "name": "African Development Foundation",
+    "email_domain": "usadf.gov"
+  },
+  {
+    "id": "american_battle_monuments_commission",
+    "name": "American Battle Monuments Commission",
+    "email_domain": "abmc.gov"
+  },
+  {
+    "id": "appalachian_regional_commission",
+    "name": "Appalachian Regional Commission"
+  },
+  {
+    "id": "armed_forces_retirement_home",
+    "name": "Armed Forces Retirement Home",
+    "email_domain": "afrh.gov"
+  },
+  {
+    "id": "barry_goldwater_scholarship_and_excellence_in_education_foundation",
+    "name": "Barry Goldwater Scholarship and Excellence in Education Foundation",
+    "email_domain": "goldwaterscholarship.gov"
+  },
+  {
+    "id": "central_intelligence_agency",
+    "name": "Central Intelligence Agency"
+  },
+  {
+    "id": "chemical_safety_board",
+    "name": "Chemical Safety Board"
+  },
+  {
+    "id": "christopher_columbus_fellowship_foundation",
+    "name": "Christopher Columbus Fellowship Foundation"
+  },
+  {
+    "id": "commission_for_the_preservation_of_america_s_heritage_abroad",
+    "name": "Commission for the Preservation of America's Heritage Abroad"
+  },
+  {
+    "id": "commission_of_fine_arts",
+    "name": "Commission of Fine Arts",
+    "email_domain": "cfa.gov"
+  },
+  {
+    "id": "commission_on_civil_rights",
+    "name": "Commission on Civil Rights",
+    "email_domain": "usccr.gov"
+  },
+  {
+    "id": "commodity_futures_trading_commission",
+    "name": "Commodity Futures Trading Commission",
+    "email_domain": "cftc.gov"
+  },
+  {
+    "id": "consumer_financial_protection_bureau",
+    "name": "Consumer Financial Protection Bureau",
+    "email_domain": "cfpb.gov",
+    "people": 6000000,
+    "basis": "consumer complaints",
+    "omb": "3170-0011"
+  },
+  {
+    "id": "consumer_product_safety_commission",
+    "name": "Consumer Product Safety Commission",
+    "email_domain": "cpsc.gov",
+    "people": 7627,
+    "basis": "unsafe product reports",
+    "omb": "3041-0146"
+  },
+  {
+    "id": "corporation_for_national___community_service",
+    "name": "Corporation for National & Community Service",
+    "email_domain": "cns.gov",
+    "people": 521000,
+    "basis": "AmeriCorps member applications and forms",
+    "omb": "3045-0054"
+  },
+  {
+    "id": "corporation_for_public_broadcasting",
+    "name": "Corporation for Public Broadcasting"
+  },
+  {
+    "id": "council_of_inspectors_general_on_integrity_and_efficiency",
+    "name": "Council of Inspectors General on Integrity and Efficiency",
+    "email_domain": "cigie.gov"
+  },
+  {
+    "id": "court_services_and_offender_supervision",
+    "name": "Court Services and Offender Supervision"
+  },
+  {
+    "id": "defense_nuclear_facilities_safety_board",
+    "name": "Defense Nuclear Facilities Safety Board",
+    "email_domain": "dnfsb.gov"
+  },
+  {
+    "id": "delta_regional_authority",
+    "name": "Delta Regional Authority"
+  },
+  {
+    "id": "denali_commission",
+    "name": "Denali Commission",
+    "email_domain": "denali.gov"
+  },
+  {
+    "id": "department_of_agriculture",
+    "name": "Department of Agriculture",
+    "email_domain": "usda.gov",
+    "people": 248919,
+    "basis": "rural home loan and grant forms",
+    "omb": "0575-0172"
+  },
+  {
+    "id": "department_of_commerce",
+    "name": "Department of Commerce",
+    "email_domain": "doc.gov",
+    "people": 3779077,
+    "basis": "American Community Survey responses",
+    "omb": "0607-0810"
+  },
+  {
+    "id": "department_of_defense",
+    "name": "Department of Defense",
+    "email_domain": "mail.mil",
+    "people": 2153182,
+    "basis": "military ID card applications",
+    "omb": "0704-0415"
+  },
+  {
+    "id": "department_of_education",
+    "name": "Department of Education",
+    "email_domain": "ed.gov",
+    "people": 32946253,
+    "basis": "FAFSA student aid applications",
+    "omb": "1845-0001"
+  },
+  {
+    "id": "department_of_energy",
+    "name": "Department of Energy",
+    "email_domain": "hq.doe.gov"
+  },
+  {
+    "id": "department_of_health_and_human_services",
+    "name": "Department of Health and Human Services",
+    "email_domain": "hhs.gov",
+    "people": 15763178,
+    "basis": "Medicare Advantage elections",
+    "omb": "0938-1378"
+  },
+  {
+    "id": "department_of_homeland_security",
+    "name": "Department of Homeland Security",
+    "email_domain": "hq.dhs.gov",
+    "people": 13231050,
+    "basis": "E-Verify employment forms",
+    "omb": "1615-0160"
+  },
+  {
+    "id": "department_of_housing_and_urban_development",
+    "name": "Department of Housing and Urban Development",
+    "email_domain": "hud.gov",
+    "people": 1441098,
+    "basis": "FHA loan notices and applications",
+    "omb": "2502-0059"
+  },
+  {
+    "id": "department_of_justice",
+    "name": "Department of Justice",
+    "email_domain": "usdoj.gov",
+    "people": 719634,
+    "basis": "immigration court address changes",
+    "omb": "1125-0022"
+  },
+  {
+    "id": "department_of_labor",
+    "name": "Department of Labor",
+    "email_domain": "dol.gov",
+    "people": 9185562,
+    "basis": "Work Opportunity Tax Credit forms",
+    "omb": "1205-0371"
+  },
+  {
+    "id": "department_of_state",
+    "name": "Department of State",
+    "email_domain": "state.gov",
+    "people": 14000000,
+    "basis": "visitor visa applications",
+    "omb": "1405-0182"
+  },
+  {
+    "id": "department_of_the_interior",
+    "name": "Department of the Interior",
+    "email_domain": "ios.doi.gov",
+    "people": 300000,
+    "basis": "“Did You Feel It?” earthquake reports",
+    "omb": "1028-0048"
+  },
+  {
+    "id": "department_of_the_treasury",
+    "name": "Department of the Treasury",
+    "email_domain": "treasury.gov",
+    "people": 170100000,
+    "basis": "individual income tax returns",
+    "omb": "1545-0074"
+  },
+  {
+    "id": "department_of_transportation",
+    "name": "Department of Transportation",
+    "email_domain": "dot.gov",
+    "people": 398381,
+    "basis": "pilot medical certificate applications",
+    "omb": "2120-0034"
+  },
+  {
+    "id": "department_of_veterans_affairs",
+    "name": "Department of Veterans Affairs",
+    "email_domain": "va.gov",
+    "people": 7300000,
+    "basis": "travel payment claims",
+    "omb": "2900-0798"
+  },
+  {
+    "id": "director_of_national_intelligence",
+    "name": "Director of National Intelligence"
+  },
+  {
+    "id": "district_of_columbia_courts",
+    "name": "District of Columbia Courts"
+  },
+  {
+    "id": "dwight_d._eisenhower_memorial_commission",
+    "name": "Dwight D. Eisenhower Memorial Commission"
+  },
+  {
+    "id": "election_assistance_commission",
+    "name": "Election Assistance Commission",
+    "email_domain": "eac.gov"
+  },
+  {
+    "id": "environmental_protection_agency",
+    "name": "Environmental Protection Agency",
+    "email_domain": "epa.gov",
+    "people": 19020,
+    "basis": "environmental violation tips",
+    "omb": "2020-0032"
+  },
+  {
+    "id": "equal_employment_opportunity_commission",
+    "name": "Equal Employment Opportunity Commission",
+    "email_domain": "eeoc.gov"
+  },
+  {
+    "id": "executive_office_of_the_president",
+    "name": "Executive Office of the President",
+    "email_domain": "eop.gov"
+  },
+  {
+    "id": "export/import_bank_of_the_u.s.",
+    "name": "Export/Import Bank of the U.S.",
+    "email_domain": "exim.gov"
+  },
+  {
+    "id": "farm_credit_administration",
+    "name": "Farm Credit Administration",
+    "email_domain": "fca.gov"
+  },
+  {
+    "id": "farm_credit_system_insurance_corporation",
+    "name": "Farm Credit System Insurance Corporation",
+    "email_domain": "fcsic.gov"
+  },
+  {
+    "id": "federal_communications_commission",
+    "name": "Federal Communications Commission",
+    "email_domain": "fcc.gov",
+    "people": 13439356,
+    "basis": "Lifeline phone and internet discount forms",
+    "omb": "3060-0819"
+  },
+  {
+    "id": "federal_deposit_insurance_corporation",
+    "name": "Federal Deposit Insurance Corporation",
+    "email_domain": "fdic.gov"
+  },
+  {
+    "id": "federal_election_commission",
+    "name": "Federal Election Commission",
+    "email_domain": "fec.gov"
+  },
+  {
+    "id": "federal_energy_regulatory_commission",
+    "name": "Federal Energy Regulatory Commission",
+    "email_domain": "ferc.gov"
+  },
+  {
+    "id": "federal_financial_institutions_examination_council",
+    "name": "Federal Financial Institutions Examination Council"
+  },
+  {
+    "id": "federal_home_loan_bank_system",
+    "name": "Federal Home Loan Bank System"
+  },
+  {
+    "id": "federal_home_loan_mortgage_corporation",
+    "name": "Federal Home Loan Mortgage Corporation"
+  },
+  {
+    "id": "federal_housing_finance_agency",
+    "name": "Federal Housing Finance Agency",
+    "email_domain": "fhfa.gov"
+  },
+  {
+    "id": "federal_labor_relations_authority",
+    "name": "Federal Labor Relations Authority",
+    "email_domain": "flra.gov"
+  },
+  {
+    "id": "federal_maritime_commission",
+    "name": "Federal Maritime Commission",
+    "email_domain": "fmc.gov",
+    "people": 300,
+    "basis": "dispute help requests",
+    "omb": "3072-0075"
+  },
+  {
+    "id": "federal_mediation_and_conciliation_service",
+    "name": "Federal Mediation and Conciliation Service",
+    "email_domain": "fmcs.gov"
+  },
+  {
+    "id": "federal_mine_safety_and_health_review_commission",
+    "name": "Federal Mine Safety and Health Review Commission",
+    "email_domain": "fmshrc.gov"
+  },
+  {
+    "id": "federal_national_mortgage_association",
+    "name": "Federal National Mortgage Association"
+  },
+  {
+    "id": "federal_reserve_board_of_governors",
+    "name": "Federal Reserve Board of Governors",
+    "email_domain": "frb.gov"
+  },
+  {
+    "id": "federal_retirement_thrift_investment_board",
+    "name": "Federal Retirement Thrift Investment Board",
+    "email_domain": "frtib.gov"
+  },
+  {
+    "id": "federal_trade_commission",
+    "name": "Federal Trade Commission",
+    "email_domain": "ftc.gov",
+    "people": 9705304,
+    "basis": "fraud and consumer complaints",
+    "omb": "3084-0169"
+  },
+  {
+    "id": "general_services_admin",
+    "name": "General Services Administration",
+    "email_domain": "gsa.gov"
+  },
+  {
+    "id": "government_accountability_office",
+    "name": "Government Accountability Office",
+    "email_domain": "gao.gov"
+  },
+  {
+    "id": "government_of_the_district_of_columbia",
+    "name": "Government of the District of Columbia (DC)",
+    "people": 566284,
+    "basis": "adults living there"
+  },
+  {
+    "id": "gulf_coast_ecosystem_restoration_council",
+    "name": "Gulf Coast Ecosystem Restoration Council"
+  },
+  {
+    "id": "harry_s._truman_scholarship_foundation",
+    "name": "Harry S. Truman Scholarship Foundation"
+  },
+  {
+    "id": "institute_of_american_indian_and_alaska_native_culture_and_arts_development",
+    "name": "Institute of American Indian and Alaska Native Culture and Arts Development"
+  },
+  {
+    "id": "institute_of_museum_and_library_services",
+    "name": "Institute of Museum and Library Services",
+    "email_domain": "imls.gov"
+  },
+  {
+    "id": "inter-american_foundation",
+    "name": "Inter-American Foundation",
+    "email_domain": "iaf.gov"
+  },
+  {
+    "id": "international_development_finance_corporation",
+    "name": "International Development Finance Corporation",
+    "email_domain": "dfc.gov"
+  },
+  {
+    "id": "international_trade_commission",
+    "name": "International Trade Commission",
+    "email_domain": "usitc.gov"
+  },
+  {
+    "id": "james_madison_memorial_fellowship_foundation",
+    "name": "James Madison Memorial Fellowship Foundation",
+    "email_domain": "jamesmadison.gov"
+  },
+  {
+    "id": "japan-united_states_friendship_commission",
+    "name": "Japan-United States Friendship Commission",
+    "email_domain": "jusfc.gov"
+  },
+  {
+    "id": "john_f._kennedy_center_for_the_performing_arts",
+    "name": "John F. Kennedy Center for the Performing Arts"
+  },
+  {
+    "id": "judicial_branch",
+    "name": "Judicial Branch"
+  },
+  {
+    "id": "legal_services_corporation",
+    "name": "Legal Services Corporation",
+    "email_domain": "lsc.gov"
+  },
+  {
+    "id": "library_of_congress",
+    "name": "Library of Congress",
+    "email_domain": "loc.gov"
+  },
+  {
+    "id": "marine_mammal_commission",
+    "name": "Marine Mammal Commission",
+    "email_domain": "mmc.gov"
+  },
+  {
+    "id": "merit_systems_protection_board",
+    "name": "Merit Systems Protection Board",
+    "email_domain": "mspb.gov"
+  },
+  {
+    "id": "millennium_challenge_corporation",
+    "name": "Millennium Challenge Corporation",
+    "email_domain": "mcc.gov"
+  },
+  {
+    "id": "morris_k._udall_and_stewart_l._udall_foundation",
+    "name": "Morris K. Udall and Stewart L. Udall Foundation",
+    "email_domain": "udall.gov"
+  },
+  {
+    "id": "national_aeronautics_and_space_administration",
+    "name": "National Aeronautics and Space Administration",
+    "email_domain": "nasa.gov",
+    "people": 130000,
+    "basis": "aviation safety reports",
+    "omb": "2700-0172"
+  },
+  {
+    "id": "national_archives_and_records_administration",
+    "name": "National Archives and Records Administration",
+    "email_domain": "nara.gov",
+    "people": 871294,
+    "basis": "military records requests",
+    "omb": "3095-0029"
+  },
+  {
+    "id": "national_capital_planning_commission",
+    "name": "National Capital Planning Commission",
+    "email_domain": "ncpc.gov"
+  },
+  {
+    "id": "national_council_on_disability",
+    "name": "National Council on Disability",
+    "email_domain": "ncd.gov"
+  },
+  {
+    "id": "national_credit_union_administration",
+    "name": "National Credit Union Administration",
+    "email_domain": "ncua.gov",
+    "people": 12276,
+    "basis": "consumer complaints",
+    "omb": "3133-0200"
+  },
+  {
+    "id": "national_endowment_for_the_arts",
+    "name": "National Endowment for the Arts",
+    "email_domain": "arts.gov"
+  },
+  {
+    "id": "national_endowment_for_the_humanities",
+    "name": "National Endowment for the Humanities",
+    "email_domain": "neh.gov"
+  },
+  {
+    "id": "national_gallery_of_art",
+    "name": "National Gallery of Art",
+    "email_domain": "nga.gov"
+  },
+  {
+    "id": "national_geospatial-intelligence_agency",
+    "name": "National Geospatial-Intelligence Agency"
+  },
+  {
+    "id": "national_labor_relations_board",
+    "name": "National Labor Relations Board",
+    "email_domain": "nlrb.gov"
+  },
+  {
+    "id": "national_mediation_board",
+    "name": "National Mediation Board",
+    "email_domain": "nmb.gov"
+  },
+  {
+    "id": "national_nanotechnology_coordination_office",
+    "name": "National Nanotechnology Coordination Office"
+  },
+  {
+    "id": "national_nuclear_security_administration",
+    "name": "National Nuclear Security Administration"
+  },
+  {
+    "id": "national_science_foundation",
+    "name": "National Science Foundation",
+    "email_domain": "nsf.gov",
+    "people": 20000,
+    "basis": "small business project pitches",
+    "omb": "3145-0282"
+  },
+  {
+    "id": "national_security_agency",
+    "name": "National Security Agency"
+  },
+  {
+    "id": "national_security_commission_on_artificial_intelligence",
+    "name": "National Security Commission on Artificial Intelligence"
+  },
+  {
+    "id": "national_transportation_safety_board",
+    "name": "National Transportation Safety Board",
+    "email_domain": "ntsb.gov",
+    "people": 1400,
+    "basis": "aircraft accident reports",
+    "omb": "3147-0001"
+  },
+  {
+    "id": "networking_information_technology_research_and_development",
+    "name": "Networking Information Technology Research and Development"
+  },
+  {
+    "id": "northern_border_regional_commission",
+    "name": "Northern Border Regional Commission",
+    "email_domain": "nbrc.gov"
+  },
+  {
+    "id": "nuclear_regulatory_commission",
+    "name": "Nuclear Regulatory Commission",
+    "email_domain": "nrc.gov",
+    "people": 628,
+    "basis": "public records requests",
+    "omb": "3150-0043"
+  },
+  {
+    "id": "nuclear_waste_technical_review_board",
+    "name": "Nuclear Waste Technical Review Board",
+    "email_domain": "nwtrb.gov"
+  },
+  {
+    "id": "occupational_safety___health_review_commission",
+    "name": "Occupational Safety & Health Review Commission",
+    "email_domain": "oshrc.gov"
+  },
+  {
+    "id": "office_of_government_ethics",
+    "name": "Office of Government Ethics",
+    "email_domain": "oge.gov",
+    "people": 12461,
+    "basis": "ethics document requests",
+    "omb": "3209-0002"
+  },
+  {
+    "id": "office_of_navajo_and_hopi_indian_relocation",
+    "name": "Office of Navajo and Hopi Indian Relocation"
+  },
+  {
+    "id": "office_of_personnel_management",
+    "name": "Office of Personnel Management",
+    "email_domain": "opm.gov",
+    "people": 3013003,
+    "basis": "USAJOBS profiles",
+    "omb": "3206-0219"
+  },
+  {
+    "id": "office_of_special_counsel",
+    "name": "Office of Special Counsel",
+    "email_domain": "osc.gov"
+  },
+  {
+    "id": "office_of_the_federal_coordinator_for_alaska_natural_gas_transportation_projects",
+    "name": "Office of the Federal Coordinator for Alaska Natural Gas Transportation Projects"
+  },
+  {
+    "id": "other_local_or_tribal_government",
+    "name": "Other local government"
+  },
+  {
+    "id": "patient-centered_outcomes_research_trust_fund",
+    "name": "Patient-Centered Outcomes Research Trust Fund"
+  },
+  {
+    "id": "peace_corps",
+    "name": "Peace Corps",
+    "email_domain": "peacecorps.gov",
+    "people": 15000,
+    "basis": "volunteer applications",
+    "omb": "0420-0005"
+  },
+  {
+    "id": "pension_benefit_guaranty_corporation",
+    "name": "Pension Benefit Guaranty Corporation",
+    "email_domain": "pbgc.gov",
+    "people": 136081,
+    "basis": "pension benefit forms",
+    "omb": "1212-0055"
+  },
+  {
+    "id": "postal_regulatory_commission",
+    "name": "Postal Regulatory Commission",
+    "email_domain": "prc.gov"
+  },
+  {
+    "id": "postal_service",
+    "name": "Postal Service",
+    "email_domain": "usps.gov"
+  },
+  {
+    "id": "presidio_trust",
+    "name": "Presidio Trust",
+    "email_domain": "presidiotrust.gov"
+  },
+  {
+    "id": "privacy_and_civil_liberties_oversight_board",
+    "name": "Privacy and Civil Liberties Oversight Board",
+    "email_domain": "pclob.gov"
+  },
+  {
+    "id": "public_buildings_reform_board",
+    "name": "Public Buildings Reform Board"
+  },
+  {
+    "id": "public_company_accounting_oversight_board",
+    "name": "Public Company Accounting Oversight Board"
+  },
+  {
+    "id": "public_defender_service_for_the_district_of_columbia",
+    "name": "Public Defender Service for the District of Columbia"
+  },
+  {
+    "id": "railroad_retirement_board",
+    "name": "Railroad Retirement Board",
+    "email_domain": "rrb.gov",
+    "people": 115418,
+    "basis": "railroad unemployment and sickness claims",
+    "omb": "3220-0022"
+  },
+  {
+    "id": "securities_and_exchange_commission",
+    "name": "Securities and Exchange Commission",
+    "email_domain": "sec.gov",
+    "people": 35000,
+    "basis": "investor tips and complaints",
+    "omb": "3235-0672"
+  },
+  {
+    "id": "securities_investor_protection_corporation",
+    "name": "Securities Investor Protection Corporation"
+  },
+  {
+    "id": "selective_service_system",
+    "name": "Selective Service System",
+    "email_domain": "sss.gov",
+    "people": 481000,
+    "basis": "online Selective Service registrations",
+    "omb": "3240-0002"
+  },
+  {
+    "id": "small_business_administration",
+    "name": "Small Business Administration",
+    "email_domain": "sba.gov",
+    "people": 84494,
+    "basis": "disaster home loan applications",
+    "omb": "3245-0018"
+  },
+  {
+    "id": "smithsonian_institution",
+    "name": "Smithsonian Institution"
+  },
+  {
+    "id": "social_security_admin",
+    "name": "Social Security Administration",
+    "email_domain": "ssa.gov",
+    "people": 6764440,
+    "basis": "Social Security card applications",
+    "omb": "0960-0066"
+  },
+  {
+    "id": "social_security_advisory_board",
+    "name": "Social Security Advisory Board",
+    "email_domain": "ssab.gov"
+  },
+  {
+    "id": "state_justice_institute",
+    "name": "State Justice Institute"
+  },
+  {
+    "id": "state_of_alabama",
+    "name": "State of Alabama (AL)",
+    "people": 4063357,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_alaska",
+    "name": "State of Alaska (AK)",
+    "people": 544061,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_arizona",
+    "name": "State of Arizona (AZ)",
+    "people": 6009771,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_arkansas",
+    "name": "State of Arkansas (AR)",
+    "people": 2412366,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_california",
+    "name": "State of California (CA)",
+    "people": 31047537,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_colorado",
+    "name": "State of Colorado (CO)",
+    "people": 4757852,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_connecticut",
+    "name": "State of Connecticut (CT)",
+    "people": 2964909,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_delaware",
+    "name": "State of Delaware (DE)",
+    "people": 846572,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_florida",
+    "name": "State of Florida (FL)",
+    "people": 18956915,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_georgia",
+    "name": "State of Georgia (GA)",
+    "people": 8742511,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_hawaii",
+    "name": "State of Hawaii (HI)",
+    "people": 1111243,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_idaho",
+    "name": "State of Idaho (ID)",
+    "people": 1554275,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_illinois",
+    "name": "State of Illinois (IL)",
+    "people": 10077998,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_indiana",
+    "name": "State of Indiana (IN)",
+    "people": 5396144,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_iowa",
+    "name": "State of Iowa (IA)",
+    "people": 2518525,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_kansas",
+    "name": "State of Kansas (KS)",
+    "people": 2274165,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_kentucky",
+    "name": "State of Kentucky (KY)",
+    "people": 3573744,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_louisiana",
+    "name": "State of Louisiana (LA)",
+    "people": 3553561,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_maine",
+    "name": "State of Maine (ME)",
+    "people": 1169986,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_maryland",
+    "name": "State of Maryland (MD)",
+    "people": 4898749,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_massachusetts",
+    "name": "State of Massachusetts (MA)",
+    "people": 5823059,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_michigan",
+    "name": "State of Michigan (MI)",
+    "people": 8063155,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_minnesota",
+    "name": "State of Minnesota (MN)",
+    "people": 4546461,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_mississippi",
+    "name": "State of Mississippi (MS)",
+    "people": 2284732,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_missouri",
+    "name": "State of Missouri (MO)",
+    "people": 4894849,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_montana",
+    "name": "State of Montana (MT)",
+    "people": 909710,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_nebraska",
+    "name": "State of Nebraska (NE)",
+    "people": 1532417,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_nevada",
+    "name": "State of Nevada (NV)",
+    "people": 2592033,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_new_hampshire",
+    "name": "State of New Hampshire (NH)",
+    "people": 1169710,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_new_jersey",
+    "name": "State of New Jersey (NJ)",
+    "people": 7549812,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_new_mexico",
+    "name": "State of New Mexico (NM)",
+    "people": 1672574,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_new_york",
+    "name": "State of New York (NY)",
+    "people": 16077684,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_north_carolina",
+    "name": "State of North Carolina (NC)",
+    "people": 8738381,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_north_dakota",
+    "name": "State of North Dakota (ND)",
+    "people": 609260,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_ohio",
+    "name": "State of Ohio (OH)",
+    "people": 9361959,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_oklahoma",
+    "name": "State of Oklahoma (OK)",
+    "people": 3146989,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_oregon",
+    "name": "State of Oregon (OR)",
+    "people": 3460455,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_pennsylvania",
+    "name": "State of Pennsylvania (PA)",
+    "people": 10485952,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_rhode_island",
+    "name": "State of Rhode Island (RI)",
+    "people": 912768,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_south_carolina",
+    "name": "State of South Carolina (SC)",
+    "people": 4384096,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_south_dakota",
+    "name": "State of South Dakota (SD)",
+    "people": 711733,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_tennessee",
+    "name": "State of Tennessee (TN)",
+    "people": 5719309,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_texas",
+    "name": "State of Texas (TX)",
+    "people": 23994682,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_utah",
+    "name": "State of Utah (UT)",
+    "people": 2612232,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_vermont",
+    "name": "State of Vermont (VT)",
+    "people": 534921,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_virginia",
+    "name": "State of Virginia (VA)",
+    "people": 6918658,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_washington",
+    "name": "State of Washington (WA)",
+    "people": 6318183,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_west_virginia",
+    "name": "State of West Virginia (WV)",
+    "people": 1421621,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_wisconsin",
+    "name": "State of Wisconsin (WI)",
+    "people": 4749482,
+    "basis": "adults living there"
+  },
+  {
+    "id": "state_of_wyoming",
+    "name": "State of Wyoming (WY)",
+    "people": 458946,
+    "basis": "adults living there"
+  },
+  {
+    "id": "surface_transportation_board",
+    "name": "Surface Transportation Board",
+    "email_domain": "stb.gov"
+  },
+  {
+    "id": "tennessee_valley_authority",
+    "name": "Tennessee Valley Authority",
+    "email_domain": "tva.gov",
+    "people": 33500,
+    "basis": "EnergyRight program forms",
+    "omb": "3316-0019"
+  },
+  {
+    "id": "territory_of_american_samoa",
+    "name": "Territory of American Samoa (AS)"
+  },
+  {
+    "id": "territory_of_guam",
+    "name": "Territory of Guam (GU)"
+  },
+  {
+    "id": "territory_of_northern_mariana_islands",
+    "name": "Territory of Northern Mariana Islands (MP)"
+  },
+  {
+    "id": "territory_of_puerto_rico",
+    "name": "Territory of Puerto Rico (PR)"
+  },
+  {
+    "id": "territory_of_u.s._virgin_islands",
+    "name": "Territory of U.S. Virgin Islands (VI)"
+  },
+  {
+    "id": "trade_and_development_agency",
+    "name": "Trade and Development Agency",
+    "email_domain": "ustda.gov"
+  },
+  {
+    "id": "u.s._agency_for_global_media",
+    "name": "U.S. Agency for Global Media",
+    "email_domain": "usagm.gov"
+  },
+  {
+    "id": "u.s._agency_for_international_development",
+    "name": "U.S. Agency for International Development"
+  },
+  {
+    "id": "united_mine_workers_of_america_benefit_funds",
+    "name": "United Mine Workers of America Benefit Funds"
+  },
+  {
+    "id": "united_states_court_of_appeals_for_veterans_claims",
+    "name": "United States Court of Appeals for Veterans Claims"
+  },
+  {
+    "id": "united_states_holocaust_memorial_museum",
+    "name": "United States Holocaust Memorial Museum"
+  },
+  {
+    "id": "united_states_institute_of_peace",
+    "name": "United States Institute of Peace",
+    "email_domain": "usip.gov"
+  },
+  {
+    "id": "united_states_interagency_council_on_homelessness",
+    "name": "United States Interagency Council on Homelessness",
+    "email_domain": "usich.gov"
+  },
+  {
+    "id": "united_states_secret_service",
+    "name": "United States Secret Service"
+  },
+  {
+    "id": "vietnam_education_foundation",
+    "name": "Vietnam Education Foundation"
+  }
+]

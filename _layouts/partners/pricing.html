@@ -1,0 +1,98 @@
+---
+layout: base
+---
+<header>
+  {% include skip_nav.html %}
+  {% include banner.html %}
+  {% include partners/header.html %}
+</header>
+<main id="main-content">
+  <div class="container partners-container pricing">
+    <h1 class="partners-title">{{ page.title }}</h1>
+    <p class="pricing__intro">{{ page.subtitle }}</p>
+    <div class="pricing__plans">
+      {% for plan in page.plans %}
+        <section class="pricing__plan">
+          <h2 class="pricing__name">{{ plan.name }}</h2>
+          <p class="pricing__price"><strong>{{ plan.price }}</strong> {{ plan.unit }}</p>
+          <p>{{ plan.text }}</p>
+        </section>
+      {% endfor %}
+    </div>
+    <h2>Get an estimate</h2>
+    <form class="pricing-form" data-lead-url="{{ site.partner_lead_action }}" data-lead-org="{{ site.contact_form_orgid }}">
+      <script type="application/json" data-pricing="agencies">{{ site.data.pricing_agencies | jsonify }}</script>
+      <div class="pricing-form__columns">
+        <div>
+          <label class="usa-label" for="agency">Your agency</label>
+          <select class="usa-select" id="agency" name="agency" required>
+            <option value="">Select an agency</option>
+            {% for agency in site.data.pricing_agencies %}<option value="{{ agency.id }}">{{ agency.name | escape }}</option>
+            {% endfor %}
+          </select>
+          <label class="usa-label" for="people">People who would use Login.gov in a year</label>
+          <input class="usa-input" id="people" name="people" inputmode="numeric" required aria-describedby="people-source" autocomplete="off">
+          <p class="pricing-form__hint" id="people-source" data-pricing="source" aria-live="polite"></p>
+          <fieldset class="usa-fieldset">
+            <legend class="usa-legend">What do they need?</legend>
+            <div class="usa-radio">
+              <input class="usa-radio__input" type="radio" id="service-verify" name="service" value="verify" checked>
+              <label class="usa-radio__label" for="service-verify">Identity verification</label>
+            </div>
+            <div class="usa-radio">
+              <input class="usa-radio__input" type="radio" id="service-sign-in" name="service" value="sign-in">
+              <label class="usa-radio__label" for="service-sign-in">Sign-in only</label>
+            </div>
+          </fieldset>
+          <div data-pricing="months" hidden>
+            <label class="usa-label" for="months">Months in a year each person signs in</label>
+            <select class="usa-select" id="months" name="months">
+              {% for month in (1..12) %}<option>{{ month }}</option>{% endfor %}
+            </select>
+          </div>
+        </div>
+        <div class="pricing-form__result">
+          <div data-pricing="result" aria-live="polite" hidden>
+            <p class="pricing__price"><strong data-pricing="cost"></strong> a year, estimated</p>
+            <p data-pricing="math"></p>
+          </div>
+          <div data-pricing="contact">
+            <label class="usa-label" for="name">Your name</label>
+            <input class="usa-input" id="name" name="name" required autocomplete="name" pattern=".*\S\s+\S.*" title="First and last name">
+            <label class="usa-label" for="email">Work email</label>
+            <input class="usa-input" id="email" name="email" type="email" required autocomplete="email" maxlength="80" aria-describedby="email-hint">
+            <p class="pricing-form__hint" id="email-hint">We fill this in from your name and agency. Please check it.</p>
+            <div class="pricing-form__trap" aria-hidden="true">
+              <label for="website">Leave this empty</label>
+              <input id="website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <button class="usa-button usa-button--big margin-top-3" type="submit">Talk to us about this estimate</button>
+            <p class="usa-error-message" role="alert" data-pricing="send-error" hidden>That didn’t send. Try again, or email <a class="usa-link" href="mailto:partners@login.gov">partners@login.gov</a>.</p>
+          </div>
+          <p data-pricing="sent" tabindex="-1" hidden><strong>Sent.</strong> Our partnerships team will email you. Login.gov is billed through an agreement with GSA, and they’ll walk you through it.</p>
+        </div>
+      </div>
+      <noscript>Turn on JavaScript to use this form, or email partners@login.gov.</noscript>
+    </form>
+    <details class="pricing__all">
+      <summary>See the starting estimate for every agency</summary>
+      <p>Federal numbers are forms people file in a year, from the <a class="usa-link" href="https://www.reginfo.gov/public/do/PRAMain">public list of approved federal forms</a> (January 1, 2027). We picked one well-known form for each agency and counted each filing as one person. State numbers are civilian adults in 2025, from the <a class="usa-link" href="https://www.census.gov/programs-surveys/popest.html">Census Bureau</a>. These show scale. They aren’t quotes, or forecasts of who will use Login.gov.</p>
+      <div class="usa-table-container--scrollable" tabindex="0">
+        <table class="usa-table usa-table--borderless">
+          <thead><tr><th scope="col">Agency</th><th scope="col">Based on</th><th scope="col">People</th><th scope="col">Identity verification, a year</th><th scope="col">Sign-in only, one month a year</th></tr></thead>
+          <tbody>
+            {% for agency in site.data.pricing_agencies %}{% if agency.people %}{% assign sign_in = agency.people | times: 0.025 | round %}<tr>
+              <th scope="row">{{ agency.name | escape }}</th>
+              <td>{{ agency.basis }}{% if agency.omb %} (<a class="usa-link" href="https://www.reginfo.gov/public/do/PRAOMBHistory?ombControlNumber={{ agency.omb }}">{{ agency.omb }}</a>){% endif %}</td>
+              <td class="pricing__number">{{ agency.people | with_commas }}</td>
+              <td class="pricing__number">${{ agency.people | with_commas }}</td>
+              <td class="pricing__number">${{ sign_in | with_commas }}</td>
+            </tr>
+            {% endif %}{% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</main>
+{% include partners/footer.html %}
