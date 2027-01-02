@@ -8,7 +8,7 @@ order: 5
 
 如果您怀疑您的 [Login.gov](https://login.gov/zh/) 帐户已被盗用或您是欺诈的受害者，我们建议您：
 
-- 更改您的密码
+- [更改您的密码](/zh/help/manage-your-account/change-your-password/)
 - 您可以通过我们[“联系我们”页面](/zh/contact/)上的联系表格联系 Login.gov，或者拨打我们的 24/7 电话号码 (844) 875-6446。
 
 Login.gov 无法调查涉及其他机构或服务部门的欺诈举报。但是，如果你认为你的个人信息被盗用，或者有人以你的名义设立了一个账户，你应该向相关部门举报：

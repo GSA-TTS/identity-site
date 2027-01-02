@@ -1,6 +1,11 @@
-{% if page.url == '/create-an-account/' %}
+{% assign page_path = page.url | delocalize_url %}
+{% if page_path == '/create-an-account/' %}
   {% assign link_class = 'usa-button usa-button--big' %}
-  {% assign link_url = site.idp_base_url | append: '/sign_up/enter_email' %}
+  {% assign link_url = site.idp_base_url %}
+  {% if page.lang != 'en' %}
+    {% assign link_url = link_url | append: '/' | append: page.lang %}
+  {% endif %}
+  {% assign link_url = link_url | append: '/sign_up/enter_email' %}
   {% capture link_content %}
     {{ site.data.[page.lang].settings.banner.one-account-for-govt.create }}
   {% endcapture %}

@@ -35,14 +35,14 @@ Si recibe un mensaje de texto o un correo electrónico no solicitado, no haga cl
 <div class="grid-row grid-gap">
   {%
     include components/image-example-correct.html
-    image_alt_text='Ejemplo de correo electrónico que destaca no-reply@login.gov'
+    image_alt_text='Ejemplo de mensaje de texto legítimo de Login.gov que dice: No comparta este código con nadie. Su código es 244251. Caduca en 10 minutos.'
     class='margin-right-5'
     image='/assets/img/fraud-concerns/es/login-sms-real-es.svg'
     text='Mensaje de texto legítimo de login.gov'
   %}
   {%
     include components/image-example-incorrect.html
-    image_alt_text='Ejemplo de correo electrónico que destaca login@logingov.net'
+    image_alt_text='Ejemplo de mensaje de texto fraudulento que no proviene de Login.gov y dice: URGENTE: Haga clic aquí para acceder a su último documento de beneficios de Login.gov'
     image='/assets/img/fraud-concerns/es/login-sms-fake-es.svg'
     text='Mensaje de texto fraudulento'
   %}
@@ -71,7 +71,7 @@ Login.gov NUNCA le enviará información sobre beneficios.
 ## Sitios web y portales en línea falsos
 Los estafadores crean sitios web falsos diseñados para parecerse a páginas gubernamentales oficiales.
 
-**Verifica la URL**
+**Verifique la URL**
 Antes de iniciar sesión, tómese un momento para verificar que la dirección del sitio web sea correcta; debe terminar en .gov (por ejemplo, login.gov).
 
 <div class="grid-row grid-gap">
@@ -90,7 +90,7 @@ Antes de iniciar sesión, tómese un momento para verificar que la dirección de
   %}
 </div>
 
-Busca un icono de candado o `https://` en la barra de direcciones de tu navegador para confirmar que tienes una conexión segura. Mantente alerta ante errores ortográficos, caracteres adicionales o terminaciones de dominio inusuales, como login.gov.co o login-gov.com.
+Busque un icono de candado o `https://` en la barra de direcciones de su navegador para confirmar que tiene una conexión segura. Manténgase alerta ante errores ortográficos, caracteres adicionales o terminaciones de dominio inusuales, como login.gov.co o login-gov.com.
 
 ## ¿Cómo puedo reportar un sitio web o un mensaje sospechoso?
 
