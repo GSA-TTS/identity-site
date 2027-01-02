@@ -21,9 +21,6 @@
     method="POST"
     class="usa-form"
     >
-    {% unless site.recaptcha_site_key %}
-    <input type="hidden" name="debug" value="1" />
-    {% endunless %}
 
     <p class="partners-subtitle">
       Login.gov provides authentication and identity verification services to federal
@@ -383,29 +380,7 @@
           ></textarea>
     </div>
 
-    {% if site.recaptcha_site_key %}
-    <!-- START: reCAPTCHA -->
-    <div
-        class="g-recaptcha margin-top-4"
-        data-sitekey="{{ site.recaptcha_site_key }}"
-        data-callback="clearCaptchaError"
-        ></div>
-    <input
-        type="hidden"
-        name="captcha_settings"
-        value='{"keyname":"ReCAPTCHA_Login","fallback":"true","orgId":"{{ site.contact_form_orgid }}","ts":""}'
-        />
-    <div
-        id="captcha-error-message"
-        class="usa-error-message display-none margin-bottom-4"
-        role="alert"
-        data-error="{{ site.data.[page.lang].settings.contact_page.support_request_form.errors.captcha_required }}"
-        ></div>
-    <!-- END: reCAPTCHA -->
-    {% endif %}
-
     <input type="submit" class="usa-button usa-button--big usa-button--wide" value="Submit" />
-    <button type="reset" class="usa-button usa-button--big usa-button--wide usa-button--outline">Clear form</button>
     <div id="form-submit-error-message" class="usa-error-message display-none margin-top-4" role="alert">
       We were unable to submit your request at this time. Please visit our <a href="https://zendesk.login.gov/hc" target="_blank">Partner Support Portal</a> and submit a request for a "New Login.gov Partnership".
     </div>

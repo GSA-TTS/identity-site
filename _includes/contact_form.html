@@ -443,9 +443,6 @@
     <input type="hidden" name="status" id="status" value="New" />
     <input type="hidden" id="external" name="external" value="1" />
     <input type="hidden" name="recordType" id="recordType" value="012t00000004JFu" />
-    {% unless site.recaptcha_site_key %}
-    <input type="hidden" name="debug" value="1" />
-    {% endunless %}
 
     <strong>
       {{ site.data.[page.lang].settings.contact_page.support_request_form.required_text }}<abbr title="{{ site.data.[page.lang].settings.contact_page.required }}" class="usa-hint usa-hint--required">*</abbr>
@@ -588,34 +585,16 @@
     </div>
     <!-- END: Description -->
 
-    {% if site.recaptcha_site_key %}
-    <!-- START: reCAPTCHA -->
-    <div
-      class="g-recaptcha margin-top-4"
-      data-sitekey="{{ site.recaptcha_site_key }}"
-      data-callback="clearCaptchaError"
-    ></div>
-    <input
-      type="hidden"
-      name="captcha_settings"
-      value='{"keyname":"ReCAPTCHA_Login","fallback":"true","orgId":"{{ site.contact_form_orgid }}","ts":""}'
-    />
-    <div
-      id="captcha-error-message"
-      class="usa-error-message display-none margin-bottom-4"
-      role="alert"
-      data-error="{{ site.data.[page.lang].settings.contact_page.support_request_form.errors.captcha_required }}"
-    ></div>
-    <!-- END: reCAPTCHA -->
-    {% endif %}
+    <!-- Bots fill this in. People never see it. -->
+    <div class="usa-sr-only" aria-hidden="true">
+      <label for="website">Leave this empty</label>
+      <input id="website" name="website" tabindex="-1" autocomplete="off" />
+    </div>
 
     <!-- START: Form Actions -->
-    <div class="form-actions">
+    <div class="form-actions margin-top-4">
       <button type="submit" class="usa-button usa-button--big usa-button--wide">
         {{ site.data.[page.lang].settings.contact_page.support_request_form.submit }}
-      </button>
-      <button type="reset" class="usa-button usa-button--big usa-button--wide usa-button--outline">
-        {{ site.data.[page.lang].settings.contact_page.support_request_form.reset }}
       </button>
     </div>
     <!-- END: Form Actions -->

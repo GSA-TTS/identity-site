@@ -121,7 +121,6 @@ contact_page:
       'USAJOBS': USAJOBS
       'VA MyHealtheVet (MHV)': VA MyHealtheVet (MHV)
     errors:
-      captcha_required: Vous devez nous prouver que vous n’êtes pas un robot.
       pii_found: Pour protéger votre vie privée, ne fournissez pas de renseignements
         sensibles dans ce formulaire. Nos agents du service d’assistance à la
         clientèle pourront vous aider même s’ils n’ont pas ces informations.
@@ -146,7 +145,6 @@ contact_page:
       topic: Sujet
     other: Autre
     required_text: Les champs requis sont marqués d’une astérisque
-    reset: Effacer le formulaire
     submit: Valider
     subtopics:
       account_deactivated: Mon compte a été désactivé

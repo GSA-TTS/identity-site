@@ -9,14 +9,6 @@ const BLOCKED_DOMAINS = [
   'yahoo.com',
 ];
 
-window.clearCaptchaError = () => {
-  const error = document.getElementById('captcha-error-message');
-  if (error.textContent) {
-    error.textContent = '';
-    error.classList.add('display-none');
-  }
-};
-
 function fetchTextInput(id) {
   return document.querySelector(`#contact-us-form #${id}`).value;
 }
@@ -28,23 +20,10 @@ function fetchSelectInput(name) {
 async function submitPartnerContact(event) {
   event.preventDefault();
 
-  const debug = Array.prototype.slice.apply(document.getElementsByName('debug'))[0];
   const form = document.getElementById('contact-us-form');
   const formSubmitError = document.getElementById('form-submit-error-message');
   const formEmailError = document.getElementById('form-email-error-message');
   const formSuccess = document.getElementById('form-success-message');
-  const captchaError = document.getElementById('captcha-error-message');
-  const captcha = document.getElementById('g-recaptcha-response');
-
-  // skip captcha check when debug flag is turned on
-  if (!debug || (debug && !+debug.value)) {
-    // check for captcha response
-    if (!captcha || !captcha.value) {
-      captchaError.textContent = captchaError.dataset.error;
-      captchaError.classList.remove('display-none');
-      return false;
-    }
-  }
 
   const honeypot = fetchTextInput('information');
   if (honeypot) {
